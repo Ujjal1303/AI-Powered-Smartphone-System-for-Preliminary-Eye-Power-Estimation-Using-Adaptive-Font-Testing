@@ -1,0 +1,147 @@
+{
+  "generated": "2026-11-28T03:25:48.256423",
+  "status": "PASS",
+  "type": "phase3_v4_regression_fold1_confirmation_single_fold_only",
+  "seed": 42,
+  "cutoff": -0.5,
+  "task": "reg",
+  "outer_fold": 1,
+  "n_train_eyes": 233,
+  "n_test_eyes": 58,
+  "models": [
+    "Baseline_mean",
+    "Linear_Regression",
+    "Random_Forest",
+    "XGBoost",
+    "MLP",
+    "UV1",
+    "UV2"
+  ],
+  "checks": {
+    "pred_rows": 406,
+    "pred_rows_expected": 406,
+    "pred_models": [
+      "Baseline_mean",
+      "Linear_Regression",
+      "MLP",
+      "Random_Forest",
+      "UV1",
+      "UV2",
+      "XGBoost"
+    ],
+    "pred_eyes": 58,
+    "fold1_metrics": {
+      "exists": true,
+      "ok": true,
+      "rows": 14
+    },
+    "selected_uv2": {
+      "exists": true,
+      "ok": true,
+      "rows": 1
+    },
+    "old_manifest": {
+      "exists": true,
+      "ok": true
+    },
+    "fold1_predictions": {
+      "exists": true,
+      "ok": true,
+      "rows": 406
+    },
+    "train_n": 233,
+    "test_n": 58,
+    "participant_overlap": [],
+    "no_participant_overlap": true
+  },
+  "model_verification": {
+    "Baseline_mean": {
+      "joblib_exists": true,
+      "joblib_size": 43093,
+      "fresh_exit": 0,
+      "fresh_stdout_tail": "{\"ok\": true, \"n\": 58, \"head\": [-1.9489270386266095, -1.9489270386266095, -1.9489270386266095]}\n",
+      "fresh_stderr_tail": "",
+      "saved_n": 58,
+      "fresh_n": 58,
+      "max_abs_diff": 4.440892098500626e-16,
+      "pred_equivalent": true,
+      "merged_n": 58
+    },
+    "Linear_Regression": {
+      "joblib_exists": true,
+      "joblib_size": 43397,
+      "fresh_exit": 0,
+      "fresh_stdout_tail": "{\"ok\": true, \"n\": 58, \"head\": [-2.9490930810362435, -2.6053430810362435, -0.9256555810362435]}\n",
+      "fresh_stderr_tail": "",
+      "saved_n": 58,
+      "fresh_n": 58,
+      "max_abs_diff": 4.440892098500626e-16,
+      "pred_equivalent": true,
+      "merged_n": 58
+    },
+    "Random_Forest": {
+      "joblib_exists": true,
+      "joblib_size": 2739685,
+      "fresh_exit": 0,
+      "fresh_stdout_tail": "{\"ok\": true, \"n\": 58, \"head\": [-3.6403749999999997, -2.9435, -1.511875]}\n",
+      "fresh_stderr_tail": "",
+      "saved_n": 58,
+      "fresh_n": 58,
+      "max_abs_diff": 4.440892098500626e-16,
+      "pred_equivalent": true,
+      "merged_n": 58
+    },
+    "XGBoost": {
+      "joblib_exists": true,
+      "joblib_size": 594597,
+      "fresh_exit": 0,
+      "fresh_stdout_tail": "{\"ok\": true, \"n\": 58, \"head\": [-3.6192235946655273, -2.82753324508667, -1.3001539707183838]}\n",
+      "fresh_stderr_tail": "",
+      "saved_n": 58,
+      "fresh_n": 58,
+      "max_abs_diff": 4.440892098500626e-16,
+      "pred_equivalent": true,
+      "merged_n": 58
+    },
+    "MLP": {
+      "joblib_exists": true,
+      "joblib_size": 43034,
+      "keras_exists": true,
+      "keras_size": 64693,
+      "fresh_exit": 0,
+      "fresh_stdout_tail": "{\"ok\": true, \"n\": 58, \"head\": [-3.5312774181365967, -3.0791852474212646, -1.5892693996429443]}\n",
+      "fresh_stderr_tail": "slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\n2026-11-28 03:24:01.440018: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\n2026-11-28 03:24:02.422450: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n",
+      "saved_n": 58,
+      "fresh_n": 58,
+      "max_abs_diff": 4.440892098500626e-16,
+      "pred_equivalent": true,
+      "merged_n": 58
+    },
+    "UV1": {
+      "joblib_exists": true,
+      "joblib_size": 21304289,
+      "fresh_exit": 0,
+      "fresh_stdout_tail": "{\"ok\": true, \"n\": 58, \"head\": [-2.9847202948497475, -2.8100886205208155, -0.993849511068543]}\n",
+      "fresh_stderr_tail": "",
+      "saved_n": 58,
+      "fresh_n": 58,
+      "max_abs_diff": 8.881784197001252e-16,
+      "pred_equivalent": true,
+      "merged_n": 58
+    },
+    "UV2": {
+      "joblib_exists": true,
+      "joblib_size": 8075814,
+      "fresh_exit": 0,
+      "fresh_stdout_tail": "{\"ok\": true, \"n\": 58, \"head\": [-3.1650878462172676, -2.886159586241847, -1.713050239198312]}\n",
+      "fresh_stderr_tail": "",
+      "saved_n": 58,
+      "fresh_n": 58,
+      "max_abs_diff": 4.440892098500626e-16,
+      "pred_equivalent": true,
+      "merged_n": 58
+    }
+  },
+  "note": "This manifest describes only regression outer fold 1 confirmation V4. It does not represent full Phase 3 nested CV.",
+  "verification_fix": "Aligned fresh/saved predictions by participant_id+eye before diff"
+}

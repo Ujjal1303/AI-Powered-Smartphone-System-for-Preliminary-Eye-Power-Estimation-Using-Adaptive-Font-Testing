@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-11-29T04:41:56",
+  "target": {
+    "path": "experiments/full_dataset_clean_restart_v2/phase_h2_staging/model_adapters/phaseD_uv2_adapter.py",
+    "sha256": "97775e87c9c5ee1cf14a2fd72129ccc442b30c246aceaf8ebde72be5f84d5293",
+    "size": 6947
+  },
+  "search_locations": [
+    {
+      "label": "workspace",
+      "path": "E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main",
+      "exists": true,
+      "notes": ""
+    },
+    {
+      "label": "workspace_parent",
+      "path": "E:\\vision-screen-main-20260802T162853Z-1-001",
+      "exists": true,
+      "notes": ""
+    },
+    {
+      "label": "archives_E_VisionScreen_Archives",
+      "path": "E:\\VisionScreen_Archives",
+      "exists": true,
+      "notes": ""
+    },
+    {
+      "label": "temp_opencode",
+      "path": "C:\\Users\\User\\AppData\\Local\\Temp\\opencode",
+      "exists": true,
+      "notes": ""
+    },
+    {
+      "label": "temp_user",
+      "path": "C:\\Users\\User\\AppData\\Local\\Temp",
+      "exists": true,
+      "notes": ""
+    },
+    {
+      "label": "vscode_history",
+      "path": "C:\\Users\\User\\AppData\\Roaming\\Code\\User\\History",
+      "exists": true,
+      "notes": ""
+    },
+    {
+      "label": "vscode_insiders_history",
+      "path": "C:\\Users\\User\\AppData\\Roaming\\Code - Insiders\\User\\History",
+      "exists": false,
+      "notes": ""
+    },
+    {
+      "label": "opencode_appdata_local",
+      "path": "C:\\Users\\User\\AppData\\Local\\opencode",
+      "exists": false,
+      "notes": ""
+    },
+    {
+      "label": "opencode_appdata_roaming",
+      "path": "C:\\Users\\User\\AppData\\Roaming\\opencode",
+      "exists": false,
+      "notes": ""
+    },
+    {
+      "label": "opencode_dotconfig",
+      "path": "C:\\Users\\User\\.config\\opencode",
+      "exists": true,
+      "notes": ""
+    },
+    {
+      "label": "opencode_home_dotopencode",
+      "path": "C:\\Users\\User\\.opencode",
+      "exists": false,
+      "notes": ""
+    },
+    {
+      "label": "documents",
+      "path": "C:\\Users\\User\\Documents",
+      "exists": true,
+      "notes": ""
+    },
+    {
+      "label": "desktop",
+      "path": "C:\\Users\\User\\Desktop",
+      "exists": true,
+      "notes": ""
+    },
+    {
+      "label": "windows_vss_previous_versions",
+      "path": "VSS/Previous Versions",
+      "exists": false,
+      "notes": "exit=0; stdout=0; stderr="
+    }
+  ],
+  "total_candidates_recorded": 3,
+  "exact_matches": [],
+  "exact_match_count": 0,
+  "recovery_possible": false
+}

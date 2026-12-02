@@ -1,0 +1,7 @@
+id,check,status,evidence,location
+MOD-01,Phase D UV2 fold models present,PASS,60 fold/final model files present under clean-restart models dir; UV2 reg/cls fold1-5 present,models dir
+MOD-02,H3.2 adapter contract present,PASS,phase_h3_2_adapter_reimplementation has adapter_contract.json and adapter code,H3.2 dir
+MOD-03,31-feature schema preserved,PASS_BY_PRIOR_EVIDENCE,H3.2/H4/H5/H6 verified schema; H8 did not modify schema,prior phases
+MOD-04,Phase 3 fallback artifacts present,PASS,results/phase3_full_run1 exists; staging config keeps phase3 fallback,phase3 dir
+MOD-05,Runtime dependency compatibility,RISK,"scikit-learn 1.4.2, xgboost 3.2.0, catboost 1.2.10, tensorflow 2.16.1 installed; upgrades for CVEs may affect model serialization - requires approval+tests",pip/installed
+MOD-06,Model hash integrity,PASS_BY_PRIOR_EVIDENCE,H7/H8 integrity checks passed; no model files modified,integrity reports

@@ -1,0 +1,32 @@
+{
+  "staging_only": true,
+  "default_backend": "phase3_existing",
+  "allowed_backends": [
+    "phase3_existing",
+    "phaseD_uv2_h32"
+  ],
+  "fallback_backend": "phase3_existing",
+  "allow_fallback_on_uv2_rejection": true,
+  "cutoff_d": -0.5,
+  "phaseD_uv2_h32": {
+    "adapter": "h32_adapter.phaseD_uv2_adapter_h3_2.PhaseDUV2AdapterH32",
+    "manifest": "../phase_h2_staging/model_manifest.json",
+    "reg_model_ids": [
+      "fold1_reg_UV2",
+      "fold2_reg_UV2",
+      "fold3_reg_UV2",
+      "fold4_reg_UV2",
+      "fold5_reg_UV2"
+    ],
+    "cls_model_ids": [
+      "fold1_cls_UV2",
+      "fold2_cls_UV2",
+      "fold3_cls_UV2",
+      "fold4_cls_UV2",
+      "fold5_cls_UV2"
+    ],
+    "ensemble": "mean_5_fold",
+    "requires_bilateral": true,
+    "no_fabricate_fellow_eye": true
+  }
+}

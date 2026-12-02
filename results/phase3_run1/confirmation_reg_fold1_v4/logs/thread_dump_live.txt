@@ -1,0 +1,55 @@
+--- THREAD Thread-8970 (_readerthread) (14692) ---
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 973, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1515, in _readerthread
+    buffer.append(fh.read())
+
+--- THREAD Thread-8969 (_readerthread) (40060) ---
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 973, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1515, in _readerthread
+    buffer.append(fh.read())
+
+--- THREAD monitor (21424) ---
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 973, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\src\phase3_run1_train.py", line 133, in _run
+    f.write(_thread_dump())
+  File "E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\src\phase3_run1_train.py", line 84, in _thread_dump
+    stack=''.join(traceback.format_stack(fr))
+
+--- THREAD MainThread (32916) ---
+  File "E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\src\phase3_run1_train.py", line 884, in <module>
+    main()
+  File "E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\src\phase3_run1_train.py", line 846, in main
+    pred_df, sel_df, failures = run_outer(tasks=tasks, outer_folds=ofs, debug_mode=args.debug)
+  File "E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\src\phase3_run1_train.py", line 655, in run_outer
+    stage('artifact_saved', task=task, outer_fold=outer_fold, model=model_name, path=str(art_path))
+  File "E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\src\phase3_run1_train.py", line 103, in stage
+    record_event('stage', **rec)
+  File "E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\src\phase3_run1_train.py", line 118, in record_event
+    rec.setdefault('mem_mb', _proc_mem_mb())
+  File "E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\src\phase3_run1_train.py", line 73, in _proc_mem_mb
+    r = subprocess.run(['powershell','-NoProfile','-Command', f"(Get-Process -Id {os.getpid()}).WorkingSet64"], capture_output=True,text=True,timeout=10)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1544, in _communicate
+    self.stdout_thread.join(self._remaining_time(endtime))
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 1100, in join
+    self._wait_for_tstate_lock(timeout=max(timeout, 0))
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\threading.py", line 1116, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):

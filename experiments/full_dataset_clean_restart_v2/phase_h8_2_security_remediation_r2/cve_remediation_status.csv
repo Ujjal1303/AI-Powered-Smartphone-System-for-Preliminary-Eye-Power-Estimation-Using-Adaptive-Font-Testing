@@ -1,0 +1,6 @@
+cve_or_advisory,aliases,package,existing_version,r2_version,evidence,status,notes
+CVE-2024-5206,GHSA-jw8x-6495-233v|PYSEC-2024-110,scikit-learn,1.4.2,1.5.0,OSV fixed>=1.5.0,RESOLVED_IN_R2_ENV,scikit-learn upgraded to 1.5.0 in isolated R2 env; model load/prediction parity passed (max abs diff 5.33e-15).
+CVE-2026-0994,GHSA-7gcm-g887-7qv7|PYSEC-2026-1805,protobuf,4.25.9,EXCLUDED_FROM_R2,OSV affected/fixed versions per advisory,NOT_APPLICABLE_IN_R2_ENV,protobuf excluded from R2 env because TF/Keras stack not required for scoped inference; original env unchanged.
+Keras advisories (7 OSV IDs),GHSA-4f3f-g24h-fr8m etc.,keras,3.12.4,EXCLUDED_FROM_R2,OSV details in H8.1.2,NOT_APPLICABLE_IN_R2_ENV,keras excluded; not required for selected joblib inference artifacts.
+Pillow advisories (60 OSV IDs),multiple GHSA/PYSEC/BIT,pillow,12.3.0,12.3.0 (transitive),OSV reports vulns,REMAINING_UNVERIFIED,Pillow pulled transitively by catboost/matplotlib/plotly in R2 env; not imported by scoped H8 inference path; runtime exposure unverified.
+Filelock advisories (17 OSV IDs),multiple GHSA,filelock,4.1.0,EXCLUDED_FROM_R2,OSV details in H8.1.2,NOT_APPLICABLE_IN_R2_ENV,filelock not installed in R2 env; not required by scoped inference.

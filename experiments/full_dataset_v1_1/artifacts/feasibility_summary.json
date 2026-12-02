@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-11-29T00:06:21",
+  "reg_records": 941,
+  "cls_records": 933,
+  "reg_leakage_groups": 183,
+  "cls_leakage_groups": 179,
+  "largest_component_records": 374,
+  "largest_component_pids": 149,
+  "largest_component_share": 0.39744952178533477,
+  "component_size_quantiles": {
+    "0.5": 2.0,
+    "0.75": 2.0,
+    "0.9": 4.0,
+    "0.95": 8.0,
+    "0.99": 33.96000000000015,
+    "1.0": 374.0
+  },
+  "fold_sizes": [
+    {
+      "fold": 0,
+      "test_records": 374,
+      "test_pids": 149,
+      "test_meas_groups": 44,
+      "test_leakage_groups": 1
+    },
+    {
+      "fold": 1,
+      "test_records": 142,
+      "test_pids": 70,
+      "test_meas_groups": 71,
+      "test_leakage_groups": 43
+    },
+    {
+      "fold": 2,
+      "test_records": 142,
+      "test_pids": 71,
+      "test_meas_groups": 76,
+      "test_leakage_groups": 46
+    },
+    {
+      "fold": 3,
+      "test_records": 142,
+      "test_pids": 71,
+      "test_meas_groups": 77,
+      "test_leakage_groups": 46
+    },
+    {
+      "fold": 4,
+      "test_records": 141,
+      "test_pids": 68,
+      "test_meas_groups": 81,
+      "test_leakage_groups": 47
+    }
+  ],
+  "feasible_5fold": false
+}

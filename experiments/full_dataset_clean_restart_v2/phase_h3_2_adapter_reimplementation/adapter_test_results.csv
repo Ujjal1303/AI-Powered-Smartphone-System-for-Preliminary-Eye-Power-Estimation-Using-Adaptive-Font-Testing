@@ -1,0 +1,16 @@
+test,status,detail
+valid_right_eye_with_verified_fellow_info,PASS,
+valid_left_eye_with_verified_fellow_info,PASS,
+bilateral_prediction,PASS,
+missing_participant_id_rejected,PASS,
+invalid_eye_rejected,PASS,
+missing_fellow_eye_rejected,PASS,
+non_finite_rejected,PASS,
+missing_required_rejected,PASS,
+unexpected_additional_rejected,PASS,
+incorrect_order_input_handled_exact_output_order,PASS,
+hash_mismatch_rejected,PASS,
+response_compatibility,PASS,
+no_fabricated_ci_std,PASS,
+repeated_prediction_reproducibility,PASS,-0.9442372147767514 vs -0.9442372147767514
+classification_prediction_valid,PASS,

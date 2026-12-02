@@ -1,0 +1,167 @@
+{
+  "generated_at": "2026-11-29T00:14:27",
+  "folds": {
+    "1": {
+      "test_p3_rows": 58,
+      "canonical_test_rows": 58,
+      "test_pids": 30,
+      "test_mg": 50,
+      "test_hash": 50,
+      "train_pool_rows": 896,
+      "train_reg_B": 882,
+      "train_cls_B": 874,
+      "train_reg_C": 645,
+      "train_cls_C": 659,
+      "giant_full": 374,
+      "giant_train": 374,
+      "giant_touched": 0,
+      "checks": {
+        "no_test_pid_in_train": true,
+        "no_test_mg_in_train": true,
+        "no_test_hash_in_train": true,
+        "giant_intact_untouched": true,
+        "no_leakage_group_overlap": true
+      }
+    },
+    "2": {
+      "test_p3_rows": 59,
+      "canonical_test_rows": 59,
+      "test_pids": 30,
+      "test_mg": 48,
+      "test_hash": 48,
+      "train_pool_rows": 897,
+      "train_reg_B": 881,
+      "train_cls_B": 873,
+      "train_reg_C": 646,
+      "train_cls_C": 658,
+      "giant_full": 374,
+      "giant_train": 374,
+      "giant_touched": 0,
+      "checks": {
+        "no_test_pid_in_train": true,
+        "no_test_mg_in_train": true,
+        "no_test_hash_in_train": true,
+        "giant_intact_untouched": true,
+        "no_leakage_group_overlap": true
+      }
+    },
+    "3": {
+      "test_p3_rows": 58,
+      "canonical_test_rows": 58,
+      "test_pids": 30,
+      "test_mg": 51,
+      "test_hash": 51,
+      "train_pool_rows": 898,
+      "train_reg_B": 881,
+      "train_cls_B": 873,
+      "train_reg_C": 644,
+      "train_cls_C": 658,
+      "giant_full": 374,
+      "giant_train": 374,
+      "giant_touched": 0,
+      "checks": {
+        "no_test_pid_in_train": true,
+        "no_test_mg_in_train": true,
+        "no_test_hash_in_train": true,
+        "giant_intact_untouched": true,
+        "no_leakage_group_overlap": true
+      }
+    },
+    "4": {
+      "test_p3_rows": 59,
+      "canonical_test_rows": 59,
+      "test_pids": 30,
+      "test_mg": 48,
+      "test_hash": 48,
+      "train_pool_rows": 896,
+      "train_reg_B": 879,
+      "train_cls_B": 871,
+      "train_reg_C": 642,
+      "train_cls_C": 656,
+      "giant_full": 374,
+      "giant_train": 374,
+      "giant_touched": 0,
+      "checks": {
+        "no_test_pid_in_train": true,
+        "no_test_mg_in_train": true,
+        "no_test_hash_in_train": true,
+        "giant_intact_untouched": true,
+        "no_leakage_group_overlap": true
+      }
+    },
+    "5": {
+      "test_p3_rows": 57,
+      "canonical_test_rows": 57,
+      "test_pids": 29,
+      "test_mg": 47,
+      "test_hash": 47,
+      "train_pool_rows": 898,
+      "train_reg_B": 884,
+      "train_cls_B": 876,
+      "train_reg_C": 649,
+      "train_cls_C": 661,
+      "giant_full": 374,
+      "giant_train": 374,
+      "giant_touched": 0,
+      "checks": {
+        "no_test_pid_in_train": true,
+        "no_test_mg_in_train": true,
+        "no_test_hash_in_train": true,
+        "giant_intact_untouched": true,
+        "no_leakage_group_overlap": true
+      }
+    }
+  },
+  "ambiguous": [],
+  "pid36": {
+    "rows": [
+      {
+        "source_filename": "p(36)_left_myopia.csv",
+        "source_folder": "myopia",
+        "source_relpath": "data/raw/real_participant/myopia/p(36)_left_myopia.csv",
+        "parsed_eye": "left",
+        "sphere_parsed": 0.0,
+        "measurement_md5_46col": "4151395540dfa3851f512fae18611fc2",
+        "measurement_group_id": "MG_101",
+        "leakage_group_id": 117,
+        "supervised_regression_eligible": true
+      },
+      {
+        "source_filename": "p(36)_right_myopia.csv",
+        "source_folder": "myopia",
+        "source_relpath": "data/raw/real_participant/myopia/p(36)_right_myopia.csv",
+        "parsed_eye": "right",
+        "sphere_parsed": 0.0,
+        "measurement_md5_46col": "4151395540dfa3851f512fae18611fc2",
+        "measurement_group_id": "MG_101",
+        "leakage_group_id": 117,
+        "supervised_regression_eligible": true
+      },
+      {
+        "source_filename": "p(36)_left_normal.csv",
+        "source_folder": "Normal",
+        "source_relpath": "data/raw/real_participant/Normal/p(36)_left_normal.csv",
+        "parsed_eye": "left",
+        "sphere_parsed": 0.0,
+        "measurement_md5_46col": "4151395540dfa3851f512fae18611fc2",
+        "measurement_group_id": "MG_101",
+        "leakage_group_id": 117,
+        "supervised_regression_eligible": true
+      },
+      {
+        "source_filename": "p(36)_right_normal.csv",
+        "source_folder": "Normal",
+        "source_relpath": "data/raw/real_participant/Normal/p(36)_right_normal.csv",
+        "parsed_eye": "right",
+        "sphere_parsed": 0.0,
+        "measurement_md5_46col": "4151395540dfa3851f512fae18611fc2",
+        "measurement_group_id": "MG_101",
+        "leakage_group_id": 117,
+        "supervised_regression_eligible": true
+      }
+    ],
+    "resolution": "Canonical test records selected by exact Phase 3 source_file basename+folder (Normal). Alternate myopia-folder same-measurement-hash files retained in inventory, NOT marked confirmed duplicates, and excluded from training for any fold where measurement/leakage group touches canonical test."
+  },
+  "all_preflight_ok": true,
+  "n_ambiguous": 0
+}

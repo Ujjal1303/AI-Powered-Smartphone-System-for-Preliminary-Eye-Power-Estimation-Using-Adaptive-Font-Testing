@@ -1,0 +1,10 @@
+{
+  "phase": "H5",
+  "generated_at": "2026-11-29T05:04:08",
+  "baseline_file_count": 13588,
+  "changed_protected": [],
+  "missing_protected": [],
+  "no_protected_files_changed": true,
+  "staging_url": "http://127.0.0.1:5056/",
+  "browser": "Microsoft Edge 158.0.4370.45 (headless CDP)"
+}

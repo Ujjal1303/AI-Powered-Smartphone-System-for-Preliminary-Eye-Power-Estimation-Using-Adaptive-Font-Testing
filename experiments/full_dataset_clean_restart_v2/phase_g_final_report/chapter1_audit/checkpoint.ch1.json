@@ -1,0 +1,442 @@
+﻿[
+    {
+        "start":  15846,
+        "end":  15869,
+        "style":  "Heading 1",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Chapter 1\u000bIntroduction"
+    },
+    {
+        "start":  15869,
+        "end":  15886,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.1 Introduction"
+    },
+    {
+        "start":  15886,
+        "end":  16417,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Refractive error is an important and correctable contributor to visual impairment. Myopia, commonly described as short-sightedness, is characterised by distance vision being blurred when the eye is uncorrected. Global projections have highlighted the growing public-health significance of myopia and high myopia, although prevalence varies by population, age and measurement method [1]. The World Health Organization has also emphasised the scale of vision impairment and the need for integrated, accessible eye-care services [2]."
+    },
+    {
+        "start":  16417,
+        "end":  16981,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Vision screening can help identify people who may benefit from a professional eye examination. Conventional visual acuity charts are widely used to assess visual function, while refractive assessment requires additional clinical procedures and interpretation. Digital tools can make selected visual tasks more accessible, but a digital acuity task is not equivalent to a clinical refraction. Studies of smartphone-based visual acuity systems demonstrate that carefully designed digital tests can measure acuity with useful agreement under defined protocols [4-6]."
+    },
+    {
+        "start":  16981,
+        "end":  17503,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "VisionScreen Myopia investigates a narrower question: whether response behaviour collected during a browser-based near- and far-distance task contains information that machine-learning models can use to estimate eye-specific spherical refractive power and classify myopia versus normal vision. It uses near testing at approximately 40 cm and far testing at approximately 80 cm. The system records accuracy, response times and minimum readable stimulus size, then derives features for regression and binary classification."
+    },
+    {
+        "start":  17503,
+        "end":  18019,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "The project is a research-stage screening prototype. It does not perform a comprehensive eye examination, measure cylinder power or axis, identify structural eye disease, or replace professional refraction. The reference sphere values used in the project were available as clinical measurements, but the exact clinical procedure is not established in the supplied records. The records state that cycloplegia was not used; therefore, accommodation-related variability remains a potential source of label uncertainty."
+    },
+    {
+        "start":  18019,
+        "end":  18034,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.2 Motivation"
+    },
+    {
+        "start":  18034,
+        "end":  18627,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "A browser-based task has practical advantages: it can run on commonly available devices, collect structured behavioural measurements and export records for analysis. A machine-learning approach may identify multivariate patterns that are not captured by a single threshold on visual acuity. Near and far responses may provide complementary information because they probe performance at different viewing distances. However, any such approach must be evaluated against eye-specific reference values and must avoid treating correlated eyes from the same participant as independent observations."
+    },
+    {
+        "start":  18627,
+        "end":  19125,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "The project was motivated by the need to design and evaluate an integrated pipeline rather than a standalone classifier. The work therefore includes data traceability, participant-level validation, model comparison, statistical auditing, duplicate investigation and a controlled inference workflow. The research contribution lies in the design of a task-specific feature representation and UV-aware hybrid architectures, not in inventing the underlying Ridge, tree-ensemble or boosting algorithms."
+    },
+    {
+        "start":  19125,
+        "end":  19140,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.3 Objectives"
+    },
+    {
+        "start":  19140,
+        "end":  19220,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Develop a browser-based monocular near/far visual-response collection workflow."
+    },
+    {
+        "start":  19220,
+        "end":  19331,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Construct an eye-level dataset while preserving participant ID, OD/OS identity and eye-specific sphere labels."
+    },
+    {
+        "start":  19331,
+        "end":  19406,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Derive a compact set of near-, far-, temporal- and age-related predictors."
+    },
+    {
+        "start":  19406,
+        "end":  19499,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Compare conventional regression and classification baselines with UV1 and UV2 hybrid models."
+    },
+    {
+        "start":  19499,
+        "end":  19580,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Use nested participant-grouped validation to reduce leakage between fellow eyes."
+    },
+    {
+        "start":  19580,
+        "end":  19688,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Audit prediction alignment, duplicate records, fold metrics, statistical comparisons and figure provenance."
+    },
+    {
+        "start":  19688,
+        "end":  19780,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Investigate deployment feasibility while preserving the research-only status of the system."
+    },
+    {
+        "start":  19780,
+        "end":  19834,
+        "style":  "Table Caption",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Table 1.1. Project objectives and measurable outputs."
+    },
+    {
+        "start":  19834,
+        "end":  19844,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Objective"
+    },
+    {
+        "start":  19844,
+        "end":  19862,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Measurable output"
+    },
+    {
+        "start":  19862,
+        "end":  19863,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  19863,
+        "end":  19880,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Data preparation"
+    },
+    {
+        "start":  19880,
+        "end":  19946,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "291 eye records from 149 participants in the final Phase 3 cohort"
+    },
+    {
+        "start":  19946,
+        "end":  19947,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  19947,
+        "end":  19964,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Model evaluation"
+    },
+    {
+        "start":  19964,
+        "end":  20049,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Five outer folds; seven model families; separate regression and classification tasks"
+    },
+    {
+        "start":  20049,
+        "end":  20050,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  20050,
+        "end":  20066,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Leakage control"
+    },
+    {
+        "start":  20066,
+        "end":  20143,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Participant-level fold assignment; both eyes held within the same outer fold"
+    },
+    {
+        "start":  20143,
+        "end":  20144,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  20144,
+        "end":  20159,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Evidence audit"
+    },
+    {
+        "start":  20159,
+        "end":  20220,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "4,074 OOF rows and Phase 4/4.1 integrity/statistical reports"
+    },
+    {
+        "start":  20220,
+        "end":  20221,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  20221,
+        "end":  20242,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Software feasibility"
+    },
+    {
+        "start":  20242,
+        "end":  20311,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "HTTP, browser and local Waitress verification reported in Phases 6–8"
+    },
+    {
+        "start":  20311,
+        "end":  20312,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  20312,
+        "end":  20313,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  ""
+    },
+    {
+        "start":  20313,
+        "end":  20329,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.4 Methodology"
+    },
+    {
+        "start":  20329,
+        "end":  20885,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "The research process consisted of raw-data acquisition, identity and eye-level reconciliation, duplicate-content analysis, feature construction, target definition, model training, nested cross-validation, out-of-fold prediction generation, metric calculation, participant-level statistical comparison and software integration. The final Phase 3 classification target used a locked threshold of sphere ≤ −0.50 D. The model-selection process used inner folds within each outer training partition; outer-test records were reserved for performance estimation."
+    },
+    {
+        "start":  20885,
+        "end":  20905,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.5 Project Outcome"
+    },
+    {
+        "start":  20905,
+        "end":  21372,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "The project produced an eye-level research dataset, a frozen nested-validation protocol, conventional baseline models, UV1 and UV2 hybrid architectures, out-of-fold predictions, audit reports and deployment-feasibility documentation. In the final Phase 3 fold-mean results, UV2 had the lowest regression MAE and Random Forest had the highest classification F1. These are descriptive internal validation results; they do not establish clinical diagnostic performance."
+    },
+    {
+        "start":  21372,
+        "end":  21403,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.6 Organization of the Report"
+    },
+    {
+        "start":  21403,
+        "end":  21889,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Chapter 1 introduces the research problem and objectives. Chapter 2 reviews relevant ophthalmic screening and machine-learning literature. Chapter 3 describes the system design, dataset, preprocessing, models and validation protocol. Chapter 4 reports implementation and experimental results, including statistical and integrity audits. Chapter 5 discusses engineering standards, ethics, deployment and design challenges. Chapter 6 summarises the findings, limitations and future work."
+    },
+    {
+        "start":  21889,
+        "end":  21891,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  ""
+    }
+]

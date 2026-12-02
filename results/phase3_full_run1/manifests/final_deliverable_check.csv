@@ -1,0 +1,13 @@
+path,exists,size,reopen_ok
+reports/final_training_report.md,True,3810,True
+reports/model_comparison_report.md,True,6432,True
+reports/validation_and_leakage_report.md,True,4044,True
+reports/figure_index.md,True,4546,True
+tables/final_regression_comparison.xlsx,True,6893,True
+tables/final_classification_comparison.xlsx,True,7056,True
+tables/statistical_comparison.xlsx,True,5909,True
+tables/participant_error_analysis.xlsx,True,149745,True
+manifests/final_execution_manifest.json,True,1266,True
+predictions/outer_test_predictions_all.csv,True,445303,True
+tables/metrics_by_fold_and_pooled.csv,True,14764,True
+tables/metrics_fold_mean_std.csv,True,4806,True

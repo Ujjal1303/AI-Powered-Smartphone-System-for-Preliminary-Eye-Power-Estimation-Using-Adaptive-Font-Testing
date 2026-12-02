@@ -1,0 +1,24 @@
+{
+  "phase": "H8.1",
+  "generated_at": "2026-11-29T05:24:52",
+  "baseline_file_count": 28483,
+  "changed_protected": [],
+  "missing_protected": [],
+  "no_protected_files_changed": true,
+  "deliverables": [
+    "H8_1_FINAL_RISK_ASSESSMENT.json",
+    "PHASE_H8_1_SECURITY_AUDIT_REPORT.md",
+    "_baseline_integrity.json",
+    "_h8_requirements.txt",
+    "_installed_packages.json",
+    "_osv_batch.json",
+    "_pip_check.txt",
+    "application_security_findings.csv",
+    "cve_vulnerability_scan.csv",
+    "dependency_compatibility_report.csv",
+    "dependency_inventory.csv",
+    "model_runtime_compatibility.csv",
+    "privacy_logging_findings.csv",
+    "security_remediation_plan.md"
+  ]
+}

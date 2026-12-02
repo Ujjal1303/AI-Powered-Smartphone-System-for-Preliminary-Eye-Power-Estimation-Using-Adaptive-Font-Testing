@@ -1,0 +1,8 @@
+area,detail,status,evidence
+Login endpoint,/api/login,PASS,env-bootstrapped user
+Unauthorized predict,401,PASS,tested
+Invalid session/CSRF,403,PASS,tested
+Logout,clears session,PASS,tested
+Post-logout access,401,PASS,tested
+Password storage,PBKDF2-HMAC-SHA256,PASS,no plaintext
+Hardcoded creds,none,PASS,env bootstrap only

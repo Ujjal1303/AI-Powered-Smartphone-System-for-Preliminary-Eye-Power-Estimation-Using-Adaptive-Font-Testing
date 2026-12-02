@@ -1,0 +1,65 @@
+{
+  "n_rows": 4074,
+  "expected": 4074,
+  "n_unique_eye_rows": 291,
+  "participants": 149,
+  "tasks": [
+    "cls",
+    "reg"
+  ],
+  "models_by_task": {
+    "cls": [
+      "Baseline_majority",
+      "Logistic_Regression",
+      "MLP",
+      "Random_Forest",
+      "UV1",
+      "UV2",
+      "XGBoost"
+    ],
+    "reg": [
+      "Baseline_mean",
+      "Linear_Regression",
+      "MLP",
+      "Random_Forest",
+      "UV1",
+      "UV2",
+      "XGBoost"
+    ]
+  },
+  "duplicates": 0,
+  "count_min": 291,
+  "count_max": 291,
+  "per_eye_per_modeltask_max": 1,
+  "missing_assignment": 0,
+  "fold_mismatch": 0,
+  "participant_overlap": [],
+  "participants_split_across_folds": 0,
+  "sphere_true_mismatch": 0,
+  "cls_true_mismatch": 0,
+  "cls_def_mismatch": 0,
+  "y_true_nan": 0,
+  "y_true_inf": 0,
+  "y_pred_nan": 0,
+  "y_pred_inf": 0,
+  "y_prob_nan": 1455,
+  "y_prob_inf": 0,
+  "sphere_true_nan": 0,
+  "sphere_true_inf": 0,
+  "reg_y_prob_nan": 1455,
+  "cls_y_prob_nan": 0,
+  "feature_cols": [
+    "near_min_font",
+    "near_accuracy",
+    "near_response_time",
+    "latency_slope",
+    "far_min_font",
+    "far_accuracy",
+    "far_response_time",
+    "far_latency_slope",
+    "age",
+    "cs_factor",
+    "A_max"
+  ],
+  "forbidden_in_features": []
+}

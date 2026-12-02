@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-11-29T05:07:50",
+  "phase": "H6",
+  "promotion_decision": "NO_PROMOTION",
+  "cutoff_d": -0.5,
+  "canonical_records": 291,
+  "pid320_od_unresolved": true,
+  "best_regression_by_pooled_MAE": {
+    "model_id": "fold5_reg_UV1",
+    "n": 48,
+    "MAE": 0.658311086357459,
+    "RMSE": 1.1130042601865235,
+    "R2": 0.6393603299826789,
+    "MedAE": 0.1669793126070116,
+    "within_0.50D": 0.6666666666666666
+  },
+  "best_classification_by_pooled_F1_AUC": {
+    "model_id": "fold5_cls_RandomForestClassifier",
+    "n": 56,
+    "Accuracy": 0.9285714285714286,
+    "F1": 0.9444444444444444,
+    "ROC_AUC": 0.9904761904761904,
+    "PR_AUC": 0.9945471335387304,
+    "Brier": 0.0450822708698929
+  },
+  "strongest_technically_compatible_for_future_html": {
+    "candidate": "Phase D UV2 via H3.2 adapter",
+    "reason": "H4/H5 staging integration passed; exact 31-feature schema; participant_id/eye contract fixed; 5-fold ensemble; no fabricated CI/std; Phase 3 fallback available",
+    "blockers": [
+      "No promotion approval",
+      "Phase F PASS WITH LIMITATIONS",
+      "PID320 OD unresolved",
+      "No external/prospective clinical validation",
+      "No robust superiority claim over Phase 3"
+    ]
+  }
+}

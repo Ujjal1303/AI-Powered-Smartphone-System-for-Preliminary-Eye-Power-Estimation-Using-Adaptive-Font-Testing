@@ -1,0 +1,155 @@
+participant_id,eye,source_artifact,source_path,row_ref,field,observed_value,eye_level_reference,match_status,flag,evidence_status,note
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,row1,participant_id,,-1.75,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,row1,age,,-1.75,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,row1,gender,,-1.75,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,row1,sphere_od,,-1.75,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,row1,sphere_os,,-1.75,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,row1,near_accuracy,0.5200,,measurement,,present,
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,row1,near_response_time_ms,1052,,measurement,,present,
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,row1,far_accuracy,0.8000,,measurement,,present,
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,file,file_md5,ce8615ff768918689d6c0725c22fb7d5,,hash,,present,
+31,left,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_left_myopia.csv,pair,left_right_byte_identical,true,,identical,flagged: left and right measurement files are byte-identical,present,left and right files hash to the same MD5
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,row1,participant_id,,-1.5,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,row1,age,,-1.5,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,row1,gender,,-1.5,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,row1,sphere_od,,-1.5,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,row1,sphere_os,,-1.5,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,row1,near_accuracy,0.5200,,measurement,,present,
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,row1,near_response_time_ms,1052,,measurement,,present,
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,row1,far_accuracy,0.8000,,measurement,,present,
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,file,file_md5,ce8615ff768918689d6c0725c22fb7d5,,hash,,present,
+31,right,raw_measurement_csv,data/raw/real_participant/myopia/p(31)_right_myopia.csv,pair,left_right_byte_identical,true,,identical,flagged: left and right measurement files are byte-identical,present,left and right files hash to the same MD5
+31,both,label_xlsx,data/raw/label.xlsx,row(ts=2026-07-31 14:39:53.972000),row_presence,present,,present,,present,dx=Myopia (Nearsightedness)
+31,right,label_xlsx,data/raw/label.xlsx,row(ts=2026-07-31 14:39:53.972000),Sphere OD (Right Eye),-1.5,-1.5,match,,present,OD=right eye
+31,left,label_xlsx,data/raw/label.xlsx,row(ts=2026-07-31 14:39:53.972000),Sphere OS (Left Eye),-1.75,-1.75,match,,present,OS=left eye
+31,both,label_xlsx,data/raw/label.xlsx,row(ts=2026-07-31 14:39:53.972000),Age,24,24.0,match,,present,
+31,both,label_xlsx,data/raw/label.xlsx,row(ts=2026-07-31 14:39:53.972000),Gender,Male,Male,match,,present,
+31,both,label_xlsx,data/raw/label.xlsx,row(ts=2026-07-31 14:39:53.972000),diagnosis,Myopia (Nearsightedness),myopia,match,,present,
+31,both,label_xlsx,data/raw/label.xlsx,row(ts=2026-07-31 14:39:53.972000),Date of Test,2026-07-27 00:00:00,,metadata,,present,
+31,both,label_xlsx,data/raw/label.xlsx,row(ts=2026-07-31 14:39:53.972000),Timestamp,2026-07-31 14:39:53.972000,,metadata,,present,
+31,both,label_xlsx,data/raw/label.xlsx,row(ts=2026-07-31 14:39:53.972000),DIU Student ID,0242310005101085,,metadata,,present,
+31,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-07-31 14:39:53.972000),row_presence,present,,present,,present,dx=Myopia (Nearsightedness)
+31,right,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-07-31 14:39:53.972000),Sphere OD (Right Eye),-1.5,-1.5,match,,present,OD=right eye
+31,left,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-07-31 14:39:53.972000),Sphere OS (Left Eye),-1.75,-1.75,match,,present,OS=left eye
+31,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-07-31 14:39:53.972000),Age,24,24.0,match,,present,
+31,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-07-31 14:39:53.972000),Gender,Male,Male,match,,present,
+31,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-07-31 14:39:53.972000),diagnosis,Myopia (Nearsightedness),myopia,match,,present,
+31,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-07-31 14:39:53.972000),Date of Test,2026-07-27 00:00:00,,metadata,,present,
+31,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-07-31 14:39:53.972000),Timestamp,2026-07-31 14:39:53.972000,,metadata,,present,
+31,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-07-31 14:39:53.972000),DIU Student ID,0242310005101085,,metadata,,present,
+31,left,real_participants_csv,data/raw/real_participants.csv,row,sphere,-1.75,-1.75,match,,present,
+31,right,real_participants_csv,data/raw/real_participants.csv,row,sphere,-1.5,-1.5,match,,present,
+31,left,real_participants_processed_csv,data/real_participants_processed.csv,row,sphere,-1.75,-1.75,match,,present,
+31,right,real_participants_processed_csv,data/real_participants_processed.csv,row,sphere,-1.5,-1.5,match,,present,
+31,left,prediction_dataset_csv,data/prediction_dataset.csv,n/a,row_presence,absent,-1.75,not_applicable,,not_applicable,prediction inputs are the unlabelled cohort by design
+31,right,prediction_dataset_csv,data/prediction_dataset.csv,n/a,row_presence,absent,-1.5,not_applicable,,not_applicable,prediction inputs are the unlabelled cohort by design
+31,right,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,sphere,-1.5,-1.5,reference,,present,label_source=Blank Quiz (per data_summary.md)
+31,right,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,label_class,myopia,,reference,,present,
+31,right,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,is_duplicate_content,0,,reference,,present,0 = not part of a cross-ID content cluster
+31,right,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,diagnosis,myopia,,reference,,present,
+31,left,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,sphere,-1.75,-1.75,reference,,present,label_source=Blank Quiz (per data_summary.md)
+31,left,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,label_class,myopia,,reference,,present,
+31,left,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,is_duplicate_content,0,,reference,,present,0 = not part of a cross-ID content cluster
+31,left,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,diagnosis,myopia,,reference,,present,
+31,both,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,pair,left_vs_right_feature_columns_differing,0,0 = identical feature rows,identical_feature_rows,flagged: per-eye labels differ but feature rows are identical,present,41 measurement feature columns compared
+31,right,participant_level_dataset_csv,data/processed/participant_level_dataset.csv,row,power_right,-1.5,-1.5,match,,present,
+31,left,participant_level_dataset_csv,data/processed/participant_level_dataset.csv,row,power_left,-1.75,-1.75,match,,present,
+31,both,participant_level_dataset_csv,data/processed/participant_level_dataset.csv,row,status,included,,disposition,,present,
+31,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,excel_rows,1,,disposition,,present,
+31,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,raw_files,2,,disposition,,present,
+31,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,primary_eyes,2,,disposition,,present,
+31,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,file_dispositions,included_primary,,disposition,,present,
+31,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,any_review_required,False,,disposition,,present,
+31,left,build_qc_report_csv,results/build_qc_report.csv,row,outcome,labeled,,disposition,,present,
+31,left,build_qc_report_csv,results/build_qc_report.csv,row,reason,,,disposition,,present,
+31,left,build_qc_report_csv,results/build_qc_report.csv,row,age_present,True,,disposition,,present,
+31,left,build_qc_report_csv,results/build_qc_report.csv,row,sphere_present,True,,disposition,,present,
+31,left,build_qc_report_csv,results/build_qc_report.csv,row,newer_than_processed,False,,disposition,,present,
+31,right,build_qc_report_csv,results/build_qc_report.csv,row,outcome,labeled,,disposition,,present,
+31,right,build_qc_report_csv,results/build_qc_report.csv,row,reason,,,disposition,,present,
+31,right,build_qc_report_csv,results/build_qc_report.csv,row,age_present,True,,disposition,,present,
+31,right,build_qc_report_csv,results/build_qc_report.csv,row,sphere_present,True,,disposition,,present,
+31,right,build_qc_report_csv,results/build_qc_report.csv,row,newer_than_processed,False,,disposition,,present,
+31,both,tmp_dup_file_classes_csv,results/tables/_tmp_dup_file_classes.csv,row,classification,a_same_participant_left_right_identical,,flag,a_same_participant_left_right_identical,present,
+31,both,tmp_dup_file_classes_csv,results/tables/_tmp_dup_file_classes.csv,row,measurement_cluster_size,0,,disposition,,present,cross-ID measurement cluster size 0 = content unique to this participant
+31,both,tmp_dup_file_classes_csv,results/tables/_tmp_dup_file_classes.csv,row,measurement_cluster_pids,,,disposition,,present,
+31,both,label_xlsx_diff_csv,data/processed/label_xlsx_diff.csv,n/a,flag_rows,none,,no_flag,,present,no discrepancy row recorded for this participant_id
+31,both,missing_data_report_csv,data/processed/missing_data_report.csv,n/a,flag_rows,none,,no_flag,,not_applicable,no discrepancy row recorded for this participant_id
+31,both,excluded_records_xlsx,results/tables/excluded_records_with_reasons.xlsx,n/a,listed,false,,not_listed,,present,participant is not on this list
+31,both,recollection_list_csv,results/tables/recollection_list.csv,n/a,listed,false,,not_listed,,present,participant is not on this list
+31,both,out_of_scope_excluded_csv,results/tables/out_of_scope_excluded.csv,n/a,listed,false,,not_listed,,present,participant is not on this list
+31,right,frozen_cutoff_rule,n/a (rule: MYOPIA_CUTOFF = -0.50 D),computed,sphere_to_class,-1.5000 D -> myopia,myopia,match,,derived_from_present_evidence,"read-only recomputation; no label, dataset or model was modified"
+31,left,frozen_cutoff_rule,n/a (rule: MYOPIA_CUTOFF = -0.50 D),computed,sphere_to_class,-1.7500 D -> myopia,myopia,match,,derived_from_present_evidence,"read-only recomputation; no label, dataset or model was modified"
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,row1,participant_id,,-3.2,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,row1,age,,-3.2,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,row1,gender,,-3.2,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,row1,sphere_od,,-3.2,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,row1,sphere_os,,-3.2,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,row1,near_accuracy,0.7200,,measurement,,present,
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,row1,near_response_time_ms,2857,,measurement,,present,
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,row1,far_accuracy,0.6400,,measurement,,present,
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,file,file_md5,55545c5c705d665dc24b43d8cd552f48,,hash,,present,
+209,left,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_left_myopia.csv,pair,left_right_byte_identical,true,,identical,flagged: left and right measurement files are byte-identical,present,left and right files hash to the same MD5
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,row1,participant_id,,-3.25,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,row1,age,,-3.25,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,row1,gender,,-3.25,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,row1,sphere_od,,-3.25,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,row1,sphere_os,,-3.25,blank_by_design,,present,all 958 raw measurement CSVs carry blank identity/sphere columns
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,row1,near_accuracy,0.7200,,measurement,,present,
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,row1,near_response_time_ms,2857,,measurement,,present,
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,row1,far_accuracy,0.6400,,measurement,,present,
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,file,file_md5,55545c5c705d665dc24b43d8cd552f48,,hash,,present,
+209,right,raw_measurement_csv,data/raw/real_participant/myopia/p(209)_right_myopia.csv,pair,left_right_byte_identical,true,,identical,flagged: left and right measurement files are byte-identical,present,left and right files hash to the same MD5
+209,both,label_xlsx,data/raw/label.xlsx,n/a,row_presence,absent,,missing,ID absent from label.xlsx,missing,no row for this participant_id
+209,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-11-14 13:52:54.211000),row_presence,present,,present,,present,dx=Myopia (Nearsightedness)
+209,right,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-11-14 13:52:54.211000),Sphere OD (Right Eye),-3.25,-3.25,match,,present,OD=right eye
+209,left,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-11-14 13:52:54.211000),Sphere OS (Left Eye),-3.2,-3.2,match,,present,OS=left eye
+209,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-11-14 13:52:54.211000),Age,23,23.0,match,,present,
+209,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-11-14 13:52:54.211000),Gender,Female,Female,match,,present,
+209,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-11-14 13:52:54.211000),diagnosis,Myopia (Nearsightedness),myopia,match,,present,
+209,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-11-14 13:52:54.211000),Date of Test,2026-11-14 00:00:00,,metadata,,present,
+209,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-11-14 13:52:54.211000),Timestamp,2026-11-14 13:52:54.211000,,metadata,,present,
+209,both,blank_quiz_xlsx,data/raw/Blank Quiz (Responses).xlsx,row(ts=2026-11-14 13:52:54.211000),DIU Student ID,,,metadata,,missing,
+209,left,real_participants_csv,data/raw/real_participants.csv,n/a,row_presence,absent,-3.2,missing,participant absent from labelled raw aggregate,missing,
+209,right,real_participants_csv,data/raw/real_participants.csv,n/a,row_presence,absent,-3.25,missing,participant absent from labelled raw aggregate,missing,
+209,left,real_participants_processed_csv,data/real_participants_processed.csv,n/a,row_presence,absent,-3.2,missing,,missing,
+209,right,real_participants_processed_csv,data/real_participants_processed.csv,n/a,row_presence,absent,-3.25,missing,,missing,
+209,left,prediction_dataset_csv,data/prediction_dataset.csv,row,sphere,,-3.2,blank,sphere blank in prediction input while eye_level carries a label,present,fully_model_ready=False; measurement_ready=True
+209,right,prediction_dataset_csv,data/prediction_dataset.csv,row,sphere,,-3.25,blank,sphere blank in prediction input while eye_level carries a label,present,fully_model_ready=False; measurement_ready=True
+209,right,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,sphere,-3.25,-3.25,reference,,present,label_source=Blank Quiz (per data_summary.md)
+209,right,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,label_class,myopia,,reference,,present,
+209,right,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,is_duplicate_content,0,,reference,,present,0 = not part of a cross-ID content cluster
+209,right,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,diagnosis,myopia,,reference,,present,
+209,left,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,sphere,-3.2,-3.2,reference,,present,label_source=Blank Quiz (per data_summary.md)
+209,left,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,label_class,myopia,,reference,,present,
+209,left,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,is_duplicate_content,0,,reference,,present,0 = not part of a cross-ID content cluster
+209,left,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,row,diagnosis,myopia,,reference,,present,
+209,both,eye_level_dataset_csv,data/processed/eye_level_dataset.csv,pair,left_vs_right_feature_columns_differing,0,0 = identical feature rows,identical_feature_rows,flagged: per-eye labels differ but feature rows are identical,present,41 measurement feature columns compared
+209,right,participant_level_dataset_csv,data/processed/participant_level_dataset.csv,row,power_right,-3.25,-3.25,match,,present,
+209,left,participant_level_dataset_csv,data/processed/participant_level_dataset.csv,row,power_left,-3.2,-3.2,match,,present,
+209,both,participant_level_dataset_csv,data/processed/participant_level_dataset.csv,row,status,included,,disposition,,present,
+209,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,excel_rows,1,,disposition,,present,
+209,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,raw_files,2,,disposition,,present,
+209,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,primary_eyes,2,,disposition,,present,
+209,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,file_dispositions,included_primary,,disposition,,present,
+209,both,dataset_reconciliation_xlsx,results/tables/dataset_reconciliation.xlsx,participant_level,any_review_required,False,,disposition,,present,
+209,left,build_qc_report_csv,results/build_qc_report.csv,row,outcome,unlabeled,,disposition,,present,
+209,left,build_qc_report_csv,results/build_qc_report.csv,row,reason,no_label_row,,flag,no_label_row,present,
+209,left,build_qc_report_csv,results/build_qc_report.csv,row,age_present,False,,disposition,,present,
+209,left,build_qc_report_csv,results/build_qc_report.csv,row,sphere_present,False,,disposition,,present,
+209,left,build_qc_report_csv,results/build_qc_report.csv,row,newer_than_processed,True,,disposition,,present,
+209,right,build_qc_report_csv,results/build_qc_report.csv,row,outcome,unlabeled,,disposition,,present,
+209,right,build_qc_report_csv,results/build_qc_report.csv,row,reason,no_label_row,,flag,no_label_row,present,
+209,right,build_qc_report_csv,results/build_qc_report.csv,row,age_present,False,,disposition,,present,
+209,right,build_qc_report_csv,results/build_qc_report.csv,row,sphere_present,False,,disposition,,present,
+209,right,build_qc_report_csv,results/build_qc_report.csv,row,newer_than_processed,True,,disposition,,present,
+209,both,tmp_dup_file_classes_csv,results/tables/_tmp_dup_file_classes.csv,row,classification,a_same_participant_left_right_identical,,flag,a_same_participant_left_right_identical,present,
+209,both,tmp_dup_file_classes_csv,results/tables/_tmp_dup_file_classes.csv,row,measurement_cluster_size,0,,disposition,,present,cross-ID measurement cluster size 0 = content unique to this participant
+209,both,tmp_dup_file_classes_csv,results/tables/_tmp_dup_file_classes.csv,row,measurement_cluster_pids,,,disposition,,present,
+209,both,label_xlsx_diff_csv,data/processed/label_xlsx_diff.csv,row,row_presence,field=row_presence; blank_quiz=present dx=myopia OD=-3.25 OS=-3.2; label_xlsx=absent; note=ID only in Blank Quiz,,flag,ID only in Blank Quiz,present,
+209,both,missing_data_report_csv,data/processed/missing_data_report.csv,row,label_xlsx_diff,category=label_xlsx_diff; location=label.xlsx vs Blank Quiz (Responses).xlsx; detail=ID only in Blank Quiz; raw_value=absent; reason=row_presence: blank='present dx=myopia OD=-3.25 OS=-3.2' label='absent'; action=audit_only,,flag,audit_only,present,
+209,both,excluded_records_xlsx,results/tables/excluded_records_with_reasons.xlsx,n/a,listed,false,,not_listed,,present,participant is not on this list
+209,both,recollection_list_csv,results/tables/recollection_list.csv,n/a,listed,false,,not_listed,,present,participant is not on this list
+209,both,out_of_scope_excluded_csv,results/tables/out_of_scope_excluded.csv,n/a,listed,false,,not_listed,,present,participant is not on this list
+209,right,frozen_cutoff_rule,n/a (rule: MYOPIA_CUTOFF = -0.50 D),computed,sphere_to_class,-3.2500 D -> myopia,myopia,match,,derived_from_present_evidence,"read-only recomputation; no label, dataset or model was modified"
+209,left,frozen_cutoff_rule,n/a (rule: MYOPIA_CUTOFF = -0.50 D),computed,sphere_to_class,-3.2000 D -> myopia,myopia,match,,derived_from_present_evidence,"read-only recomputation; no label, dataset or model was modified"

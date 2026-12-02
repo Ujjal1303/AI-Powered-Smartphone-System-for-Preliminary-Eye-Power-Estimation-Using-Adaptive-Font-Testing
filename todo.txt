@@ -1,0 +1,42 @@
+## ==========================================
+## VisionScreen Myopia — Full Pipeline
+## ==========================================
+
+## 1. Setup — Create virtual environment & install dependencies
+python -m venv venv
+venv\Scripts\activate
+pip install --upgrade pip
+pip install -r requirements.txt
+
+## 2. Rename raw CSVs to standardised format (PowerShell)
+powershell -ExecutionPolicy Bypass -File data/raw/scripts/rename_datasets.ps1
+
+## 3. Build combined dataset from label.xlsx + raw CSVs
+python src/build_real_dataset.py
+
+## 4. Process real data — feature engineering, label assignment
+python src/load_real_data.py
+
+## 5. (Optional) Combine individual participant CSVs
+python src/combine_participants.py
+
+## 6. Generate physics-based synthetic data
+python src/data_generator.py
+
+## 7. Generate CTGAN synthetic data (augments/generates dataset)
+python src/ctgan_generator.py
+
+## 8. Preprocess — StandardScaler, train/test split, save splits
+python src/preprocess.py
+
+## 9. Train models — LR, RF, XGBoost, NN + SHAP + uncertainty
+python src/train_models.py
+
+## 10. Generate visualisations and result tables
+python src/visualise_results.py
+
+## 11. Convert best model to TFLite for mobile deployment
+python src/convert_tflite.py
+
+## 12. (Optional) Sensitivity analysis for heuristic constants
+python src/sensitivity_analysis.py

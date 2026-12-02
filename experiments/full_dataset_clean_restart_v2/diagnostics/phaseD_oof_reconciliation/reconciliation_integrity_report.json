@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-11-29T01:13:54",
+  "expected_test_records": 291,
+  "actual_unique_test_records_in_oof": 290,
+  "missing_count": 1,
+  "missing_records": [
+    {
+      "participant_id": 320,
+      "eye": "right",
+      "outer_fold": 5,
+      "p3_source_file": "Normal/p(320)_right_normal.csv",
+      "p3_sphere": 0.0,
+      "inventory_sphere_raw": "nomal",
+      "inventory_sphere_parse_action": "unparseable",
+      "inventory_reg_eligible": false,
+      "inventory_cls_eligible": false,
+      "reason": "Excluded from supervised populations because sphere_raw=\"nomal\" was unparseable (sphere_parse_action=unparseable, sphere_parsed=NaN) in clean restart inventory/protocol manifest; therefore not regression/classification eligible and no OOF supervised prediction generated. Phase 3 had same raw value but parse_action zero_text->0.0 in its fold assignment, indicating parse-rule discrepancy across pipelines."
+    }
+  ],
+  "other_records_mapped_correctly": 1,
+  "fold_mismatches": 0,
+  "duplicate_prediction_rows": 0,
+  "reg_cls_key_sets_identical": true,
+  "notes": "Only participant 320 right eye (fold 5, Normal/p(320)_right_normal.csv, raw \"nomal\") missing. It exists in 958 inventory but is ineligible due unparseable sphere; excluded from 941/933 and from supervised OOF. All other 290 records map to correct Phase 3 fold with no duplicates/leakage evidence in this audit."
+}

@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-28T05:46:43",
+  "server": "Waitress 127.0.0.1:5000",
+  "browser": "Headless Edge CDP (real browser-triggered fetch)",
+  "pass": true,
+  "checks": {
+    "finishTest_auto_predict_modal_visible": true,
+    "prediction_content_has_sphere": true,
+    "prediction_content_has_probability_pct": true,
+    "prediction_content_has_myopia_probability_label": true,
+    "both_eye_modal_contains_OD_OS": true,
+    "browser_triggered_post_api_predict": true,
+    "right_only_prediction": {
+      "ok": true,
+      "n": 2,
+      "eyes": [
+        "left",
+        "right"
+      ],
+      "sphere": -2.826756883490192,
+      "label": "Myopia"
+    },
+    "left_only_prediction": {
+      "ok": true,
+      "n": 1,
+      "eyes": [
+        "left"
+      ],
+      "sphere": -2.4743032080690197,
+      "label": "Myopia"
+    },
+    "both_eye_prediction": {
+      "ok": true,
+      "n": 2,
+      "eyes": [
+        "left",
+        "right"
+      ]
+    },
+    "csv_download_preserved": true,
+    "no_console_errors": true,
+    "no_page_errors": true
+  },
+  "observed": {
+    "finishModal": true,
+    "finishHasSphere": true,
+    "finishHasProb": true,
+    "finishHasPct": true,
+    "bothStatus": "Participant P_UI | cutoff -0.5 D | eyes 2",
+    "bothContentHasOD": true,
+    "bothContentHasOS": true,
+    "dr": {
+      "ok": true,
+      "n": 2,
+      "eyes": [
+        "left",
+        "right"
+      ],
+      "sphere": -2.826756883490192,
+      "label": "Myopia"
+    },
+    "dl": {
+      "ok": true,
+      "n": 1,
+      "eyes": [
+        "left"
+      ],
+      "sphere": -2.4743032080690197,
+      "label": "Myopia"
+    },
+    "db": {
+      "ok": true,
+      "n": 2,
+      "eyes": [
+        "left",
+        "right"
+      ]
+    }
+  },
+  "request_count": 5,
+  "sample_prediction": [
+    {
+      "classification": {
+        "cutoff_d": -0.5,
+        "label_by_probability": "Myopia",
+        "label_by_sphere_cutoff": "Myopia",
+        "p_myopia_mean": 0.9959999999999999,
+        "p_myopia_std": 0.0020000000000000018,
+        "primary_model": "RandomForest_5fold_ensemble"
+      },
+      "eye": "right",
+      "eye_label": "OD (Right)",
+      "regression": {
+        "config_heterogeneity_disclosed": true,
+        "primary_model": "UV2_5fold_ensemble_heterogeneous_configs",
+        "sphere_d_mean": -2.477238716426251,
+        "sphere_d_std": 0.5344718486469074
+      },
+      "secondary_classification": {
+        "config_heterogeneity_disclosed": true,
+        "label_by_probability": "Myopia",
+        "model": "UV2_5fold_ensemble_heterogeneous_configs",
+        "p_myopia_mean": 0.9983939128410736,
+        "p_myopia_std": 0.0022350566483903844
+      },
+      "sphere_d_mean": -2.477238716426251,
+      "sphere_d_std": 0.5344718486469074
+    }
+  ],
+  "note": "Actual trained deployment artifacts used via Waitress /api/predict. No retraining, no artifact/preprocessing/cutoff changes."
+}

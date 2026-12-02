@@ -1,0 +1,17 @@
+current_field,type,phaseD_adapter_rule,supported,notes
+ok,bool,preserve,yes,
+model_version,string,set staging package/version,yes,must clearly identify staging artifact
+deployment_readiness,string,set staging_not_promoted,yes,never claim clinical/production readiness
+cutoff_D/cutoff_d,float,preserve -0.5,yes,frozen
+regression_unit,string,preserve D,yes,
+n_eyes,int,preserve,yes,
+results[].eye/eye_label,string,preserve,yes,
+results[].sphere_d_mean,float,map from verified regression output,conditional,D units required
+results[].sphere_d_std,float|null,ensemble std only else null+warning,conditional,no fabrication
+results[].confidence_interval_d,"[lo,hi]|null",only if statistically justified,conditional,no fabrication
+results[].classification.p_myopia_mean,float,predict_proba/predict_full verified,conditional,"[0,1]"
+results[].classification.p_myopia_std,float|null,ensemble std only else null,conditional,no fabrication
+results[].classification.label_by_probability,string,preserve with explicit threshold,yes,
+results[].classification.label_by_sphere_cutoff,string,preserve when sphere available,conditional,uses -0.50D
+results[].risk_level,string,preserve or explicitly version,conditional,no silent semantic change
+warnings/disclaimer,array/string,preserve + staging limitations,yes,"research-only, not promoted"

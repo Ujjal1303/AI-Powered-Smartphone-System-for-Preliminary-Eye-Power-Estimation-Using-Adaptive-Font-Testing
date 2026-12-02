@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\experiments\full_dataset_clean_restart_v2\phase_h8_2_security_remediation_r2\_run_model_tests.py", line 20, in <module>
+    p=p3_art/f'fold{fold}'/{task}/{model+'.joblib'}
+TypeError: unsupported operand type(s) for /: 'WindowsPath' and 'set'

@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-11-28T02:39:38.117735",
+  "seed": 42,
+  "myopia_cutoff": -0.5,
+  "n_outer": 5,
+  "n_inner": 5,
+  "gpu": {
+    "model": "RTX 4060 8GB",
+    "xgboost": "device=cuda,tree_method=hist",
+    "catboost": "task_type=GPU,devices=0 (if used by UV2 internal cat)",
+    "tf_mlp": "CPU",
+    "rf_lr": "CPU"
+  },
+  "files": {
+    "predictions": "results/phase3_run1/predictions/outer_test_predictions_all.csv",
+    "metrics_by_fold": "results/phase3_run1/tables/metrics_by_fold_and_pooled.csv",
+    "metrics_fold_mean_std": "results/phase3_run1/tables/metrics_fold_mean_std.csv",
+    "bootstrap": "results/phase3_run1/tables/participant_bootstrap_ci.csv",
+    "paired": "results/phase3_run1/tables/paired_uv1_vs_uv2.csv",
+    "selection": "results/phase3_run1/tables/uv2_inner_selection_log.csv",
+    "failures": "results/phase3_run1/logs/failures.json",
+    "gpu_log": "results/phase3_run1/logs/gpu_events.json",
+    "run_log": "results/phase3_run1/logs/run.log"
+  },
+  "n_predictions": 406,
+  "n_failures": 0,
+  "models": [
+    "Baseline_mean",
+    "Linear_Regression",
+    "MLP",
+    "Random_Forest",
+    "UV1",
+    "UV2",
+    "XGBoost"
+  ],
+  "tasks": [
+    "reg"
+  ]
+}

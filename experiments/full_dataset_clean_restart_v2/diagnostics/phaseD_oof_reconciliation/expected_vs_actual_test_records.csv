@@ -1,0 +1,292 @@
+participant_id,eye,outer_fold,p3_sphere,p3_label,p3_diagnosis,p3_source_file,p3_measurement_md5,in_phaseD_fold_assignments,in_phaseD_oof_predictions,in_full_958_inventory,inventory_sphere_raw,inventory_sphere_parsed,inventory_sphere_parse_action,inventory_diagnosis,inventory_reg_eligible,inventory_cls_eligible,inventory_eligibility_reasons,in_reg_population,in_cls_population,status
+4,right,1,-7.0,myopia,myopia,myopia/p(4)_right_myopia.csv,721ee2c10dd693a239ca5a85a6f20466,True,True,True,-7,-7.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+4,left,1,-6.75,myopia,myopia,myopia/p(4)_left_myopia.csv,af7aa65c4f26eaa93877100d769e8aac,True,True,True,-6.75,-6.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+7,right,2,-1.5,myopia,myopia,myopia/p(7)_right_myopia.csv,468725ac51b9b87ff45bb2eeebb3f814,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+7,left,2,-1.75,myopia,myopia,myopia/p(7)_left_myopia.csv,f8b872f7766bb65212d7ed71bfb7f437,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+8,right,3,-1.5,myopia,myopia,myopia/p(8)_right_myopia.csv,6ae7e92bc40cf293c2f2723c9ee4df8f,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+8,left,3,-1.75,myopia,myopia,myopia/p(8)_left_myopia.csv,127ded43224ec3a11f3c7192730140e2,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+9,right,4,-5.0,myopia,myopia,myopia/p(9)_right_myopia.csv,912379eb2d6b505aa61d97fa92352459,True,True,True,-5,-5.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+9,left,4,-4.5,myopia,myopia,myopia/p(9)_left_myopia.csv,eb7dccf79fb20c471bc93b9bc76dadf2,True,True,True,-4.5,-4.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+10,right,5,-4.5,myopia,myopia,myopia/p(10)_right_myopia.csv,776ec598b5eefb87972d3fd99a927516,True,True,True,-4.5,-4.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+10,left,5,-4.5,myopia,myopia,myopia/p(10)_left_myopia.csv,97cf894a6cfbc62c20bc7c9fe3d67565,True,True,True,-4.5,-4.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+13,right,2,-0.5,myopia,myopia,myopia/p(13)_right_myopia.csv,f00522957c6f1b1ef2259f8bfb517117,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+13,left,2,-0.75,myopia,myopia,myopia/p(13)_left_myopia.csv,2acbd5ec4cb21de955bb280ed17786b2,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+15,right,1,-1.25,myopia,myopia,myopia/p(15)_right_myopia.csv,12730282decfab28ca8a952d2863d787,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+15,left,1,-1.25,myopia,myopia,myopia/p(15)_left_myopia.csv,59fd18d71bd4a37647f6685e52787ca9,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+16,right,3,-0.25,myopia,myopia,myopia/p(16)_right_myopia.csv,c382294e8d64a80734e88e2f01e021a9,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+16,left,3,-0.25,myopia,myopia,myopia/p(16)_left_myopia.csv,d35037c01ab7af8eefb8fd8d4f80e5ae,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+17,right,4,-1.25,myopia,myopia,myopia/p(17)_right_myopia.csv,f1379a90be545a8008d6eb291b44268c,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+17,left,4,-1.25,myopia,myopia,myopia/p(17)_left_myopia.csv,00156af393bc5386bbad0c8bc8316420,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+20,right,5,-2.15,myopia,myopia,myopia/p(20)_right_myopia.csv,1e2331bd4611253f7f366b36c1c8ea46,True,True,True,–2.15,2.15,parsed_extract,myopia,True,True,eligible_for_available_modes,True,True,OK
+20,left,5,-1.75,myopia,myopia,myopia/p(20)_left_myopia.csv,6b774d528e13d3e49c78dada5fb65a2f,True,True,True,–1.75,1.75,parsed_extract,myopia,True,True,eligible_for_available_modes,True,True,OK
+25,right,3,-2.15,myopia,myopia,myopia/p(25)_right_myopia.csv,cba37d2673a494192bd9e521800930a9,True,True,True,–2.15,2.15,parsed_extract,myopia,True,True,eligible_for_available_modes,True,True,OK
+25,left,3,-1.75,myopia,myopia,myopia/p(25)_left_myopia.csv,63039a496b3d3ce2c11adf319c4065bc,True,True,True,–1.75,1.75,parsed_extract,myopia,True,True,eligible_for_available_modes,True,True,OK
+26,right,1,-2.75,myopia,myopia,myopia/p(26)_right_myopia.csv,e58a413932846bd4d059d35eb62330bc,True,True,True,-2.75,-2.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+26,left,1,-2.5,myopia,myopia,myopia/p(26)_left_myopia.csv,1ede5736e091f751da91bf42be5fa4f9,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+28,right,4,-3.0,myopia,myopia,myopia/p(28)_right_myopia.csv,0e8aa4b45bd61631ab320ae8cabd7e9d,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+28,left,4,-3.0,myopia,myopia,myopia/p(28)_left_myopia.csv,34c438cbc02eb5eb09f3d635eed3bd86,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+29,right,2,-3.25,myopia,myopia,myopia/p(29)_right_myopia.csv,f2de211b8d99421c086ffa5887c331c6,True,True,True,-3.25,-3.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+29,left,2,-3.0,myopia,myopia,myopia/p(29)_left_myopia.csv,5be24da43d6906f034a635d4a49f8df1,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+31,right,5,-1.5,myopia,myopia,myopia/p(31)_right_myopia.csv,b6dada8f8e932987c0589b78fab15def,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+31,left,5,-1.75,myopia,myopia,myopia/p(31)_left_myopia.csv,b6dada8f8e932987c0589b78fab15def,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+32,right,1,-2.5,myopia,myopia,myopia/p(32)_right_myopia.csv,18193bdc16a327c9445b379bc5558a8d,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+32,left,1,-2.25,myopia,myopia,myopia/p(32)_left_myopia.csv,7d67585c7ef9126ba55f60412adec5be,True,True,True,-2.25,-2.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+34,right,2,-3.25,myopia,myopia,myopia/p(34)_right_myopia.csv,95dea1aed04b42f90208144be0632f30,True,True,True,-3.25,-3.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+34,left,2,-3.0,myopia,myopia,myopia/p(34)_left_myopia.csv,21e39dc1c2d6d6535758a1ba68a3282a,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+35,right,3,-2.75,myopia,myopia,myopia/p(35)_right_myopia.csv,8b1c4d57907e4f20284d0d0a39869b81,True,True,True,-2.75,-2.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+35,left,3,-3.25,myopia,myopia,myopia/p(35)_left_myopia.csv,9c79485a3ace357ee73ff9b46a185fc0,True,True,True,-3.25,-3.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+36,right,4,0.0,normal,normal,Normal/p(36)_right_normal.csv,4151395540dfa3851f512fae18611fc2,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+36,left,4,0.0,normal,normal,Normal/p(36)_left_normal.csv,4151395540dfa3851f512fae18611fc2,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+38,right,5,-0.75,myopia,myopia,myopia/p(38)_right_myopia.csv,e169d47840a87376ebd7008365d90841,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+38,left,5,-0.75,myopia,myopia,myopia/p(38)_left_myopia.csv,23230ec018556f40c6280ce00eff81ce,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+42,right,1,-2.0,myopia,myopia,myopia/p(42)_right_myopia.csv,9493153d73e6eed6f4e24094112730d7,True,True,True,-2,-2.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+42,left,1,-2.0,myopia,myopia,myopia/p(42)_left_myopia.csv,2c940a280584490ade94244c7c1bbfad,True,True,True,-2,-2.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+43,right,2,-0.75,myopia,myopia,myopia/p(43)_right_myopia.csv,f8e3d527d879f65f0cd12f0d2dbfe077,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+43,left,2,-1.25,myopia,myopia,myopia/p(43)_left_myopia.csv,fae9aa9959644290b81070b34c838d8c,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+44,right,4,-1.25,myopia,myopia,myopia/p(44)_right_myopia.csv,a03a2cd6426a221473750f6d4b0a32bc,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+44,left,4,-1.5,myopia,myopia,myopia/p(44)_left_myopia.csv,5ae9f423e81f1d6544d3f1ad0a87d1ac,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+45,left,3,-1.25,myopia,myopia,myopia/p(45)_left_myopia.csv,50268f61b4b308234d475780254a2406,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+46,right,5,-1.5,myopia,myopia,myopia/p(46)_right_myopia.csv,c09f42ae5eeabb66fddd923ddb6237aa,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+46,left,5,-1.5,myopia,myopia,myopia/p(46)_left_myopia.csv,a9c6b0ddbea74cf1ade72e3ad52cddcd,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+47,right,1,-2.0,myopia,myopia,myopia/p(47)_right_myopia.csv,ba0b8488095af91a92de4dd5ef05db02,True,True,True,-2,-2.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+47,left,1,-1.5,myopia,myopia,myopia/p(47)_left_myopia.csv,89772921e128fb4aa2ce0d6ad85cc662,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+48,right,3,-2.5,myopia,myopia,myopia/p(48)_right_myopia.csv,9c0325d99c5319679fe3e890131302f8,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+48,left,3,-4.5,myopia,myopia,myopia/p(48)_left_myopia.csv,8ab33d90ea0bf6a6757f5727694feef0,True,True,True,-4.5,-4.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+49,right,2,-0.25,myopia,myopia,myopia/p(49)_right_myopia.csv,cfdbf2cdf54445205408fcebb0d7ef39,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+49,left,2,-0.25,myopia,myopia,myopia/p(49)_left_myopia.csv,47d17a2e2cc5c378ab51df85ee5427d5,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+50,right,4,-2.5,myopia,myopia,myopia/p(50)_right_myopia.csv,0f632adcffd578f06da6da667206df17,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+50,left,4,-2.5,myopia,myopia,myopia/p(50)_left_myopia.csv,0f632adcffd578f06da6da667206df17,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+87,right,5,-0.5,myopia,myopia,myopia/p(87)_right_myopia.csv,e110734cdc5088a02d211c5ceefc08b8,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+87,left,5,-0.35,myopia,myopia,myopia/p(87)_left_myopia.csv,1f8636297af9ce441472109a3c492a59,True,True,True,-0.35,-0.35,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+200,right,1,-1.25,myopia,myopia,myopia/p(200)_right_myopia.csv,1d7d2763132d591637e78b0b1c0482ee,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+200,left,1,-0.5,myopia,myopia,myopia/p(200)_left_myopia.csv,3b5e108801c09a32340461ce5145c7cf,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+201,right,2,-2.0,myopia,myopia,myopia/p(201)_right_myopia.csv,3fae232197c9706dda02f0a83f626137,True,True,True,-2,-2.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+202,right,5,-6.5,myopia,myopia,myopia/p(202)_right_myopia.csv,20c2a81870a593a988bf0ea7993df712,True,True,True,-6.5,-6.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+202,left,5,-6.5,myopia,myopia,myopia/p(202)_left_myopia.csv,3af16166fcdca5101fbef11206e353f7,True,True,True,-6.5,-6.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+203,right,3,-1.0,myopia,myopia,myopia/p(203)_right_myopia.csv,d6e0bcbd502c3c5710ce64ef85bb49a0,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+203,left,3,-1.25,myopia,myopia,myopia/p(203)_left_myopia.csv,8d74b9d5988787996383251d2ed11f2d,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+204,right,4,-1.0,myopia,myopia,myopia/p(204)_right_myopia.csv,9720f853735d0ba98f63a0fc1c7da5ff,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+204,left,4,-1.0,myopia,myopia,myopia/p(204)_left_myopia.csv,6296252facd39256779d82b9995f18f5,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+205,right,1,-4.5,myopia,myopia,myopia/p(205)_right_myopia.csv,d41ed0dffefc7c531a6486c88c9f76ca,True,True,True,-450,-4.5,fixed_div100,myopia,True,True,eligible_for_available_modes,True,True,OK
+205,left,1,-3.5,myopia,myopia,myopia/p(205)_left_myopia.csv,db6fce7f604d6fca709ab2ba77da24e7,True,True,True,-350,-3.5,fixed_div100,myopia,True,True,eligible_for_available_modes,True,True,OK
+209,right,2,-3.25,myopia,myopia,myopia/p(209)_right_myopia.csv,af42c5d9aed4105ff6ed2b9880ed596b,True,True,True,-3.25,-3.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+209,left,2,-3.2,myopia,myopia,myopia/p(209)_left_myopia.csv,af42c5d9aed4105ff6ed2b9880ed596b,True,True,True,-3.2,-3.2,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+210,right,3,-3.0,myopia,myopia,myopia/p(210)_right_myopia.csv,d7012b518547f16fc4fc6e83afcc29ed,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+210,left,3,-3.0,myopia,myopia,myopia/p(210)_left_myopia.csv,6fe291c128fd84636afbf6bc6c66981a,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+211,right,4,-0.5,myopia,myopia,myopia/p(211)_right_myopia.csv,562bc327720ce056a8baf85e3efce2f7,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+211,left,4,-0.5,myopia,myopia,myopia/p(211)_left_myopia.csv,11c35fecf6d7cd0c2b7a47972a4166e0,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+212,right,5,-1.75,myopia,myopia,myopia/p(212)_right_myopia.csv,16bba80725ce351064b65c4efe750ec9,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+212,left,5,-1.5,myopia,myopia,myopia/p(212)_left_myopia.csv,bb958f0b880ce04f1f43354f3d6dfec4,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+216,right,3,-4.0,myopia,myopia,myopia/p(216)_right_myopia.csv,e8bd1b912db25a7ccbed1f9558113542,True,True,True,-4,-4.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+216,left,3,-3.75,myopia,myopia,myopia/p(216)_left_myopia.csv,af02e267cb5b68ff63b0a209df1c4248,True,True,True,-3.75,-3.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+220,right,1,0.0,normal,normal,Normal/p(220)_right_normal.csv,be86396d002c4f4ff1c10693b6dcc1c0,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+220,left,1,0.0,normal,normal,Normal/p(220)_left_normal.csv,be86396d002c4f4ff1c10693b6dcc1c0,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+221,right,4,-2.0,myopia,myopia,myopia/p(221)_right_myopia.csv,7c39829f706bf8ba8d8774c76a4e7c65,True,True,True,-2,-2.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+221,left,4,-1.0,myopia,myopia,myopia/p(221)_left_myopia.csv,066aa0b2095ff8587798170553f8c885,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+222,right,2,0.0,normal,normal,Normal/p(222)_right_normal.csv,d1fb237830806164b0be1f4f4991fd8a,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+222,left,2,0.0,normal,normal,Normal/p(222)_left_normal.csv,d1fb237830806164b0be1f4f4991fd8a,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+223,right,5,-4.0,myopia,myopia,myopia/p(223)_right_myopia.csv,36740fab3048798307f9a3421acc7fd5,True,True,True,-4,-4.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+224,right,2,-3.25,myopia,myopia,myopia/p(224)_right_myopia.csv,2a5e1deb1a0fcfaa922199db36291bf4,True,True,True,-3.25,-3.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+224,left,2,-3.25,myopia,myopia,myopia/p(224)_left_myopia.csv,796e80eddd23ad16f3f258159060f0a7,True,True,True,-3.25,-3.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+225,right,1,-7.0,myopia,myopia,myopia/p(225)_right_myopia.csv,080c5c9f09a36b21121de9949eb039a4,True,True,True,-7,-7.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+225,left,1,-3.0,myopia,myopia,myopia/p(225)_left_myopia.csv,978c459c198aee929c142241ac896088,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+228,right,3,-7.75,myopia,myopia,myopia/p(228)_right_myopia.csv,83f6796b49eb7025fe2aabb0f381d87c,True,True,True,-7.75,-7.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+228,left,3,-8.0,myopia,myopia,myopia/p(228)_left_myopia.csv,9cd6886a996637ff2e1a2b0e282342be,True,True,True,-8,-8.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+229,right,5,-8.0,myopia,myopia,myopia/p(229)_right_myopia.csv,722bef18810bac399a7b7047fd3341fb,True,True,True,-8,-8.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+229,left,5,-8.0,myopia,myopia,myopia/p(229)_left_myopia.csv,d7bc7c388ac7591bda324c67e6acddd9,True,True,True,-8,-8.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+230,right,4,-6.0,myopia,myopia,myopia/p(230)_right_myopia.csv,58c8529ede50b671699d5c34b833ed30,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+230,left,4,-6.0,myopia,myopia,myopia/p(230)_left_myopia.csv,34bd03369e6fce8f14566b0e66f3e5df,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+231,right,4,-1.25,myopia,myopia,myopia/p(231)_right_myopia.csv,d19220791a4b67e93cfcea5f5edcfd8e,True,True,True,-1.25,-1.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+231,left,4,-1.5,myopia,myopia,myopia/p(231)_left_myopia.csv,54bb3c0423b807a4715aa3e44669134f,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+232,right,1,-1.75,myopia,myopia,myopia/p(232)_right_myopia.csv,0f4281e721eafa7a7a6e5758f9eeff2b,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+232,left,1,-0.75,myopia,myopia,myopia/p(232)_left_myopia.csv,88e2f630160d10ba5c07044610987afd,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+233,right,2,0.0,normal,normal,Normal/p(233)_right_normal.csv,2191893e4cb9f2188499f62f7a8d6a45,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+233,left,2,0.0,normal,normal,Normal/p(233)_left_normal.csv,2191893e4cb9f2188499f62f7a8d6a45,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+234,right,3,0.0,normal,normal,Normal/p(234)_right_normal.csv,0fe5ecb677045fcac803d546b0026f7a,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+234,left,3,0.0,normal,normal,Normal/p(234)_left_normal.csv,0fe5ecb677045fcac803d546b0026f7a,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+235,right,5,-5.0,myopia,myopia,myopia/p(235)_right_myopia.csv,dab66335ff5d0aa018384383f5073a4d,True,True,True,-5,-5.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+235,left,5,-4.75,myopia,myopia,myopia/p(235)_left_myopia.csv,4897fa9af345c700b2af71c0bae565c6,True,True,True,-4.75,-4.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+236,right,2,0.0,normal,normal,Normal/p(236)_right_normal.csv,547e9f5423dfdcec83381b9dc1c5fc01,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+236,left,2,0.0,normal,normal,Normal/p(236)_left_normal.csv,547e9f5423dfdcec83381b9dc1c5fc01,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+237,right,4,0.0,normal,normal,Normal/p(237)_right_normal.csv,cbca10ae874d5271799d836d9a157086,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+237,left,4,0.0,normal,normal,Normal/p(237)_left_normal.csv,cbca10ae874d5271799d836d9a157086,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+239,right,1,0.0,normal,normal,Normal/p(239)_right_normal.csv,91bd928459ab3c2ae293b1df66972445,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+239,left,1,0.0,normal,normal,Normal/p(239)_left_normal.csv,91bd928459ab3c2ae293b1df66972445,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+240,right,3,0.0,normal,normal,Normal/p(240)_right_normal.csv,2a161ab118730e651ea7e841a4171033,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+240,left,3,0.0,normal,normal,Normal/p(240)_left_normal.csv,2a161ab118730e651ea7e841a4171033,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+241,right,5,-5.75,myopia,myopia,myopia/p(241)_right_myopia.csv,7a49df9794eb17bbfafd3d9b1bcfced1,True,True,True,-5.75,-5.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+241,left,5,-6.25,myopia,myopia,myopia/p(241)_left_myopia.csv,1d6b44187ac584c11dcb4f91fb093101,True,True,True,-6.25,-6.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+244,right,2,0.0,normal,normal,Normal/p(244)_right_normal.csv,c2736d3ebc69bc7f3fba04b7cc5f4079,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+244,left,2,0.0,normal,normal,Normal/p(244)_left_normal.csv,c2736d3ebc69bc7f3fba04b7cc5f4079,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+245,right,4,0.0,normal,normal,Normal/p(245)_right_normal.csv,4b8ce03c5a2a3d9b48748bdd17a96310,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+245,left,4,0.0,normal,normal,Normal/p(245)_left_normal.csv,4b8ce03c5a2a3d9b48748bdd17a96310,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+246,right,5,-5.75,myopia,myopia,myopia/p(246)_right_myopia.csv,fdb643160db846d50ad23febe6b0be45,True,True,True,-5.75,-5.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+246,left,5,-6.0,myopia,myopia,myopia/p(246)_left_myopia.csv,c03249134dea78fcf70e4fac3e2eb676,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+247,right,1,-1.75,myopia,myopia,myopia/p(247)_right_myopia.csv,d385d401fb7694485948e40524665226,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+247,left,1,-1.75,myopia,myopia,myopia/p(247)_left_myopia.csv,0f10a6a1a6c5825bdd187f0908b7f5a8,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+248,right,3,-0.25,myopia,myopia,myopia/p(248)_right_myopia.csv,25c52bdb3ea99d309985e82c936784df,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+248,left,3,-0.25,myopia,myopia,myopia/p(248)_left_myopia.csv,deba920d62bae50957bd875f79cce47d,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+249,right,2,-0.25,myopia,myopia,myopia/p(249)_right_myopia.csv,0468d61b1870f84357f25c6770a83313,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+249,left,2,-0.25,myopia,myopia,myopia/p(249)_left_myopia.csv,64873abf20018c21e6d295dee2992935,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+251,right,1,0.0,normal,normal,Normal/p(251)_right_normal.csv,ca4cd5f49876381ca0fa9829b3e6b582,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+251,left,1,0.0,normal,normal,Normal/p(251)_left_normal.csv,ca4cd5f49876381ca0fa9829b3e6b582,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+252,right,4,-1.75,myopia,myopia,myopia/p(252)_right_myopia.csv,6a9fd59825add89be359049c6a58f282,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+252,left,4,-1.75,myopia,myopia,myopia/p(252)_left_myopia.csv,3b9bb609d4ce8ed7135d909c181a755f,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+253,right,5,0.0,normal,normal,Normal/p(253)_right_normal.csv,d0fadf2e2267e5e0a4099dfe6de3f0d5,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+253,left,5,0.0,normal,normal,Normal/p(253)_left_normal.csv,d0fadf2e2267e5e0a4099dfe6de3f0d5,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+254,right,3,-2.25,myopia,myopia,myopia/p(254)_right_myopia.csv,cca24b4979f7d3d2442acef1037f4e3e,True,True,True,-2.25,-2.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+254,left,3,-2.0,myopia,myopia,myopia/p(254)_left_myopia.csv,a7f27a38a8f7226c3b3c419fa0ad810a,True,True,True,-2,-2.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+255,right,1,-0.75,myopia,myopia,myopia/p(255)_right_myopia.csv,5491d80536d8b2f1984f41a9cd929f65,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+255,left,1,-0.75,myopia,myopia,myopia/p(255)_left_myopia.csv,4943ca3997f7b096677378eaa6b21556,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+257,right,2,-0.75,myopia,myopia,myopia/p(257)_right_myopia.csv,02de14b50d8f7a6b1050285b552c6516,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+257,left,2,-1.0,myopia,myopia,myopia/p(257)_left_myopia.csv,7dfd0f05b96a741e5a36c2ba25a90630,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+258,right,3,-1.75,myopia,myopia,myopia/p(258)_right_myopia.csv,c420fd9586077c50dc9ee505073b0e16,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+258,left,3,-1.75,myopia,myopia,myopia/p(258)_left_myopia.csv,42f2fe38c0fab55570b449b46bb19e25,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+259,right,4,-3.5,myopia,myopia,myopia/p(259)_right_myopia.csv,13e157eb9f0383bb5c5334483bd95990,True,True,True,-3.5,-3.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+259,left,4,-3.5,myopia,myopia,myopia/p(259)_left_myopia.csv,9c3fbbe08dab7635fdef78e2436e1a92,True,True,True,-3.5,-3.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+260,right,5,0.0,normal,normal,Normal/p(260)_right_normal.csv,50fa605e095ca94d02df3be92e32eb5b,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+260,left,5,0.0,normal,normal,Normal/p(260)_left_normal.csv,50fa605e095ca94d02df3be92e32eb5b,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+261,right,1,0.0,normal,normal,Normal/p(261)_right_normal.csv,e5282efc3a4101163f289aa836f3fc12,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+261,left,1,0.0,normal,normal,Normal/p(261)_left_normal.csv,e5282efc3a4101163f289aa836f3fc12,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+262,right,2,-2.5,myopia,myopia,myopia/p(262)_right_myopia.csv,4ab831a018ee786adc4e76a8d56c200c,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+262,left,2,-2.5,myopia,myopia,myopia/p(262)_left_myopia.csv,2f550889fe4be135fe82f6e537998be3,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+263,right,4,-0.25,myopia,myopia,myopia/p(263)_right_myopia.csv,4f33d5c1b90d06ec707f0abc6cb92769,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+265,right,3,-0.75,myopia,myopia,myopia/p(265)_right_myopia.csv,d3062d158dcd6af3e752223c5beb94de,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+265,left,3,-0.75,myopia,myopia,myopia/p(265)_left_myopia.csv,18e5801e8260b4fded91847737785444,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+266,right,5,-3.25,myopia,myopia,myopia/p(266)_right_myopia.csv,ae5935cc6db256af34abd8e7a93e38be,True,True,True,-3.25,-3.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+266,left,5,-3.75,myopia,myopia,myopia/p(266)_left_myopia.csv,4e9122f19f0bd8f5040d5d98ffb1e157,True,True,True,-3.75,-3.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+267,right,1,-0.5,myopia,myopia,myopia/p(267)_right_myopia.csv,a5f43999d2f345e15184006e8d00f4f0,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+267,left,1,-0.5,myopia,myopia,myopia/p(267)_left_myopia.csv,9de0766215c077bd2b3ce710d4d464cf,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+268,right,4,0.0,normal,normal,Normal/p(268)_right_normal.csv,b03540f436c815b1dc41846be4ecc66e,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+268,left,4,0.0,normal,normal,Normal/p(268)_left_normal.csv,b03540f436c815b1dc41846be4ecc66e,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+271,right,5,0.0,normal,normal,Normal/p(271)_right_normal.csv,ca8be17a7ed08a23323d8b26fb2c3916,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+271,left,5,0.0,normal,normal,Normal/p(271)_left_normal.csv,ca8be17a7ed08a23323d8b26fb2c3916,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+272,right,2,0.0,normal,normal,Normal/p(272)_right_normal.csv,610cbb911f0e836610bfb913e288b16b,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+272,left,2,0.0,normal,normal,Normal/p(272)_left_normal.csv,610cbb911f0e836610bfb913e288b16b,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+273,right,3,0.0,normal,normal,Normal/p(273)_right_normal.csv,eabdddc5c82a7c48b1d5e220621d6568,True,True,True,normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+273,left,3,0.0,normal,normal,Normal/p(273)_left_normal.csv,eabdddc5c82a7c48b1d5e220621d6568,True,True,True,normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+275,right,1,0.0,normal,normal,Normal/p(275)_right_normal.csv,2b00f2a42cbc5ee291185038feaeeaa6,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+275,left,1,0.0,normal,normal,Normal/p(275)_left_normal.csv,2b00f2a42cbc5ee291185038feaeeaa6,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+281,right,3,0.0,normal,normal,Normal/p(281)_right_normal.csv,8ad7c3c9659256d95931937743126957,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+281,left,3,0.0,normal,normal,Normal/p(281)_left_normal.csv,8ad7c3c9659256d95931937743126957,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+282,right,2,0.0,normal,normal,Normal/p(282)_right_normal.csv,c489065e3686f0492b9a84ac8b44ec24,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+282,left,2,0.0,normal,normal,Normal/p(282)_left_normal.csv,c489065e3686f0492b9a84ac8b44ec24,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+283,right,4,0.0,normal,normal,Normal/p(283)_right_normal.csv,c990edf7816221efceb0a1ba6bfdd0eb,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+283,left,4,0.0,normal,normal,Normal/p(283)_left_normal.csv,c990edf7816221efceb0a1ba6bfdd0eb,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+284,right,5,0.0,normal,normal,Normal/p(284)_right_normal.csv,b9b66bd4083adfd158900808c89ce166,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+284,left,5,0.0,normal,normal,Normal/p(284)_left_normal.csv,b9b66bd4083adfd158900808c89ce166,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+285,right,4,0.0,normal,normal,Normal/p(285)_right_normal.csv,05d8f45a234f7b091d9f54ea765a11fe,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+285,left,4,0.0,normal,normal,Normal/p(285)_left_normal.csv,05d8f45a234f7b091d9f54ea765a11fe,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+286,right,1,0.0,normal,normal,Normal/p(286)_right_normal.csv,b6fc284da7511b925108b5a52e953561,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+286,left,1,0.0,normal,normal,Normal/p(286)_left_normal.csv,b6fc284da7511b925108b5a52e953561,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+290,right,2,0.0,normal,normal,Normal/p(290)_right_normal.csv,18f235fbd13739ed70f67a6b8abb4514,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+290,left,2,0.0,normal,normal,Normal/p(290)_left_normal.csv,18f235fbd13739ed70f67a6b8abb4514,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+293,right,3,-1.0,myopia,myopia,myopia/p(293)_right_myopia.csv,7b904a9529f5fd47ddd14715f6e684d8,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+293,left,3,-3.0,myopia,myopia,myopia/p(293)_left_myopia.csv,c3f6cd7d652fe9b1a52b0d29f9fe9256,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+294,right,5,0.0,normal,normal,Normal/p(294)_right_normal.csv,8da4ff49314457a96f13782c38b22a37,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+294,left,5,0.0,normal,normal,Normal/p(294)_left_normal.csv,8da4ff49314457a96f13782c38b22a37,True,True,True, Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+296,right,1,-3.75,myopia,myopia,myopia/p(296)_right_myopia.csv,b4f85c6385ed6de97bae33aee8db795f,True,True,True,-3.75,-3.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+296,left,1,-3.75,myopia,myopia,myopia/p(296)_left_myopia.csv,e185fa3bed1e7af0a13327b58b6c7f3a,True,True,True,-3.75,-3.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+300,right,4,-6.5,myopia,myopia,myopia/p(300)_right_myopia.csv,ad5c96fa2b5a417c94b133e3dd7d9352,True,True,True,-6.5,-6.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+300,left,4,-6.0,myopia,myopia,myopia/p(300)_left_myopia.csv,79131815da14c3c7cd45a470ffc48db9,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+301,right,2,-1.5,myopia,myopia,myopia/p(301)_right_myopia.csv,98b5a1279ee67e2b59031339713b843d,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+301,left,2,-1.5,myopia,myopia,myopia/p(301)_left_myopia.csv,3daf5c3405ecd1398cbef11c1cdbfc01,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+305,right,3,-0.25,myopia,myopia,myopia/p(305)_right_myopia.csv,f1dcb8b074830d1a244b5020731efb1d,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+305,left,3,-0.25,myopia,myopia,myopia/p(305)_left_myopia.csv,03c7815b6043d2dcef2ac6564677680f,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+306,right,5,0.0,normal,normal,Normal/p(306)_right_normal.csv,117858c00168710fa5b953ca1fdb5210,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+306,left,5,0.0,normal,normal,Normal/p(306)_left_normal.csv,117858c00168710fa5b953ca1fdb5210,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+307,right,1,-0.5,myopia,myopia,myopia/p(307)_right_myopia.csv,64e21d88c7854b817986ea634edfdb8d,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+307,left,1,0.0,normal,myopia,myopia/p(307)_left_myopia.csv,d29bac837afd4c39e747c20dff5ff4cf,True,True,True,0,0.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+308,right,2,-5.0,myopia,myopia,myopia/p(308)_right_myopia.csv,c8fb28f8ecd0323e14451147a1fa1636,True,True,True,-5,-5.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+308,left,2,-5.0,myopia,myopia,myopia/p(308)_left_myopia.csv,46a6a3fb41256c9c4ea2b7ae06c23d37,True,True,True,-5,-5.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+309,right,3,-2.5,myopia,myopia,myopia/p(309)_right_myopia.csv,f468d933f7285b5cdfc57eafe7e776f8,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+309,left,3,-2.5,myopia,myopia,myopia/p(309)_left_myopia.csv,764ed8776a132988ed41a9a9b1880bc7,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+310,right,4,0.0,normal,normal,Normal/p(310)_right_normal.csv,c587613e2d317c32b356c280134c764c,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+310,left,4,0.0,normal,normal,Normal/p(310)_left_normal.csv,c587613e2d317c32b356c280134c764c,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+311,right,5,-0.5,myopia,myopia,myopia/p(311)_right_myopia.csv,d9a841a8b8aa2a1502527f2425174043,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+311,left,5,-0.25,myopia,myopia,myopia/p(311)_left_myopia.csv,0886cf6fccc5b5354774af976148d510,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+312,right,1,-0.75,myopia,myopia,myopia/p(312)_right_myopia.csv,ef832c240e54d58118d8aee5bc682309,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+317,right,2,0.0,normal,normal,Normal/p(317)_right_normal.csv,6925ee332fa5d90451a9be3fda74f8fa,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+317,left,2,0.0,normal,normal,Normal/p(317)_left_normal.csv,6925ee332fa5d90451a9be3fda74f8fa,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+318,right,3,0.0,normal,normal,Normal/p(318)_right_normal.csv,ad4b60799237c3d69c5498991b7b71b4,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+318,left,3,0.0,normal,normal,Normal/p(318)_left_normal.csv,ad4b60799237c3d69c5498991b7b71b4,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+319,right,4,0.0,normal,normal,Normal/p(319)_right_normal.csv,38a8376f611ce955ec8e3e8a0e0ca7cb,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+319,left,4,0.0,normal,normal,Normal/p(319)_left_normal.csv,38a8376f611ce955ec8e3e8a0e0ca7cb,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+320,right,5,0.0,normal,normal,Normal/p(320)_right_normal.csv,412ad91f9d33cfb8a94cabad8826ca85,True,False,True,nomal,,unparseable,normal,False,False,eligible_for_available_modes,False,False,MISSING_FROM_OOF
+320,left,5,0.0,normal,normal,Normal/p(320)_left_normal.csv,412ad91f9d33cfb8a94cabad8826ca85,True,True,True,normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+329,left,1,0.0,normal,normal,Normal/p(329)_left_normal.csv,cb21ce7f6bf58edacbe5e8f9e6d781a8,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+347,right,2,-2.5,myopia,myopia,myopia/p(347)_right_myopia.csv,422d494dcc8a3af0a201be5887fc6ae9,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+347,left,2,-3.0,myopia,myopia,myopia/p(347)_left_myopia.csv,735df1229b32e87cac5e595cbe1df094,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+348,right,3,-6.0,myopia,myopia,myopia/p(348)_right_myopia.csv,6c45913e025af3d24679d5de4d936ec7,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+348,left,3,-6.0,myopia,myopia,myopia/p(348)_left_myopia.csv,a0754ff5b34518d4405976af5cf68c5f,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+349,right,4,-1.5,myopia,myopia,myopia/p(349)_right_myopia.csv,2345cf706c538e4fbba5769d0faf3065,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+349,left,4,-1.5,myopia,myopia,myopia/p(349)_left_myopia.csv,5dace2af01ffa8d29402ef69a47e34bc,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+352,right,5,0.0,normal,normal,Normal/p(352)_right_normal.csv,b410a94ed549075d67805e1230e63085,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+352,left,5,0.0,normal,normal,Normal/p(352)_left_normal.csv,b410a94ed549075d67805e1230e63085,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+354,right,2,0.0,normal,normal,Normal/p(354)_right_normal.csv,aaeecef1450cf99d08958b1eb6e93caf,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+354,left,2,0.0,normal,normal,Normal/p(354)_left_normal.csv,aaeecef1450cf99d08958b1eb6e93caf,True,True,True,Normal,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+363,right,1,0.0,normal,normal,Normal/p(363)_right_normal.csv,1a1444f38fae3e984e4e58fdd44bf117,True,True,True,normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+363,left,1,0.0,normal,normal,Normal/p(363)_left_normal.csv,1a1444f38fae3e984e4e58fdd44bf117,True,True,True,normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+371,right,3,-8.0,myopia,myopia,myopia/p(371)_right_myopia.csv,2d5a68c7eb1a567e4b670250231876d1,True,True,True,-8,-8.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+372,right,5,-0.25,myopia,myopia,myopia/p(372)_right_myopia.csv,4166ea9c3044eed26be501d6a9c4279f,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+372,left,5,-0.25,myopia,myopia,myopia/p(372)_left_myopia.csv,1878bff5834cb6b23531b2cd990e79fc,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+373,right,4,-6.0,myopia,myopia,myopia/p(373)_right_myopia.csv,bccbae6d229421ff880fe0761bfcc599,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+373,left,4,-6.0,myopia,myopia,myopia/p(373)_left_myopia.csv,c624505effd5eefd78fca21e19264e0a,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+374,right,1,-3.0,myopia,myopia,myopia/p(374)_right_myopia.csv,c648c04f7483fa108fe0b307ce15fdc8,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+374,left,1,-3.5,myopia,myopia,myopia/p(374)_left_myopia.csv,ae7079c627cb2beac833dae7e24a9bde,True,True,True,-3.5,-3.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+375,right,2,-4.25,myopia,myopia,myopia/p(375)_right_myopia.csv,8b8ff82414b22e2282af9eb75afcb480,True,True,True,-4.25,-4.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+375,left,2,-4.5,myopia,myopia,myopia/p(375)_left_myopia.csv,696a56526097d90de580f2ca1a55761c,True,True,True,-4.5,-4.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+376,right,5,-2.75,myopia,myopia,myopia/p(376)_right_myopia.csv,010884e087acb7ab7a5404c9a1086783,True,True,True,-2.75,-2.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+376,left,5,-2.25,myopia,myopia,myopia/p(376)_left_myopia.csv,7a7b8ad4467485a9d3fe7dc6bf5c9dbe,True,True,True,-2.25,-2.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+377,right,3,-0.5,myopia,myopia,myopia/p(377)_right_myopia.csv,5a8f1b4e5c770463ae4bd540d7d9aad1,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+377,left,3,-0.5,myopia,myopia,myopia/p(377)_left_myopia.csv,41ba65fe818d800fe348a3cdc02c10cf,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+378,right,4,-2.0,myopia,myopia,myopia/p(378)_right_myopia.csv,4b183b3499d8112bb71217091fe35e0e,True,True,True,-2,-2.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+378,left,4,-2.0,myopia,myopia,myopia/p(378)_left_myopia.csv,0a48721a3f78f030c37cfa50431fee49,True,True,True,-2,-2.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+379,right,3,-0.25,myopia,myopia,myopia/p(379)_right_myopia.csv,85fa7445a936cb3539e373f2ce79b324,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+379,left,3,-0.25,myopia,myopia,myopia/p(379)_left_myopia.csv,fdbacc1f44efa04331e293a79d49c0ad,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+380,right,1,-0.25,myopia,myopia,myopia/p(380)_right_myopia.csv,0d2ef9691a3537727d0cbe956c7187ce,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+380,left,1,-0.25,myopia,myopia,myopia/p(380)_left_myopia.csv,007055fb59f376a64807319aea5fc9ed,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+381,right,2,-4.5,myopia,myopia,myopia/p(381)_right_myopia.csv,1bec80d56247f5135ac785227d57e815,True,True,True,-4.5,-4.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+381,left,2,-4.5,myopia,myopia,myopia/p(381)_left_myopia.csv,60312fb88e750248d918ae04a412690c,True,True,True,-4.5,-4.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+382,right,5,-2.5,myopia,myopia,myopia/p(382)_right_myopia.csv,040b46bf8370f105386d509885622d62,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+382,left,5,-2.5,myopia,myopia,myopia/p(382)_left_myopia.csv,e6c40de24f729dcc5ea21985f2ea26bb,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+383,right,4,-5.0,myopia,myopia,myopia/p(383)_right_myopia.csv,fb1564ea7b06046d3eb6b5c2fbd469a9,True,True,True,-5,-5.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+383,left,4,-5.0,myopia,myopia,myopia/p(383)_left_myopia.csv,314415d5527a702c3be3bfb5ffe4b2b7,True,True,True,-5,-5.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+384,right,5,-6.5,myopia,myopia,myopia/p(384)_right_myopia.csv,9a08e5eda907bd020f4f73cdfbb18bfa,True,True,True,-6.5,-6.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+384,left,5,-7.0,myopia,myopia,myopia/p(384)_left_myopia.csv,a0b5001764f0c759dd6e84b2b4d4304f,True,True,True,-7,-7.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+385,right,1,-1.5,myopia,myopia,myopia/p(385)_right_myopia.csv,b20672529dacbeb99b331c5d1658c19d,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+385,left,1,-1.5,myopia,myopia,myopia/p(385)_left_myopia.csv,6b3a8a33e438482fec1f7e89e0d3ffb6,True,True,True,-1.5,-1.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+386,right,2,-3.0,myopia,myopia,myopia/p(386)_right_myopia.csv,502d9dbb1f83a090c304fbec6c9c6434,True,True,True,-3,-3.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+386,left,2,-3.5,myopia,myopia,myopia/p(386)_left_myopia.csv,60b79f583e2090a35144a9cd9cec7f60,True,True,True,-3.5,-3.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+387,right,3,-0.75,myopia,myopia,myopia/p(387)_right_myopia.csv,ed13ffd07fe52a25f6ca19d4f4261bb4,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+387,left,3,-0.75,myopia,myopia,myopia/p(387)_left_myopia.csv,15b6dfd47660f7504519aa79406d29a1,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+388,right,4,-2.25,myopia,myopia,myopia/p(388)_right_myopia.csv,ba0e8178f2e5c0c66fb0f05b57f18a9c,True,True,True,-2.25,-2.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+388,left,4,-2.5,myopia,myopia,myopia/p(388)_left_myopia.csv,9c28d3bd7dca4347b97277ac68543abf,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+389,right,4,-6.0,myopia,myopia,myopia/p(389)_right_myopia.csv,b383cf31cbdc9f7ac93f776edfce4e1a,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+389,left,4,-6.0,myopia,myopia,myopia/p(389)_left_myopia.csv,1c1e0287b84a2e8dc02c18d4f790c2d1,True,True,True,-6,-6.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+390,right,1,-0.25,myopia,myopia,myopia/p(390)_right_myopia.csv,2061983751956683e4bfce1e523de396,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+390,left,1,-0.25,myopia,myopia,myopia/p(390)_left_myopia.csv,691a1e94ae8ceae2b297c87f6fb0b396,True,True,True,-0.25,-0.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+391,right,2,-0.5,myopia,myopia,myopia/p(391)_right_myopia.csv,222e4819fea9c9255f176ffb5a8bb2a4,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+391,left,2,-0.5,myopia,myopia,myopia/p(391)_left_myopia.csv,bf3a080eb126fdfcd13f89bf0dac9817,True,True,True,-0.5,-0.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+392,right,3,-4.5,myopia,myopia,myopia/p(392)_right_myopia.csv,5a796d018f31757a8caa181c3704521a,True,True,True,-4.5,-4.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+392,left,3,-4.75,myopia,myopia,myopia/p(392)_left_myopia.csv,e84d3c221cb745cd635f84d8f5f2445a,True,True,True,-4.75,-4.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+393,right,5,-0.75,myopia,myopia,myopia/p(393)_right_myopia.csv,034be8ed78c0c86a3eb472f0a25e7b72,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+393,left,5,-0.75,myopia,myopia,myopia/p(393)_left_myopia.csv,034be8ed78c0c86a3eb472f0a25e7b72,True,True,True,-0.75,-0.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+394,right,1,-7.5,myopia,myopia,myopia/p(394)_right_myopia.csv,6efff1b7291e7a2a1c6e6dc54166503a,True,True,True,-7.5,-7.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+394,left,1,-7.5,myopia,myopia,myopia/p(394)_left_myopia.csv,0a1ba7b7401459e3cf8da0ff8064455b,True,True,True,-7.5,-7.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+395,right,5,-1.0,myopia,myopia,myopia/p(395)_right_myopia.csv,b1922b45793034356ba85ac47e02993e,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+395,left,5,-1.0,myopia,myopia,myopia/p(395)_left_myopia.csv,0e4769bc34781b82f785e546b3ccd68f,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+396,right,2,-1.0,myopia,myopia,myopia/p(396)_right_myopia.csv,8f7db232b6d3ca56ae050226a4623686,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+396,left,2,-1.0,myopia,myopia,myopia/p(396)_left_myopia.csv,2e510962104b3088f8a36243c1c2ddec,True,True,True,-1,-1.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+397,right,3,-2.5,myopia,myopia,myopia/p(397)_right_myopia.csv,0698a693ae9abf1e1935be3c02c18d32,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+397,left,3,-2.5,myopia,myopia,myopia/p(397)_left_myopia.csv,0698a693ae9abf1e1935be3c02c18d32,True,True,True,-2.5,-2.5,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+398,right,4,-3.25,myopia,myopia,myopia/p(398)_right_myopia.csv,3de8869646401c29de82324a75017edc,True,True,True,-3.25,-3.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+398,left,4,-3.25,myopia,myopia,myopia/p(398)_left_myopia.csv,3de8869646401c29de82324a75017edc,True,True,True,-3.25,-3.25,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+399,right,3,-4.0,myopia,myopia,myopia/p(399)_right_myopia.csv,59984cec2324ad94e969a3e3a6e67b53,True,True,True,-4,-4.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+399,left,3,-4.0,myopia,myopia,myopia/p(399)_left_myopia.csv,59984cec2324ad94e969a3e3a6e67b53,True,True,True,-4,-4.0,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+400,right,1,-1.75,myopia,myopia,myopia/p(400)_right_myopia.csv,f2678aee56a2a21634bd237d16b70a4d,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+400,left,1,-1.75,myopia,myopia,myopia/p(400)_left_myopia.csv,f2678aee56a2a21634bd237d16b70a4d,True,True,True,-1.75,-1.75,numeric_cell,myopia,True,True,eligible_for_available_modes,True,True,OK
+401,right,4,0.0,normal,normal,Normal/p(401)_right_normal.csv,7ef88493635d282a21946af568e9d4f7,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+401,left,4,0.0,normal,normal,Normal/p(401)_left_normal.csv,7ef88493635d282a21946af568e9d4f7,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+402,right,2,0.0,normal,normal,Normal/p(402)_right_normal.csv,547ad50a2205aefdf0a9e51b811f0182,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK
+402,left,2,0.0,normal,normal,Normal/p(402)_left_normal.csv,547ad50a2205aefdf0a9e51b811f0182,True,True,True,Normal ,0.0,zero_text,normal,True,True,eligible_for_available_modes,True,True,OK

@@ -1,0 +1,15 @@
+id,control,status,evidence,test_status
+AUTH-01,Authentication required for /api/predict,IMPLEMENTED,login_required decorator; session auth,PASS (test)
+AUTH-02,Secure password hashing,IMPLEMENTED,"PBKDF2-HMAC-SHA256, 200k iterations, per-user salt",PASS (code review)
+AUTH-03,No hardcoded credentials,IMPLEMENTED,bootstrap from env H8_BOOTSTRAP_USER/PASSWORD only,PASS (code review)
+AUTH-04,Session security,IMPLEMENTED,"HttpOnly, SameSite=Strict, Secure config, 30m timeout",PARTIAL (HTTPS env-dependent)
+AUTH-05,Logout/session expiration,IMPLEMENTED,/api/logout clears session; permanent lifetime configured,PASS (test)
+TLS-01,HTTPS enforcement,IMPLEMENTED_CONFIG,https_enforced in config; H8_TEST_MODE override for local test,PARTIAL (certs not provisioned)
+API-01,CSRF protection,IMPLEMENTED,X-CSRF-Token verified on predict,PASS (test)
+API-02,Rate limiting,IMPLEMENTED,in-memory per-IP+endpoint 30/min default,PASS (test)
+API-03,Strict input validation,EXISTING+KEPT,validation.py preserved; non-finite rejected,PASS (test)
+API-04,CORS allowlist,IMPLEMENTED,Origin allowlist from config; no wildcard,PASS (test)
+API-05,Request size limits,IMPLEMENTED,MAX_CONTENT_LENGTH 64KB,IMPLEMENTED
+API-06,Safe error responses,IMPLEMENTED,no tracebacks/secrets in API errors,PASS (code review)
+LOG-01,Sensitive logging minimized,PARTIAL,no input logging; login username logged; exception logged server-side,PARTIAL
+DEP-01,Dependency inventory/vuln audit,PARTIAL,inventory from requirements; no live CVE scan,REQUIRES_APPROVAL

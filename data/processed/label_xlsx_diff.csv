@@ -1,0 +1,625 @@
+participant_id,field,blank_quiz,label_xlsx,note
+1,row_presence,present dx=myopia OD=-5.5 OS=-5.5,absent,ID only in Blank Quiz
+86,row_presence,present dx=myopia OD=-3 OS=-3.25,absent,ID only in Blank Quiz
+90,diagnosis,normal,myopia,value differs
+90,sphere_od_raw,Normal ,-1.75,value differs
+90,sphere_os_raw,Normal,-2.25,value differs
+90,sphere_od_parsed,0.0,-1.75,parsed power differs
+90,sphere_os_parsed,0.0,-2.25,parsed power differs
+91,diagnosis,normal,myopia,value differs
+91,sphere_od_raw,Normal ,-3.25,value differs
+91,sphere_os_raw,Normal ,-2.75,value differs
+91,sphere_od_parsed,0.0,-3.25,parsed power differs
+91,sphere_os_parsed,0.0,-2.75,parsed power differs
+92,diagnosis,normal,myopia,value differs
+92,sphere_od_raw,Normal ,-1.5,value differs
+92,sphere_os_raw,Normal ,-1.5,value differs
+92,sphere_od_parsed,0.0,-1.5,parsed power differs
+92,sphere_os_parsed,0.0,-1.5,parsed power differs
+93,diagnosis,normal,myopia,value differs
+93,sphere_od_raw,normal,-2.25,value differs
+93,sphere_os_raw,normal,-2,value differs
+93,sphere_od_parsed,0.0,-2.25,parsed power differs
+93,sphere_os_parsed,0.0,-2.0,parsed power differs
+94,diagnosis,normal,myopia,value differs
+94,sphere_od_raw,Normal,-3,value differs
+94,sphere_os_raw,Normal,-3,value differs
+94,sphere_od_parsed,0.0,-3.0,parsed power differs
+94,sphere_os_parsed,0.0,-3.0,parsed power differs
+95,diagnosis,normal,myopia,value differs
+95,sphere_od_raw,Normal,-3.5,value differs
+95,sphere_os_raw,Normal,-3.5,value differs
+95,sphere_od_parsed,0.0,-3.5,parsed power differs
+95,sphere_os_parsed,0.0,-3.5,parsed power differs
+96,diagnosis,normal,myopia,value differs
+96,sphere_od_raw,Normal,-3,value differs
+96,sphere_os_raw,Normal,-3.25,value differs
+96,sphere_od_parsed,0.0,-3.0,parsed power differs
+96,sphere_os_parsed,0.0,-3.25,parsed power differs
+97,diagnosis,normal,myopia,value differs
+97,sphere_od_raw,Normal,-5,value differs
+97,sphere_os_raw,Normal,-5,value differs
+97,sphere_od_parsed,0.0,-5.0,parsed power differs
+97,sphere_os_parsed,0.0,-5.0,parsed power differs
+98,diagnosis,normal,myopia,value differs
+98,sphere_od_raw,Normal,-2.75,value differs
+98,sphere_os_raw,Normal,-2.75,value differs
+98,sphere_od_parsed,0.0,-2.75,parsed power differs
+98,sphere_os_parsed,0.0,-2.75,parsed power differs
+99,diagnosis,normal,myopia,value differs
+99,sphere_od_raw,Normal,-2.75,value differs
+99,sphere_os_raw,Normal,-2.75,value differs
+99,sphere_od_parsed,0.0,-2.75,parsed power differs
+99,sphere_os_parsed,0.0,-2.75,parsed power differs
+100,diagnosis,normal,myopia,value differs
+100,sphere_od_raw,Normal,-1.5,value differs
+100,sphere_os_raw,Normal,-1.75,value differs
+100,sphere_od_parsed,0.0,-1.5,parsed power differs
+100,sphere_os_parsed,0.0,-1.75,parsed power differs
+101,diagnosis,normal,myopia,value differs
+101,sphere_od_raw,Normal,-1.75,value differs
+101,sphere_os_raw,Normal,-2.25,value differs
+101,sphere_od_parsed,0.0,-1.75,parsed power differs
+101,sphere_os_parsed,0.0,-2.25,parsed power differs
+102,diagnosis,normal,myopia,value differs
+102,sphere_od_raw,Normal,-3.25,value differs
+102,sphere_os_raw,Normal,-2.75,value differs
+102,sphere_od_parsed,0.0,-3.25,parsed power differs
+102,sphere_os_parsed,0.0,-2.75,parsed power differs
+103,diagnosis,normal,myopia,value differs
+103,sphere_od_raw,Normal,-1.5,value differs
+103,sphere_os_raw,Normal,-1.5,value differs
+103,sphere_od_parsed,0.0,-1.5,parsed power differs
+103,sphere_os_parsed,0.0,-1.5,parsed power differs
+104,diagnosis,normal,myopia,value differs
+104,sphere_od_raw,Normal,-2.25,value differs
+104,sphere_os_raw,Normal,-2,value differs
+104,sphere_od_parsed,0.0,-2.25,parsed power differs
+104,sphere_os_parsed,0.0,-2.0,parsed power differs
+105,diagnosis,normal,myopia,value differs
+105,sphere_od_raw,Normal,-3,value differs
+105,sphere_os_raw,Normal,-3,value differs
+105,sphere_od_parsed,0.0,-3.0,parsed power differs
+105,sphere_os_parsed,0.0,-3.0,parsed power differs
+106,diagnosis,normal,myopia,value differs
+106,sphere_od_raw,Normal,-3.5,value differs
+106,sphere_os_raw,Normal,-3.5,value differs
+106,sphere_od_parsed,0.0,-3.5,parsed power differs
+106,sphere_os_parsed,0.0,-3.5,parsed power differs
+107,diagnosis,normal,myopia,value differs
+107,sphere_od_raw,Normal,-3,value differs
+107,sphere_os_raw,Normal,-3.25,value differs
+107,sphere_od_parsed,0.0,-3.0,parsed power differs
+107,sphere_os_parsed,0.0,-3.25,parsed power differs
+108,diagnosis,normal,myopia,value differs
+108,sphere_od_raw,Normal,-5,value differs
+108,sphere_os_raw,Normal,-5,value differs
+108,sphere_od_parsed,0.0,-5.0,parsed power differs
+108,sphere_os_parsed,0.0,-5.0,parsed power differs
+109,diagnosis,normal,myopia,value differs
+109,sphere_od_raw,Normal,-2.75,value differs
+109,sphere_os_raw,Normal,-2.75,value differs
+109,sphere_od_parsed,0.0,-2.75,parsed power differs
+109,sphere_os_parsed,0.0,-2.75,parsed power differs
+110,diagnosis,normal,myopia,value differs
+110,sphere_od_raw,Normal,-2.75,value differs
+110,sphere_os_raw,Normal,-2.75,value differs
+110,sphere_od_parsed,0.0,-2.75,parsed power differs
+110,sphere_os_parsed,0.0,-2.75,parsed power differs
+111,sphere_od_raw,-6,-1.5,value differs
+111,sphere_os_raw,-6,-1.75,value differs
+111,sphere_od_parsed,-6.0,-1.5,parsed power differs
+111,sphere_os_parsed,-6.0,-1.75,parsed power differs
+112,sphere_od_raw,-3,-1.75,value differs
+112,sphere_os_raw,-3.25,-2.25,value differs
+112,sphere_od_parsed,-3.0,-1.75,parsed power differs
+112,sphere_os_parsed,-3.25,-2.25,parsed power differs
+113,sphere_od_raw,-4,-3.25,value differs
+113,sphere_os_raw,-3.5,-2.75,value differs
+113,sphere_od_parsed,-4.0,-3.25,parsed power differs
+113,sphere_os_parsed,-3.5,-2.75,parsed power differs
+114,sphere_od_raw,-0.25,-1.5,value differs
+114,sphere_os_raw,-0.25,-1.5,value differs
+114,sphere_od_parsed,-0.25,-1.5,parsed power differs
+114,sphere_os_parsed,-0.25,-1.5,parsed power differs
+115,sphere_od_raw,-6,-2.25,value differs
+115,sphere_os_raw,-6,-2,value differs
+115,sphere_od_parsed,-6.0,-2.25,parsed power differs
+115,sphere_os_parsed,-6.0,-2.0,parsed power differs
+116,sphere_od_raw,-1.25,-3,value differs
+116,sphere_os_raw,-1.5,-3,value differs
+116,sphere_od_parsed,-1.25,-3.0,parsed power differs
+116,sphere_os_parsed,-1.5,-3.0,parsed power differs
+117,sphere_od_raw,-0.75,-3.5,value differs
+117,sphere_os_raw,-0.5,-3.5,value differs
+117,sphere_od_parsed,-0.75,-3.5,parsed power differs
+117,sphere_os_parsed,-0.5,-3.5,parsed power differs
+118,sphere_od_raw,-7.5,-3,value differs
+118,sphere_os_raw,-7,-3.25,value differs
+118,sphere_od_parsed,-7.5,-3.0,parsed power differs
+118,sphere_os_parsed,-7.0,-3.25,parsed power differs
+119,sphere_od_raw,-3.5,-5,value differs
+119,sphere_os_raw,-3.5,-5,value differs
+119,sphere_od_parsed,-3.5,-5.0,parsed power differs
+119,sphere_os_parsed,-3.5,-5.0,parsed power differs
+120,sphere_os_raw,-2.5,-2.75,value differs
+120,sphere_os_parsed,-2.5,-2.75,parsed power differs
+121,sphere_od_raw,-1.5,-2.75,value differs
+121,sphere_os_raw,-1.5,-2.75,value differs
+121,sphere_od_parsed,-1.5,-2.75,parsed power differs
+121,sphere_os_parsed,-1.5,-2.75,parsed power differs
+122,sphere_od_raw,-1.25,-1.5,value differs
+122,sphere_os_raw,-1.5,-1.75,value differs
+122,sphere_od_parsed,-1.25,-1.5,parsed power differs
+122,sphere_os_parsed,-1.5,-1.75,parsed power differs
+123,sphere_od_raw,-4,-1.75,value differs
+123,sphere_os_raw,-3.5,-2.25,value differs
+123,sphere_od_parsed,-4.0,-1.75,parsed power differs
+123,sphere_os_parsed,-3.5,-2.25,parsed power differs
+124,sphere_od_raw,-2.25,-3.25,value differs
+124,sphere_os_raw,-2,-2.75,value differs
+124,sphere_od_parsed,-2.25,-3.25,parsed power differs
+124,sphere_os_parsed,-2.0,-2.75,parsed power differs
+125,sphere_od_raw,-3.5,-1.5,value differs
+125,sphere_os_raw,-3.5,-1.5,value differs
+125,sphere_od_parsed,-3.5,-1.5,parsed power differs
+125,sphere_os_parsed,-3.5,-1.5,parsed power differs
+126,sphere_od_raw,-0.25,-2.25,value differs
+126,sphere_os_raw,-0.25,-2,value differs
+126,sphere_od_parsed,-0.25,-2.25,parsed power differs
+126,sphere_os_parsed,-0.25,-2.0,parsed power differs
+127,sphere_od_raw,-7.5,-3,value differs
+127,sphere_os_raw,-7,-3,value differs
+127,sphere_od_parsed,-7.5,-3.0,parsed power differs
+127,sphere_os_parsed,-7.0,-3.0,parsed power differs
+128,sphere_od_raw,-1.5,-3.5,value differs
+128,sphere_os_raw,-1.5,-3.5,value differs
+128,sphere_od_parsed,-1.5,-3.5,parsed power differs
+128,sphere_os_parsed,-1.5,-3.5,parsed power differs
+129,sphere_od_raw,-0.75,-3,value differs
+129,sphere_os_raw,-0.5,-3.25,value differs
+129,sphere_od_parsed,-0.75,-3.0,parsed power differs
+129,sphere_os_parsed,-0.5,-3.25,parsed power differs
+130,sphere_od_raw,-3.5,-5,value differs
+130,sphere_os_raw,-3.5,-5,value differs
+130,sphere_od_parsed,-3.5,-5.0,parsed power differs
+130,sphere_os_parsed,-3.5,-5.0,parsed power differs
+131,sphere_od_raw,-1,-2.75,value differs
+131,sphere_os_raw,-1,-2.75,value differs
+131,sphere_od_parsed,-1.0,-2.75,parsed power differs
+131,sphere_os_parsed,-1.0,-2.75,parsed power differs
+132,sphere_od_raw,-4,-2.75,value differs
+132,sphere_os_raw,-3.5,-2.75,value differs
+132,sphere_od_parsed,-4.0,-2.75,parsed power differs
+132,sphere_os_parsed,-3.5,-2.75,parsed power differs
+133,sphere_od_raw,-1.25,-1.5,value differs
+133,sphere_os_raw,-1.5,-1.75,value differs
+133,sphere_od_parsed,-1.25,-1.5,parsed power differs
+133,sphere_os_parsed,-1.5,-1.75,parsed power differs
+134,sphere_os_raw,-2,-2.25,value differs
+134,sphere_os_parsed,-2.0,-2.25,parsed power differs
+135,sphere_od_raw,-2.25,-3.25,value differs
+135,sphere_os_raw,-2,-2.75,value differs
+135,sphere_od_parsed,-2.25,-3.25,parsed power differs
+135,sphere_os_parsed,-2.0,-2.75,parsed power differs
+136,sphere_od_raw,-4.5,-1.5,value differs
+136,sphere_os_raw,-4,-1.5,value differs
+136,sphere_od_parsed,-4.5,-1.5,parsed power differs
+136,sphere_os_parsed,-4.0,-1.5,parsed power differs
+137,sphere_od_raw,-0.25,-2.25,value differs
+137,sphere_os_raw,-0.5,-2,value differs
+137,sphere_od_parsed,-0.25,-2.25,parsed power differs
+137,sphere_os_parsed,-0.5,-2.0,parsed power differs
+138,sphere_od_raw,-1.75,-3,value differs
+138,sphere_os_raw,-2,-3,value differs
+138,sphere_od_parsed,-1.75,-3.0,parsed power differs
+138,sphere_os_parsed,-2.0,-3.0,parsed power differs
+139,sphere_od_raw,-1,-3.5,value differs
+139,sphere_os_raw,-1,-3.5,value differs
+139,sphere_od_parsed,-1.0,-3.5,parsed power differs
+139,sphere_os_parsed,-1.0,-3.5,parsed power differs
+140,sphere_od_raw,-0.75,-3,value differs
+140,sphere_os_raw,-0.5,-3.25,value differs
+140,sphere_od_parsed,-0.75,-3.0,parsed power differs
+140,sphere_os_parsed,-0.5,-3.25,parsed power differs
+141,sphere_od_raw,-3.5,-5,value differs
+141,sphere_os_raw,-3.5,-5,value differs
+141,sphere_od_parsed,-3.5,-5.0,parsed power differs
+141,sphere_os_parsed,-3.5,-5.0,parsed power differs
+142,sphere_od_raw,-7.5,-2.75,value differs
+142,sphere_os_raw,-7,-2.75,value differs
+142,sphere_od_parsed,-7.5,-2.75,parsed power differs
+142,sphere_os_parsed,-7.0,-2.75,parsed power differs
+143,sphere_od_raw,-0.25,-2.75,value differs
+143,sphere_os_raw,-0.25,-2.75,value differs
+143,sphere_od_parsed,-0.25,-2.75,parsed power differs
+143,sphere_os_parsed,-0.25,-2.75,parsed power differs
+144,sphere_od_raw,-3.5,-1.5,value differs
+144,sphere_os_raw,-3.5,-1.75,value differs
+144,sphere_od_parsed,-3.5,-1.5,parsed power differs
+144,sphere_os_parsed,-3.5,-1.75,parsed power differs
+145,sphere_od_raw,-2.75,-1.75,value differs
+145,sphere_os_raw,-2.5,-2.25,value differs
+145,sphere_od_parsed,-2.75,-1.75,parsed power differs
+145,sphere_os_parsed,-2.5,-2.25,parsed power differs
+146,sphere_od_raw,-1.25,-3.25,value differs
+146,sphere_os_raw,-1.5,-2.75,value differs
+146,sphere_od_parsed,-1.25,-3.25,parsed power differs
+146,sphere_os_parsed,-1.5,-2.75,parsed power differs
+147,sphere_od_raw,-7.5,-1.5,value differs
+147,sphere_os_raw,-7,-1.5,value differs
+147,sphere_od_parsed,-7.5,-1.5,parsed power differs
+147,sphere_os_parsed,-7.0,-1.5,parsed power differs
+148,sphere_od_raw,-4,-2.25,value differs
+148,sphere_os_raw,-3.5,-2,value differs
+148,sphere_od_parsed,-4.0,-2.25,parsed power differs
+148,sphere_os_parsed,-3.5,-2.0,parsed power differs
+149,sphere_od_raw,-4.5,-3,value differs
+149,sphere_os_raw,-4,-3,value differs
+149,sphere_od_parsed,-4.5,-3.0,parsed power differs
+149,sphere_os_parsed,-4.0,-3.0,parsed power differs
+150,sphere_od_raw,-1.5,-3.5,value differs
+150,sphere_os_raw,-1.5,-3.5,value differs
+150,sphere_od_parsed,-1.5,-3.5,parsed power differs
+150,sphere_os_parsed,-1.5,-3.5,parsed power differs
+151,sphere_od_raw,-4,-3,value differs
+151,sphere_os_raw,-3.5,-3.25,value differs
+151,sphere_od_parsed,-4.0,-3.0,parsed power differs
+151,sphere_os_parsed,-3.5,-3.25,parsed power differs
+152,sphere_od_raw,-0.25,-5,value differs
+152,sphere_os_raw,-0.5,-5,value differs
+152,sphere_od_parsed,-0.25,-5.0,parsed power differs
+152,sphere_os_parsed,-0.5,-5.0,parsed power differs
+153,sphere_od_raw,-0.75,-2.75,value differs
+153,sphere_os_raw,-0.5,-2.75,value differs
+153,sphere_od_parsed,-0.75,-2.75,parsed power differs
+153,sphere_os_parsed,-0.5,-2.75,parsed power differs
+154,sphere_od_raw,-3.5,-2.75,value differs
+154,sphere_os_raw,-3.5,-2.75,value differs
+154,sphere_od_parsed,-3.5,-2.75,parsed power differs
+154,sphere_os_parsed,-3.5,-2.75,parsed power differs
+155,sphere_od_raw,-1,-1.5,value differs
+155,sphere_os_raw,-1,-1.75,value differs
+155,sphere_od_parsed,-1.0,-1.5,parsed power differs
+155,sphere_os_parsed,-1.0,-1.75,parsed power differs
+156,diagnosis,myopia,normal,value differs
+156,sphere_od_raw,-0.25,Normal ,value differs
+156,sphere_os_raw,-0.25,Normal,value differs
+156,sphere_od_parsed,-0.25,0.0,parsed power differs
+156,sphere_os_parsed,-0.25,0.0,parsed power differs
+157,diagnosis,myopia,normal,value differs
+157,sphere_od_raw,-1,Normal ,value differs
+157,sphere_os_raw,-1,Normal ,value differs
+157,sphere_od_parsed,-1.0,0.0,parsed power differs
+157,sphere_os_parsed,-1.0,0.0,parsed power differs
+158,diagnosis,myopia,normal,value differs
+158,sphere_od_raw,-2.25,Normal ,value differs
+158,sphere_os_raw,-2,Normal ,value differs
+158,sphere_od_parsed,-2.25,0.0,parsed power differs
+158,sphere_os_parsed,-2.0,0.0,parsed power differs
+159,diagnosis,myopia,normal,value differs
+159,sphere_od_raw,-0.75,normal,value differs
+159,sphere_os_raw,-0.5,normal,value differs
+159,sphere_od_parsed,-0.75,0.0,parsed power differs
+159,sphere_os_parsed,-0.5,0.0,parsed power differs
+160,diagnosis,myopia,normal,value differs
+160,sphere_od_raw,-1.75,Normal,value differs
+160,sphere_os_raw,-2,Normal,value differs
+160,sphere_od_parsed,-1.75,0.0,parsed power differs
+160,sphere_os_parsed,-2.0,0.0,parsed power differs
+161,row_presence,present dx=myopia OD=-4.5 OS=-4,absent,ID only in Blank Quiz
+162,row_presence,present dx=myopia OD=-6 OS=-6,absent,ID only in Blank Quiz
+163,row_presence,present dx=myopia OD=-0.25 OS=-0.5,absent,ID only in Blank Quiz
+164,row_presence,present dx=myopia OD=-1.25 OS=-1.5,absent,ID only in Blank Quiz
+165,row_presence,present dx=myopia OD=-4 OS=-3.5,absent,ID only in Blank Quiz
+166,row_presence,present dx=myopia OD=-3.5 OS=-3.5,absent,ID only in Blank Quiz
+167,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+168,row_presence,present dx=myopia OD=-4 OS=-3.5,absent,ID only in Blank Quiz
+169,row_presence,present dx=myopia OD=-3.5 OS=-3.5,absent,ID only in Blank Quiz
+170,row_presence,present dx=myopia OD=-0.25 OS=-0.5,absent,ID only in Blank Quiz
+171,row_presence,present dx=myopia OD=-0.75 OS=-0.5,absent,ID only in Blank Quiz
+172,row_presence,present dx=myopia OD=-1 OS=-1,absent,ID only in Blank Quiz
+173,row_presence,present dx=myopia OD=-5.5 OS=-5.5,absent,ID only in Blank Quiz
+174,row_presence,present dx=myopia OD=-4 OS=-3.5,absent,ID only in Blank Quiz
+175,row_presence,present dx=myopia OD=-1.75 OS=-2,absent,ID only in Blank Quiz
+176,row_presence,present dx=myopia OD=-4.5 OS=-4,absent,ID only in Blank Quiz
+177,row_presence,present dx=myopia OD=-1 OS=-1,absent,ID only in Blank Quiz
+178,row_presence,present dx=myopia OD=-5.5 OS=-5.5,absent,ID only in Blank Quiz
+179,row_presence,present dx=myopia OD=-2.75 OS=-2.5,absent,ID only in Blank Quiz
+180,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+181,row_presence,present dx=myopia OD=-0.25 OS=-0.5,absent,ID only in Blank Quiz
+182,row_presence,present dx=myopia OD=-1 OS=-1,absent,ID only in Blank Quiz
+183,row_presence,present dx=myopia OD=-1.25 OS=-1.5,absent,ID only in Blank Quiz
+184,row_presence,present dx=myopia OD=-1.75 OS=-2,absent,ID only in Blank Quiz
+185,row_presence,present dx=myopia OD=-7.5 OS=-7,absent,ID only in Blank Quiz
+186,row_presence,present dx=myopia OD=-1.5 OS=-1.5,absent,ID only in Blank Quiz
+187,row_presence,present dx=myopia OD=-1 OS=-1,absent,ID only in Blank Quiz
+188,row_presence,present dx=myopia OD=-4.5 OS=-4,absent,ID only in Blank Quiz
+189,row_presence,present dx=myopia OD=-3.5 OS=-3.5,absent,ID only in Blank Quiz
+190,row_presence,present dx=myopia OD=-1 OS=-1,absent,ID only in Blank Quiz
+191,row_presence,present dx=myopia OD=-1.75 OS=-2,absent,ID only in Blank Quiz
+192,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+193,row_presence,present dx=myopia OD=-0.25 OS=-0.5,absent,ID only in Blank Quiz
+194,row_presence,present dx=myopia OD=-4.5 OS=-4,absent,ID only in Blank Quiz
+195,row_presence,present dx=myopia OD=-0.75 OS=-0.5,absent,ID only in Blank Quiz
+196,row_presence,present dx=myopia OD=-2.75 OS=-2.5,absent,ID only in Blank Quiz
+197,row_presence,present dx=myopia OD=-1.25 OS=-1.5,absent,ID only in Blank Quiz
+198,row_presence,present dx=myopia OD=-4 OS=-3.5,absent,ID only in Blank Quiz
+199,row_presence,present dx=myopia OD=-4 OS=-3.5,absent,ID only in Blank Quiz
+200,row_presence,present dx=myopia OD=-1.25 OS=-0.5,absent,ID only in Blank Quiz
+201,row_presence,present dx=myopia OD=-2 OS=-1.75,absent,ID only in Blank Quiz
+202,row_presence,present dx=myopia OD=-6.5 OS=-6.5,absent,ID only in Blank Quiz
+203,row_presence,present dx=myopia OD=-1 OS=-1.25,absent,ID only in Blank Quiz
+204,row_presence,present dx=myopia OD=-1 OS=-1,absent,ID only in Blank Quiz
+205,row_presence,present dx=myopia OD=-450 OS=-350,absent,ID only in Blank Quiz
+206,row_presence,present dx=myopia OD=-3.5 OS='00',absent,ID only in Blank Quiz
+207,row_presence,present dx=myopia OD=-0.7 OS=0.7,absent,ID only in Blank Quiz
+208,row_presence,present dx=myopia OD=1.5 OS=2.25,absent,ID only in Blank Quiz
+209,row_presence,present dx=myopia OD=-3.25 OS=-3.2,absent,ID only in Blank Quiz
+210,row_presence,present dx=myopia OD=-3 OS=-3,absent,ID only in Blank Quiz
+211,row_presence,present dx=myopia OD=-0.5 OS=-0.5,absent,ID only in Blank Quiz
+212,row_presence,present dx=myopia OD=-1.75 OS=-1.5,absent,ID only in Blank Quiz
+213,row_presence,present dx=myopia OD=-4.25 OS=-4,absent,ID only in Blank Quiz
+213,row_presence,present dx=normal OD='Normal ' OS='Normal',absent,ID only in Blank Quiz
+214,row_presence,present dx=myopia OD=-1.25 OS=-1.25,absent,ID only in Blank Quiz
+214,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+215,row_presence,present dx=myopia OD=-4.25 OS=-4.25,absent,ID only in Blank Quiz
+215,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+216,row_presence,present dx=myopia OD=-4 OS=-3.75,absent,ID only in Blank Quiz
+217,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+218,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+219,row_presence,present dx=myopia OD=-4 OS=-3.5,absent,ID only in Blank Quiz
+220,row_presence,present dx=normal OD='Normal ' OS='Normal',absent,ID only in Blank Quiz
+221,row_presence,present dx=myopia OD=-2 OS=-1,absent,ID only in Blank Quiz
+222,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+223,row_presence,present dx=myopia OD=-4 OS=3.75,absent,ID only in Blank Quiz
+224,row_presence,present dx=myopia OD=-3.25 OS=-3.25,absent,ID only in Blank Quiz
+225,row_presence,present dx=myopia OD=-7 OS=-3,absent,ID only in Blank Quiz
+226,row_presence,present dx=normal OD=0 OS=0,absent,ID only in Blank Quiz
+227,row_presence,present dx=myopia OD=-0.75 OS=-0.5,absent,ID only in Blank Quiz
+228,row_presence,present dx=myopia OD=-7.75 OS=-8,absent,ID only in Blank Quiz
+229,row_presence,present dx=myopia OD=-8 OS=-8,absent,ID only in Blank Quiz
+230,row_presence,present dx=myopia OD=-6 OS=-6,absent,ID only in Blank Quiz
+231,row_presence,present dx=myopia OD=-1.25 OS=-1.5,absent,ID only in Blank Quiz
+232,row_presence,present dx=myopia OD=-1.75 OS=-0.75,absent,ID only in Blank Quiz
+233,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+234,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+235,row_presence,present dx=myopia OD=-5 OS=-4.75,absent,ID only in Blank Quiz
+236,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+237,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+238,row_presence,present dx=normal OD='Normal' OS='No',absent,ID only in Blank Quiz
+239,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+240,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+241,row_presence,present dx=myopia OD=-5.75 OS=-6.25,absent,ID only in Blank Quiz
+242,row_presence,present dx=myopia OD=-1.25 OS=-1.5,absent,ID only in Blank Quiz
+242,row_presence,present dx=normal OD='Normal' OS='Normal ',absent,ID only in Blank Quiz
+243,row_presence,present dx=myopia OD=-0.75 OS=-0.5,absent,ID only in Blank Quiz
+244,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+245,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+246,row_presence,present dx=myopia OD=-5.75 OS=-6,absent,ID only in Blank Quiz
+247,row_presence,present dx=myopia OD=-1.75 OS=-1.75,absent,ID only in Blank Quiz
+248,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+249,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+250,row_presence,present dx=myopia OD=-3.5 OS=-3.5,absent,ID only in Blank Quiz
+251,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+252,row_presence,present dx=myopia OD=-1.75 OS=-1.75,absent,ID only in Blank Quiz
+253,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+254,row_presence,present dx=myopia OD=-2.25 OS=-2,absent,ID only in Blank Quiz
+255,row_presence,present dx=myopia OD=-0.75 OS=-0.75,absent,ID only in Blank Quiz
+256,row_presence,present dx=myopia OD=-6 OS=-6,absent,ID only in Blank Quiz
+257,row_presence,present dx=myopia OD=-0.75 OS=-1,absent,ID only in Blank Quiz
+258,row_presence,present dx=myopia OD=-1.75 OS=-1.75,absent,ID only in Blank Quiz
+259,row_presence,present dx=myopia OD=-3.5 OS=-3.5,absent,ID only in Blank Quiz
+260,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+261,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+262,row_presence,present dx=myopia OD=-2.5 OS=-2.5,absent,ID only in Blank Quiz
+263,row_presence,present dx=myopia OD=-0.25 OS='- o.75',absent,ID only in Blank Quiz
+265,row_presence,present dx=myopia OD=-0.75 OS=-0.75,absent,ID only in Blank Quiz
+266,row_presence,present dx=myopia OD=-3.25 OS=-3.75,absent,ID only in Blank Quiz
+267,row_presence,present dx=myopia OD=-0.5 OS=-0.5,absent,ID only in Blank Quiz
+268,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+269,row_presence,present dx=hyperopia OD=-1.5 OS=-1.5,absent,ID only in Blank Quiz
+270,row_presence,present dx=normal OD='normal' OS='normal',absent,ID only in Blank Quiz
+271,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+272,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+273,row_presence,present dx=normal OD='normal' OS='normal',absent,ID only in Blank Quiz
+274,row_presence,present dx=myopia OD=2.75 OS=2.5,absent,ID only in Blank Quiz
+275,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+276,row_presence,present dx=myopia OD=-6 OS=-6,absent,ID only in Blank Quiz
+277,row_presence,present dx=myopia OD=-2 OS=-2.5,absent,ID only in Blank Quiz
+278,row_presence,present dx=myopia OD=-2 OS=-2,absent,ID only in Blank Quiz
+279,row_presence,present dx=myopia OD=-1 OS=-1.5,absent,ID only in Blank Quiz
+280,row_presence,present dx=myopia OD=-3 OS=-2.5,absent,ID only in Blank Quiz
+281,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+282,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+283,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+284,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+285,row_presence,present dx=normal OD='Normal ' OS='Normal',absent,ID only in Blank Quiz
+286,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+287,row_presence,present dx=myopia OD=2.25 OS=1.75,absent,ID only in Blank Quiz
+288,row_presence,present dx=myopia OD=-7.5 OS=-7,absent,ID only in Blank Quiz
+289,row_presence,present dx=normal OD=nan OS=nan,absent,ID only in Blank Quiz
+290,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+291,row_presence,present dx=myopia OD=-4.5 OS=-4,absent,ID only in Blank Quiz
+292,row_presence,present dx=myopia OD=-1.5 OS=-1.5,absent,ID only in Blank Quiz
+293,row_presence,present dx=myopia OD=-1 OS=-3,absent,ID only in Blank Quiz
+294,row_presence,present dx=normal OD='Normal ' OS=' Normal ',absent,ID only in Blank Quiz
+295,row_presence,present dx=myopia OD=-3.5 OS=-3,absent,ID only in Blank Quiz
+296,row_presence,present dx=myopia OD=-3.75 OS=-3.75,absent,ID only in Blank Quiz
+297,row_presence,present dx=myopia OD=-3.5 OS=-3.5,absent,ID only in Blank Quiz
+298,row_presence,present dx=myopia OD=-1 OS=-1,absent,ID only in Blank Quiz
+299,row_presence,present dx=normal OD=0 OS=0,absent,ID only in Blank Quiz
+300,row_presence,present dx=myopia OD=-6.5 OS=-6,absent,ID only in Blank Quiz
+301,row_presence,present dx=myopia OD=-1.5 OS=-1.5,absent,ID only in Blank Quiz
+302,row_presence,present dx=myopia OD=2.75 OS=3,absent,ID only in Blank Quiz
+303,row_presence,present dx=myopia OD=-0.25 OS=-0.5,absent,ID only in Blank Quiz
+304,row_presence,present dx=myopia OD=-1.75 OS=-2,absent,ID only in Blank Quiz
+305,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+306,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+307,row_presence,present dx=myopia OD=-0.5 OS=0,absent,ID only in Blank Quiz
+308,row_presence,present dx=myopia OD=-5 OS=-5,absent,ID only in Blank Quiz
+309,row_presence,present dx=myopia OD=-2.5 OS=-2.5,absent,ID only in Blank Quiz
+310,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+311,row_presence,present dx=myopia OD=-0.5 OS=-0.25,absent,ID only in Blank Quiz
+312,row_presence,present dx=myopia OD=-0.75 OS=-0.05,absent,ID only in Blank Quiz
+313,row_presence,present dx=myopia OD=-2.75 OS=-2.5,absent,ID only in Blank Quiz
+314,row_presence,present dx=myopia OD=-1.25 OS=-1.5,absent,ID only in Blank Quiz
+315,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+316,row_presence,present dx=both OD='-4.25(+4.5)' OS='-4.25(+4.5)',absent,ID only in Blank Quiz
+317,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+318,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+319,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+320,row_presence,present dx=normal OD='nomal' OS='normal',absent,ID only in Blank Quiz
+321,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+322,row_presence,present dx=normal OD='Normal ' OS='Normal',absent,ID only in Blank Quiz
+323,row_presence,present dx=normal OD='normal' OS='normal',absent,ID only in Blank Quiz
+324,row_presence,present dx=myopia OD=-2 OS=-1.5,absent,ID only in Blank Quiz
+325,row_presence,present dx=myopia OD=-1.5 OS=-1.75,absent,ID only in Blank Quiz
+326,row_presence,present dx=myopia OD=-1.5 OS=-1.25,absent,ID only in Blank Quiz
+327,row_presence,present dx=myopia OD=-2.5 OS=-1.5,absent,ID only in Blank Quiz
+328,row_presence,present dx=myopia OD=-3.25 OS=-3.25,absent,ID only in Blank Quiz
+329,row_presence,present dx=normal OD=nan OS='Normal ',absent,ID only in Blank Quiz
+330,row_presence,present dx=myopia OD=-6.25 OS=-6.5,absent,ID only in Blank Quiz
+331,row_presence,present dx=myopia OD=-1.75 OS=-1.75,absent,ID only in Blank Quiz
+332,row_presence,present dx=myopia OD=-1.25 OS=-1.5,absent,ID only in Blank Quiz
+333,row_presence,present dx=myopia OD='-1. 5' OS='.-1',absent,ID only in Blank Quiz
+334,row_presence,present dx=both OD='+4.00' OS=-3.5,absent,ID only in Blank Quiz
+335,row_presence,present dx=myopia OD=-0.5 OS=-2,absent,ID only in Blank Quiz
+336,row_presence,present dx=normal OD=-0.5 OS=-0.5,absent,ID only in Blank Quiz
+337,row_presence,present dx=myopia OD=-2.5 OS=-2.75,absent,ID only in Blank Quiz
+338,row_presence,present dx=myopia OD=-0.75 OS=-0.25,absent,ID only in Blank Quiz
+339,row_presence,present dx=myopia OD=-1.5 OS=-1.75,absent,ID only in Blank Quiz
+340,row_presence,present dx=myopia OD=-6.5 OS=-7,absent,ID only in Blank Quiz
+341,row_presence,present dx=myopia OD=-2 OS=-2,absent,ID only in Blank Quiz
+342,row_presence,present dx=myopia OD=-6.5 OS=-4.75,absent,ID only in Blank Quiz
+343,row_presence,present dx=myopia OD=0.75 OS=-1,absent,ID only in Blank Quiz
+344,row_presence,present dx=myopia OD=-2.25 OS=-2,absent,ID only in Blank Quiz
+345,row_presence,present dx=myopia OD=-0.75 OS=-0.75,absent,ID only in Blank Quiz
+346,row_presence,present dx=both OD=-2.75 OS=-2.75,absent,ID only in Blank Quiz
+347,row_presence,present dx=myopia OD=-2.5 OS=-3,absent,ID only in Blank Quiz
+348,row_presence,present dx=myopia OD=-6 OS=-6,absent,ID only in Blank Quiz
+349,row_presence,present dx=myopia OD=-1.5 OS=-1.5,absent,ID only in Blank Quiz
+350,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+351,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+352,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+353,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+353,row_presence,present dx=myopia OD=-4.5 OS=-4.75,absent,ID only in Blank Quiz
+354,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+355,row_presence,present dx=normal OD='normal' OS='normal',absent,ID only in Blank Quiz
+356,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+357,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+358,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+359,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+360,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+361,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+362,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+363,row_presence,present dx=normal OD='normal ' OS='normal ',absent,ID only in Blank Quiz
+364,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+365,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+366,row_presence,present dx=normal OD='Normal ' OS='Normal',absent,ID only in Blank Quiz
+367,row_presence,present dx=myopia OD='Myopia' OS='Myopia',absent,ID only in Blank Quiz
+368,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+369,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+370,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz
+371,row_presence,present dx=myopia OD=-8 OS=-8.5,absent,ID only in Blank Quiz
+372,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+373,row_presence,present dx=myopia OD=-6 OS=-6,absent,ID only in Blank Quiz
+374,row_presence,present dx=myopia OD=-3 OS=-3.5,absent,ID only in Blank Quiz
+375,row_presence,present dx=myopia OD=-4.25 OS=-4.5,absent,ID only in Blank Quiz
+376,row_presence,present dx=myopia OD=-2.75 OS=-2.25,absent,ID only in Blank Quiz
+377,row_presence,present dx=myopia OD=-0.5 OS=-0.5,absent,ID only in Blank Quiz
+378,row_presence,present dx=myopia OD=-2 OS=-2,absent,ID only in Blank Quiz
+379,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+380,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+381,row_presence,present dx=myopia OD=-4.5 OS=-4.5,absent,ID only in Blank Quiz
+382,row_presence,present dx=myopia OD=-2.5 OS=-2.5,absent,ID only in Blank Quiz
+383,row_presence,present dx=myopia OD=-5 OS=-5,absent,ID only in Blank Quiz
+384,row_presence,present dx=myopia OD=-6.5 OS=-7,absent,ID only in Blank Quiz
+385,row_presence,present dx=myopia OD=-1.5 OS=-1.5,absent,ID only in Blank Quiz
+386,row_presence,present dx=myopia OD=-3 OS=-3.5,absent,ID only in Blank Quiz
+387,row_presence,present dx=myopia OD=-0.75 OS=-0.75,absent,ID only in Blank Quiz
+388,row_presence,present dx=myopia OD=-2.25 OS=-2.5,absent,ID only in Blank Quiz
+389,row_presence,present dx=myopia OD=-6 OS=-6,absent,ID only in Blank Quiz
+390,row_presence,present dx=myopia OD=-0.25 OS=-0.25,absent,ID only in Blank Quiz
+391,row_presence,present dx=myopia OD=-0.5 OS=-0.5,absent,ID only in Blank Quiz
+392,row_presence,present dx=myopia OD=-4.5 OS=-4.75,absent,ID only in Blank Quiz
+393,row_presence,present dx=myopia OD=-0.75 OS=-0.75,absent,ID only in Blank Quiz
+394,row_presence,present dx=myopia OD=-7.5 OS=-7.5,absent,ID only in Blank Quiz
+395,row_presence,present dx=myopia OD=-1 OS=-1,absent,ID only in Blank Quiz
+396,row_presence,present dx=myopia OD=-1 OS=-1,absent,ID only in Blank Quiz
+397,row_presence,present dx=myopia OD=-2.5 OS=-2.5,absent,ID only in Blank Quiz
+398,row_presence,present dx=myopia OD=-3.25 OS=-3.25,absent,ID only in Blank Quiz
+399,row_presence,present dx=myopia OD=-4 OS=-4,absent,ID only in Blank Quiz
+400,row_presence,present dx=myopia OD=-1.75 OS=-1.75,absent,ID only in Blank Quiz
+401,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+402,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+403,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+404,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+405,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+406,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+407,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+408,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+409,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+410,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+411,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+412,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+413,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+414,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+415,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+416,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+417,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+418,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+419,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+420,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+421,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+422,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+423,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+424,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+425,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+426,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+427,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+428,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+429,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+430,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+431,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+432,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+433,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+434,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+435,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+436,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+437,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+438,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+439,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+440,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+441,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+442,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+443,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+444,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+445,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+446,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+447,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+448,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+449,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+450,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+451,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+452,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+453,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+454,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+455,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+456,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+457,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+458,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+459,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+460,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+461,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+462,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+463,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+464,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+465,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+466,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+467,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+468,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+469,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+470,row_presence,present dx=normal OD='Normal ' OS='Normal ',absent,ID only in Blank Quiz
+264),row_presence,present dx=myopia OD=-1.75 OS=-2,absent,ID only in Blank Quiz
+Shihab,row_presence,present dx=normal OD='Normal' OS='Normal',absent,ID only in Blank Quiz

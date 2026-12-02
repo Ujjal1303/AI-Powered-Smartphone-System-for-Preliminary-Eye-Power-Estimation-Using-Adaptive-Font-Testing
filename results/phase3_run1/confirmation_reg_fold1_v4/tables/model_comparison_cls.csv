@@ -1,0 +1,1 @@
+task,model,MAE_fold_mean,MAE_fold_std,RMSE_fold_mean,RMSE_fold_std,R2_fold_mean,R2_fold_std,MedianAE_fold_mean,MedianAE_fold_std,within_0.25D_fold_mean,within_0.25D_fold_std,within_0.50D_fold_mean,within_0.50D_fold_std

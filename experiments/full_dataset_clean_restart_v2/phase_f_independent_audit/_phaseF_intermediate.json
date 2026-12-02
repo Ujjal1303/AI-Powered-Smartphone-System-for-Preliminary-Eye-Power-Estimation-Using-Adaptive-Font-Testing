@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-11-29T01:53:11",
+  "source_checks": {
+    "inv_rows": 958,
+    "reg_rows": 941,
+    "cls_rows": 933,
+    "oof_rows": 2900,
+    "fold_rows": 291,
+    "phaseE_figures": 18,
+    "phaseE_tables": 12,
+    "pid320_od_unresolved": true,
+    "missing_targets_17": 17
+  },
+  "leakage": {
+    "pids_in_multiple_folds": 0,
+    "oof_fold_mismatches": 0
+  },
+  "fig15_status": "PASS",
+  "stat_rows": 125,
+  "disc_rows": 1
+}

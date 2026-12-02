@@ -1,0 +1,15 @@
+test,status,detail
+1_auth_required,PASS,401
+2_login_success,PASS,200
+3_csrf_enforced,PASS,403
+4_authenticated_phase3_predict,PASS,"{'s': 200, 'b': 'phase3_existing'}"
+5_authenticated_uv2_bilateral,PASS,"{'s': 200, 'b': 'phaseD_uv2_h32'}"
+6_unilateral_phase3_fallback,PASS,phase3_existing_fallback
+7_invalid_input_rejected,PASS,400
+8_nonfinite_input_rejected,PASS,400
+9_cors_rejected,PASS,403
+10_rate_limiting,PASS,"[200, 200, 429]"
+11_frozen_cutoff_minus_0_50,PASS,-0.5
+12_reproducibility,PASS,"{'v1': -0.296605299677421, 'v2': -0.296605299677421}"
+13a_logout,PASS,200
+13b_post_logout_rejected,PASS,401

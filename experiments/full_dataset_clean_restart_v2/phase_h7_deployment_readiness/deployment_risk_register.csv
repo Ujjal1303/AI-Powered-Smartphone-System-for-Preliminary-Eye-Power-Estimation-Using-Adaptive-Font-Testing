@@ -1,0 +1,9 @@
+risk_id,risk,impact,likelihood,disposition,mitigation
+R1,No external/prospective clinical validation,Critical,High,NO-GO for clinical deployment,Require IRB/clinical validation study
+R2,Phase F PASS WITH LIMITATIONS; PID320 OD unresolved,High,High,CONDITIONAL,Disclose; resolve or exclude with protocol
+R3,No robust superiority over Phase 3 demonstrated,High,Medium,CONDITIONAL,Do not claim superiority; keep Phase 3 fallback
+R4,Auth/TLS/CORS/CSRF/rate limiting missing or partial,High,High,NO-GO for production,Implement security controls before any exposure
+R5,Fellow-eye requirement for UV2 can reject unilateral cases,Medium,High,CONDITIONAL,Explicit fallback/UI messaging; no fabrication
+R6,Dependency/CVE management not audited,Medium,Medium,CONDITIONAL,"Pin deps, run vulnerability scan, patch policy"
+R7,H2 UV2 adapter byte-integrity anomaly unresolved,Medium,Low,CONDITIONAL,Preserve H3.2 adapter as source; do not restore unverified bytes
+R8,Synthetic browser fixtures are not clinical evidence,High,Medium,CONDITIONAL,Label clearly; require real-world clinical validation

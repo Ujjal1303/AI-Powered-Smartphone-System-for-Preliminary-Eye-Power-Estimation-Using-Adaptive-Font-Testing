@@ -1,0 +1,11 @@
+task,model,n
+regression,Ridge,941
+regression,RandomForestRegressor,941
+regression,XGBRegressor,941
+regression,UV1,941
+regression,UV2,941
+classification,LogisticRegression,933
+classification,RandomForestClassifier,933
+classification,XGBClassifier,933
+classification,UV1,933
+classification,UV2,933

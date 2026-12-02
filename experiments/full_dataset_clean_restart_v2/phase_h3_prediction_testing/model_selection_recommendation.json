@@ -1,0 +1,213 @@
+{
+  "generated_at": "2026-11-29T04:23:21",
+  "phase": "H3",
+  "promotion_decision": "NO_PROMOTION",
+  "notes": [
+    "Phase D fold inference executed in staging via H2 adapters; no retraining/promotion/HTML integration.",
+    "UV2 all fold predictions failed with KeyError participant_id in uv_model_v2.build_v2_features during predict_full despite participant_id/eye being present in adapter bundle; adapter/runtime contract mismatch unresolved.",
+    "PID 320 OD remains unresolved and skipped (not_in_canonical_population).",
+    "Reproducibility: 38/40 exact; 2 RF classifier cases differ by 1e-16/2.2e-16 floating-point noise."
+  ],
+  "models": [
+    {
+      "model_id": "fold1_cls_LogisticRegression",
+      "task": "classification",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold1_cls_RandomForestClassifier",
+      "task": "classification",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold1_cls_UV1",
+      "task": "classification",
+      "ok_n": 54
+    },
+    {
+      "model_id": "fold1_cls_XGBClassifier",
+      "task": "classification",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold1_reg_RandomForestRegressor",
+      "task": "regression",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold1_reg_Ridge",
+      "task": "regression",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold1_reg_UV1",
+      "task": "regression",
+      "ok_n": 54
+    },
+    {
+      "model_id": "fold1_reg_XGBRegressor",
+      "task": "regression",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold2_cls_LogisticRegression",
+      "task": "classification",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold2_cls_RandomForestClassifier",
+      "task": "classification",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold2_cls_UV1",
+      "task": "classification",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold2_cls_XGBClassifier",
+      "task": "classification",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold2_reg_RandomForestRegressor",
+      "task": "regression",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold2_reg_Ridge",
+      "task": "regression",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold2_reg_UV1",
+      "task": "regression",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold2_reg_XGBRegressor",
+      "task": "regression",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold3_cls_LogisticRegression",
+      "task": "classification",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold3_cls_RandomForestClassifier",
+      "task": "classification",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold3_cls_UV1",
+      "task": "classification",
+      "ok_n": 52
+    },
+    {
+      "model_id": "fold3_cls_XGBClassifier",
+      "task": "classification",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold3_reg_RandomForestRegressor",
+      "task": "regression",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold3_reg_Ridge",
+      "task": "regression",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold3_reg_UV1",
+      "task": "regression",
+      "ok_n": 52
+    },
+    {
+      "model_id": "fold3_reg_XGBRegressor",
+      "task": "regression",
+      "ok_n": 58
+    },
+    {
+      "model_id": "fold4_cls_LogisticRegression",
+      "task": "classification",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold4_cls_RandomForestClassifier",
+      "task": "classification",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold4_cls_UV1",
+      "task": "classification",
+      "ok_n": 54
+    },
+    {
+      "model_id": "fold4_cls_XGBClassifier",
+      "task": "classification",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold4_reg_RandomForestRegressor",
+      "task": "regression",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold4_reg_Ridge",
+      "task": "regression",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold4_reg_UV1",
+      "task": "regression",
+      "ok_n": 54
+    },
+    {
+      "model_id": "fold4_reg_XGBRegressor",
+      "task": "regression",
+      "ok_n": 59
+    },
+    {
+      "model_id": "fold5_cls_LogisticRegression",
+      "task": "classification",
+      "ok_n": 56
+    },
+    {
+      "model_id": "fold5_cls_RandomForestClassifier",
+      "task": "classification",
+      "ok_n": 56
+    },
+    {
+      "model_id": "fold5_cls_UV1",
+      "task": "classification",
+      "ok_n": 48
+    },
+    {
+      "model_id": "fold5_cls_XGBClassifier",
+      "task": "classification",
+      "ok_n": 56
+    },
+    {
+      "model_id": "fold5_reg_RandomForestRegressor",
+      "task": "regression",
+      "ok_n": 56
+    },
+    {
+      "model_id": "fold5_reg_Ridge",
+      "task": "regression",
+      "ok_n": 56
+    },
+    {
+      "model_id": "fold5_reg_UV1",
+      "task": "regression",
+      "ok_n": 48
+    },
+    {
+      "model_id": "fold5_reg_XGBRegressor",
+      "task": "regression",
+      "ok_n": 56
+    }
+  ]
+}

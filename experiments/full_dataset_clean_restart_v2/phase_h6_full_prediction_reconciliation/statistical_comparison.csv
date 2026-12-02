@@ -1,0 +1,11 @@
+phaseD_model,phase3_model,task,n_paired,mean_delta_mae_d_minus_p3,wilcoxon_W,wilcoxon_p,note
+fold1_reg_UV1,UV1,regression,54,0.07749933205566,547.0,0.0923054182219694,5-fold OOF; participant clustering not fully modeled; interpret cautiously
+fold1_reg_UV2,UV2,regression,51,0.40973409085819884,230.0,4.930664382759242e-05,5-fold OOF; participant clustering not fully modeled; interpret cautiously
+fold2_reg_UV1,UV1,regression,58,0.36033393244090867,498.0,0.005640085300849931,5-fold OOF; participant clustering not fully modeled; interpret cautiously
+fold2_reg_UV2,UV2,regression,57,0.663209152370729,298.0,2.6783041460801495e-05,5-fold OOF; participant clustering not fully modeled; interpret cautiously
+fold3_reg_UV1,UV1,regression,52,0.11058377380830221,646.0,0.6953451947044007,5-fold OOF; participant clustering not fully modeled; interpret cautiously
+fold3_reg_UV2,UV2,regression,49,0.34719013259001585,351.0,0.008583404380164694,5-fold OOF; participant clustering not fully modeled; interpret cautiously
+fold4_reg_UV1,UV1,regression,54,0.15326369689870759,468.0,0.018097105128697662,5-fold OOF; participant clustering not fully modeled; interpret cautiously
+fold4_reg_UV2,UV2,regression,51,0.43857574046060893,345.0,0.0028737807449887953,5-fold OOF; participant clustering not fully modeled; interpret cautiously
+fold5_reg_UV1,UV1,regression,48,0.10394517232655576,497.0,0.35653440731879726,5-fold OOF; participant clustering not fully modeled; interpret cautiously
+fold5_reg_UV2,UV2,regression,47,0.44881662176407133,299.0,0.00442322262927064,5-fold OOF; participant clustering not fully modeled; interpret cautiously

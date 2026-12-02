@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-11-29T01:07:46",
+  "seed": 42,
+  "n_raw_files": 958,
+  "n_reg_eligible": 941,
+  "n_cls_eligible": 933,
+  "folds": 5,
+  "primary_arm": "B_EXPANDED_PRIMARY",
+  "no_undersampling": "XGB subsample=1.0, RF bootstrap=False, no row deletion/sampling",
+  "leakage_checks": "pass per fold",
+  "giant_component_intact": true
+}

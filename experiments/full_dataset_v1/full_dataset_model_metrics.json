@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-11-28T23:53:55",
+  "dataset": {
+    "generated_at": "2026-11-28T23:51:10",
+    "total_files": 958,
+    "folders": {
+      "myopia": 566,
+      "Normal": 392
+    },
+    "unique_parsed_pids": 430,
+    "files_with_parsed_pid": 945,
+    "supervised_regression_eligible": 941,
+    "supervised_classification_eligible": 933,
+    "oos_regression_only": 8,
+    "unsupervised_eligible": 958,
+    "measurement_groups": 354,
+    "groups_with_pid_gt1": 69,
+    "groups_with_sphere_conflict": 32,
+    "groups_with_class_conflict": 25,
+    "exact_same_id_duplicate_variants": 4
+  },
+  "regression": [
+    {
+      "model": "CatBoostRegressor",
+      "n_folds": 5,
+      "MAE_mean": 0.9877111509584949,
+      "MAE_std": 0.22101200835427923,
+      "RMSE_mean": 2.491267773741953,
+      "RMSE_std": 1.995195118894493,
+      "R2_mean": 0.3313501835400879,
+      "R2_std": 0.29354780520633544
+    },
+    {
+      "model": "ExtraTreesRegressor",
+      "n_folds": 5,
+      "MAE_mean": 1.0748106466065228,
+      "MAE_std": 0.22251276073541748,
+      "RMSE_mean": 3.137136687789206,
+      "RMSE_std": 1.8608147481954458,
+      "R2_mean": -0.3862719008872796,
+      "R2_std": 1.048469803536649
+    },
+    {
+      "model": "RandomForestRegressor",
+      "n_folds": 5,
+      "MAE_mean": 0.9782860013565784,
+      "MAE_std": 0.2523037853623922,
+      "RMSE_mean": 2.647450190814019,
+      "RMSE_std": 1.9223024317398116,
+      "R2_mean": 0.1772850335549833,
+      "R2_std": 0.3558005536300247
+    },
+    {
+      "model": "Ridge",
+      "n_folds": 5,
+      "MAE_mean": 1.1969852750334709,
+      "MAE_std": 0.19945067194248506,
+      "RMSE_mean": 2.6876323831431717,
+      "RMSE_std": 1.9146089400464892,
+      "R2_mean": 0.15816909200409784,
+      "R2_std": 0.381183031291038
+    },
+    {
+      "model": "XGBRegressor",
+      "n_folds": 5,
+      "MAE_mean": 1.0908699578720369,
+      "MAE_std": 0.1839428511220751,
+      "RMSE_mean": 2.9009741234150557,
+      "RMSE_std": 1.8427054751032543,
+      "R2_mean": -0.1038499381863317,
+      "R2_std": 0.6783703790251898
+    }
+  ],
+  "classification": [
+    {
+      "model": "LogisticRegression",
+      "n_folds": 5,
+      "Accuracy_mean": 0.885073563761672,
+      "Accuracy_std": 0.04556921287080648,
+      "Sensitivity_mean": 0.9130231943357181,
+      "Sensitivity_std": 0.03991708783842749,
+      "Specificity_mean": 0.8579684295370569,
+      "Specificity_std": 0.0947454580652269,
+      "Precision_mean": 0.8634660724604366,
+      "Precision_std": 0.06354460147200607,
+      "F1_mean": 0.885152551844772,
+      "F1_std": 0.030257178130759507,
+      "ROC_AUC_mean": 0.923612933162782,
+      "ROC_AUC_std": 0.052045676164687374,
+      "PR_AUC_mean": 0.8964217831911512,
+      "PR_AUC_std": 0.07708818348352993,
+      "Brier_mean": 0.10150031212901864,
+      "Brier_std": 0.036549300998456054
+    },
+    {
+      "model": "RandomForestClassifier",
+      "n_folds": 5,
+      "Accuracy_mean": 0.857816115327753,
+      "Accuracy_std": 0.118339385417597,
+      "Sensitivity_mean": 0.9313621649968343,
+      "Sensitivity_std": 0.0443559966261195,
+      "Specificity_mean": 0.7794281245261636,
+      "Specificity_std": 0.2703417702709065,
+      "Precision_mean": 0.8403996185069337,
+      "Precision_std": 0.13221708155808665,
+      "F1_mean": 0.8744892096844394,
+      "F1_std": 0.07331340686358845,
+      "ROC_AUC_mean": 0.9266042452091383,
+      "ROC_AUC_std": 0.06602127895240546,
+      "PR_AUC_mean": 0.9013521874877244,
+      "PR_AUC_std": 0.08716817730667377,
+      "Brier_mean": 0.10349153313112061,
+      "Brier_std": 0.06499612079291793
+    },
+    {
+      "model": "XGBClassifier",
+      "n_folds": 5,
+      "Accuracy_mean": 0.8733344142104192,
+      "Accuracy_std": 0.08706302785981819,
+      "Sensitivity_mean": 0.9166352751329494,
+      "Sensitivity_std": 0.03464545617271092,
+      "Specificity_mean": 0.826409538174244,
+      "Specificity_std": 0.17133893700880373,
+      "Precision_mean": 0.8525790956865356,
+      "Precision_std": 0.10329812199804256,
+      "F1_mean": 0.8795294824236001,
+      "F1_std": 0.06142638143106957,
+      "ROC_AUC_mean": 0.9259585624372828,
+      "ROC_AUC_std": 0.06486791872585736,
+      "PR_AUC_mean": 0.9065556494789162,
+      "PR_AUC_std": 0.07598434508010524,
+      "Brier_mean": 0.10844374596220474,
+      "Brier_std": 0.07132141464133836
+    }
+  ],
+  "semisupervised": {
+    "labeled_n": 933,
+    "unlabeled_n": 25,
+    "method": "self_training_logistic_regression",
+    "note": "Semi-supervised demo; unlabeled predictions are NOT ground truth and are excluded from supervised metrics.",
+    "confident_pseudolabels": 11,
+    "retrained_on_confident_pseudolabels": true
+  },
+  "notes": [
+    "Full-dataset experiment retained all 958 raw files in inventory.",
+    "Leakage prevention used union of participant ID and measurement-group ID as GroupKFold group.",
+    "Exact same-ID duplicate variants weighted by 1/n within same pid+eye+measurement hash; inverse measurement-group weighting applied to reduce distortion from repeated identical measurements across IDs.",
+    "Supervised metrics are CV estimates on eligible records only; unlabeled/pseudolabeled records excluded from supervised metrics."
+  ]
+}

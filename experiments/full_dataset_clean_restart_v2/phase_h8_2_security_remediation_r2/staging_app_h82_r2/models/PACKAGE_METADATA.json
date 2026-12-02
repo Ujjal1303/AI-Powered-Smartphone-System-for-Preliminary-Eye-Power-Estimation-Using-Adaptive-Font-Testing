@@ -1,0 +1,21 @@
+{
+  "created": "2026-11-28T04:32:40",
+  "name": "visionscreen_model_deployment.zip",
+  "purpose": "Independent inference package for verified VisionScreen Phase 3 artifacts",
+  "no_retraining": true,
+  "no_model_modification": true,
+  "no_html_modification": true,
+  "cutoff_D": -0.5,
+  "primary_recommendation": {
+    "regression": "UV2 5-fold ensemble (heterogeneous configs disclosed)",
+    "classification": "Random_Forest 5-fold uniform ensemble",
+    "secondary_cls": "UV2 5-fold ensemble"
+  },
+  "notes": [
+    "Nested CV fold artifacts; not single refit production model.",
+    "No clinical/external validation claim.",
+    "Backend must enforce input validation and -0.50D cutoff.",
+    "UV2 requires participant_id+eye and uses fellow-eye features when available."
+  ],
+  "missing_dependencies_reported": []
+}

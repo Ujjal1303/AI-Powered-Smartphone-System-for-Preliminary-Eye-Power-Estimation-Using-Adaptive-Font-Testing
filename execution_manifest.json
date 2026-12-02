@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-28T06:53:40",
+  "scope": "false-positive audit fix verification",
+  "no_retrain": true,
+  "no_architecture_change": true,
+  "cutoff_d": -0.5,
+  "artifacts_modified": [
+    "integrated_app/app_feature_engineering.py",
+    "integrated_app/validation.py",
+    "integrated_app/app.py",
+    "integrated_app/templates/index.html"
+  ],
+  "tests_run": [
+    "integrated_app/tests/audit_2026_11_28/test_feature_engineering_audit.py",
+    "integrated_app/tests/run_integration_tests.py",
+    "py_compile integrated_app/*.py"
+  ],
+  "key_findings": {
+    "accuracy_bug": "N_TRIALS_PER_SIZE=6 and mean(correct)/6; fixed to total_letters/25",
+    "min_font_bug": "selected first passed in descending list; fixed to smallest passed size",
+    "raw_v2_bug": "counts passed where 0/1 pass flags expected; fixed by emitting pass flags",
+    "validation_bug": "accepted 0-1000; fixed to integer 0-5 with explicit format for ambiguous 0/1",
+    "exact_reported_case_reproduced": false,
+    "reported_case_reason": "Exact -1.69D/97.5% payload not found in repository; old-bug simulation can produce severe false myopia"
+  },
+  "parity_summary": "training_deployment_parity.xlsx",
+  "prediction_regression": "model_prediction_regression_tests.xlsx"
+}

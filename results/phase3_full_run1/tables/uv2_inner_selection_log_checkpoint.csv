@@ -1,0 +1,11 @@
+task,outer_fold,selected,candidates
+reg,1,uv2_run_uv2_selected,"[{""candidate"": ""uv2_run_uv2_selected"", ""score_mae"": 0.6205304446166934}, {""candidate"": ""uv2_v3default"", ""score_mae"": 0.6494414078684594}]"
+reg,2,uv2_run_uv2_selected,"[{""candidate"": ""uv2_run_uv2_selected"", ""score_mae"": 0.6366460663201918}, {""candidate"": ""uv2_v3default"", ""score_mae"": 0.6537904573573396}]"
+reg,3,uv2_v3default,"[{""candidate"": ""uv2_v3default"", ""score_mae"": 0.6265764035687109}, {""candidate"": ""uv2_run_uv2_selected"", ""score_mae"": 0.6390727232215525}]"
+reg,4,uv2_v3default,"[{""candidate"": ""uv2_v3default"", ""score_mae"": 0.6172459383758484}, {""candidate"": ""uv2_run_uv2_selected"", ""score_mae"": 0.6437031377282312}]"
+reg,5,uv2_run_uv2_selected,"[{""candidate"": ""uv2_run_uv2_selected"", ""score_mae"": 0.6395894748914763}, {""candidate"": ""uv2_v3default"", ""score_mae"": 0.6548915551815827}]"
+cls,1,uv2_v3default,"[{""candidate"": ""uv2_v3default"", ""score_f1"": 0.9578649237472767}, {""candidate"": ""uv2_run_uv2_selected"", ""score_f1"": 0.9515174735864391}]"
+cls,2,uv2_run_uv2_selected,"[{""candidate"": ""uv2_run_uv2_selected"", ""score_f1"": 0.9237485120396386}, {""candidate"": ""uv2_v3default"", ""score_f1"": 0.9198990510431188}]"
+cls,3,uv2_v3default,"[{""candidate"": ""uv2_v3default"", ""score_f1"": 0.9332156179000682}, {""candidate"": ""uv2_run_uv2_selected"", ""score_f1"": 0.9331692515760311}]"
+cls,4,uv2_v3default,"[{""candidate"": ""uv2_v3default"", ""score_f1"": 0.9291971019176902}, {""candidate"": ""uv2_run_uv2_selected"", ""score_f1"": 0.9232441609579093}]"
+cls,5,uv2_v3default,"[{""candidate"": ""uv2_v3default"", ""score_f1"": 0.9391639114264002}, {""candidate"": ""uv2_run_uv2_selected"", ""score_f1"": 0.9389397606682962}]"

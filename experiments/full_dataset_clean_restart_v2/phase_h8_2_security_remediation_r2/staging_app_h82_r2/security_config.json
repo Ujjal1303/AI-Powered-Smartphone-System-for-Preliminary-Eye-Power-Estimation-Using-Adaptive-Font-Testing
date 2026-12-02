@@ -1,0 +1,13 @@
+{
+  "staging_only": true,
+  "https_enforced": true,
+  "session_cookie_secure": true,
+  "session_cookie_httponly": true,
+  "session_cookie_samesite": "Strict",
+  "session_lifetime_minutes": 30,
+  "rate_limit_per_minute": 30,
+  "max_request_bytes": 65536,
+  "allowed_origins": ["https://localhost:5443", "https://127.0.0.1:5443"],
+  "require_auth_for_api": true,
+  "csrf_enabled": true
+}

@@ -1,0 +1,5 @@
+experiment,metric_claims,affected_by_unauthorized_undersampling,affected_by_design_exclusions,class_balance_artificially_changed,needs_qualification,needs_retraining,scientific_usability
+Phase 3 PRIMARY,Reported in Phase 3/13/15 artifacts,NO,YES - conservative PRIMARY cohort only,NO,"YES - PRIMARY cohort, not full 958 eligible",NO for PRIMARY claim; YES for full-dataset objective,USABLE for frozen PRIMARY cohort claims
+Full Dataset V1,FULL_DATASET_TRAINING_REPORT.md,NO,Only 17 missing-target records excluded from supervised; all eligible included,NO,YES - confounded by conflicts/provenance/leakage-group imbalance,YES - clean restart with explicit no-undersampling protocol and defensible validation,USABLE as coverage/conflict stress evidence; NOT deployment
+Full Dataset V1.1,Feasibility only,NO,N/A,NO,YES - no model trained,N/A,USABLE for feasibility evidence
+Full Dataset V1.2,COMMON_TEST_EXPERIMENT_REPORT.md,NO,Leakage-safe exclusions + Arm C conflict-control by design,NO,"YES - common-test only, n=5 folds, not Phase 3 nested CV reproduction",YES if full-dataset improvement claim desired,USABLE as limited common-test evidence

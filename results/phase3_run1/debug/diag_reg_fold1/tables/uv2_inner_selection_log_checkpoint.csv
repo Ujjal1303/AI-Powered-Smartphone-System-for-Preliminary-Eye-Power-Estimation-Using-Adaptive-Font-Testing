@@ -1,0 +1,2 @@
+task,outer_fold,selected,candidates
+reg,1,uv2_v3default,"[{""candidate"": ""uv2_v3default"", ""score_mae"": 0.6494414078684593}, {""candidate"": ""uv2_run_uv2_selected"", ""score_mae"": NaN}]"

@@ -1,0 +1,8 @@
+{
+  "labeled_n": 933,
+  "unlabeled_n": 25,
+  "method": "self_training_logistic_regression",
+  "note": "Semi-supervised demo; unlabeled predictions are NOT ground truth and are excluded from supervised metrics.",
+  "confident_pseudolabels": 11,
+  "retrained_on_confident_pseudolabels": true
+}

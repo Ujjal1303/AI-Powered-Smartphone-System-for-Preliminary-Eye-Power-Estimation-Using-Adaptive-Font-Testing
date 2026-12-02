@@ -1,0 +1,2 @@
+requested_backend,actual_backend,model_version,reg_fold_models,cls_fold_models,five_folds_verified
+phaseD_uv2_h32,phaseD_uv2_h32,phaseD_uv2_h32_5fold,fold1_reg_UV2|fold2_reg_UV2|fold3_reg_UV2|fold4_reg_UV2|fold5_reg_UV2,fold1_cls_UV2|fold2_cls_UV2|fold3_cls_UV2|fold4_cls_UV2|fold5_cls_UV2,True

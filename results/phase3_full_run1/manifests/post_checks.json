@@ -1,0 +1,38 @@
+{
+  "n_rows": 4074,
+  "expected_rows": 4074,
+  "tasks": [
+    "cls",
+    "reg"
+  ],
+  "models_by_task": {
+    "cls": [
+      "Baseline_majority",
+      "Logistic_Regression",
+      "MLP",
+      "Random_Forest",
+      "UV1",
+      "UV2",
+      "XGBoost"
+    ],
+    "reg": [
+      "Baseline_mean",
+      "Linear_Regression",
+      "MLP",
+      "Random_Forest",
+      "UV1",
+      "UV2",
+      "XGBoost"
+    ]
+  },
+  "folds": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "participants": 149,
+  "fold_mismatch": 0,
+  "participant_overlaps": []
+}

@@ -1,0 +1,293 @@
+{
+  "generated_at": "2026-11-29T02:21:07",
+  "mode": "READ_ONLY",
+  "baselines": {
+    "checkpoint": {
+      "path": "E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\experiments\\full_dataset_clean_restart_v2\\phase_g_final_report\\VisionScreen_FYDP_PRE_EDIT_CHECKPOINT.docx",
+      "size": 2727800,
+      "mtime": "2026-11-28T23:27:27",
+      "sha256": "d9b8ea5eef9a7c579721850b56b995e788edddeba37930ccb171d3c66a81c81f"
+    },
+    "failed_working": {
+      "path": "E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\experiments\\full_dataset_clean_restart_v2\\phase_g_final_report\\VisionScreen_FYDP_Final_Revised.docx",
+      "size": 3176918,
+      "mtime": "2026-11-29T02:12:28",
+      "sha256": "b9fa3761780c6872c07d9b5249c4b587f9e610ae98ece19aaba30a1ae7dc1609"
+    },
+    "original_master": {
+      "path": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_Final_25_References.docx",
+      "size": 2727800,
+      "mtime": "2026-11-28T23:27:27",
+      "sha256": "d9b8ea5eef9a7c579721850b56b995e788edddeba37930ccb171d3c66a81c81f"
+    },
+    "backup_master": {
+      "path": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_DIU_Template_Final.docx",
+      "size": 2724729,
+      "mtime": "2026-11-28T22:53:10",
+      "sha256": "7a7fed1e48e86fbc832a1b633b14fe4beb8586f1da7d408653e89b584d15eab8"
+    },
+    "institutional_reference": {
+      "path": "C:\\Users\\User\\Downloads\\Telegram Desktop\\Sample FYDP Report for Research_Project.docx",
+      "size": 2542465,
+      "mtime": "2026-11-28T06:12:29",
+      "sha256": "02ca301fcf0700ca399edf3581db41789066146c232cfeced1c479cf3ce658de"
+    }
+  },
+  "checkpoint_matches_original": true,
+  "baseline_hashes_now": {
+    "original": "d9b8ea5eef9a7c579721850b56b995e788edddeba37930ccb171d3c66a81c81f",
+    "backup": "7a7fed1e48e86fbc832a1b633b14fe4beb8586f1da7d408653e89b584d15eab8",
+    "sample": "02ca301fcf0700ca399edf3581db41789066146c232cfeced1c479cf3ce658de",
+    "checkpoint": "d9b8ea5eef9a7c579721850b56b995e788edddeba37930ccb171d3c66a81c81f"
+  },
+  "xml_counts": {
+    "checkpoint": {
+      "zip_entries": 50,
+      "paragraphs": 1011,
+      "headings": 59,
+      "tbl": 20,
+      "drawing": 17,
+      "fldSimple": 0,
+      "instrText": 5,
+      "fldChar": 15,
+      "fld_begin": 5,
+      "fld_sep": 5,
+      "fld_end": 5,
+      "bookmarks": 90,
+      "sectPr": 4,
+      "toc_instr": 5,
+      "toc_simple": 0,
+      "relationships": 42,
+      "headers": 9,
+      "footers": 9,
+      "media": 17
+    },
+    "failed": {
+      "zip_entries": 59,
+      "paragraphs": 951,
+      "headings": 62,
+      "tbl": 20,
+      "drawing": 17,
+      "fldSimple": 0,
+      "instrText": 40,
+      "fldChar": 120,
+      "fld_begin": 40,
+      "fld_sep": 40,
+      "fld_end": 40,
+      "bookmarks": 95,
+      "sectPr": 4,
+      "toc_instr": 40,
+      "toc_simple": 0,
+      "relationships": 51,
+      "headers": 12,
+      "footers": 12,
+      "media": 17
+    }
+  },
+  "heading_changes": {
+    "checkpoint_count": 59,
+    "failed_count": 62,
+    "checkpoint_first20": [
+      {
+        "style": "Heading1",
+        "text": "APPROVAL"
+      },
+      {
+        "style": "Heading1",
+        "text": "DECLARATION"
+      },
+      {
+        "style": "Heading1",
+        "text": "ACKNOWLEDGEMENTS"
+      },
+      {
+        "style": "Heading1",
+        "text": "ABSTRACT"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF FIGURES"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF TABLES"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 1Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.2 Motivation"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.3 Objectives"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.4 Methodology"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.5 Project Outcome"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.6 Organization of the Report"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 2Background"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.2 Literature Review"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.1 Existing Solutions"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.3 Gap Analysis"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.4 Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 3Design and Methodology"
+      }
+    ],
+    "failed_first20": [
+      {
+        "style": "Heading1",
+        "text": "APPROVAL"
+      },
+      {
+        "style": "Heading1",
+        "text": "DECLARATION"
+      },
+      {
+        "style": "Heading1",
+        "text": "ACKNOWLEDGEMENTS"
+      },
+      {
+        "style": "Heading1",
+        "text": "ABSTRACT"
+      },
+      {
+        "style": "Heading1",
+        "text": "VisionScreen is a browser-based research prototype that investigates whether behavioural responses during monocular near- and far-distance visual-acuity tasks c"
+      },
+      {
+        "style": "Heading1",
+        "text": "Using the PRIMARY-anchored five-fold common-test validation protocol with leakage controls and no unauthorized undersampling, the expanded clean-restart evaluat"
+      },
+      {
+        "style": "Heading1",
+        "text": "Phase F independent audit reported PASS WITH LIMITATIONS: frozen checkpoints verified, 0 metric mismatches in audited recalculations, no confirmed participant-f"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF FIGURES"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF TABLES"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 1Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.2 Motivation"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.3 Objectives"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.4 Methodology"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.5 Project Outcome"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.6 Organization of the Report"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 2Background"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.2 Literature Review"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.1 Existing Solutions"
+      }
+    ]
+  },
+  "part_compare": [
+    {
+      "part": "word/styles.xml",
+      "identical": false,
+      "ckpt_bytes": 348821,
+      "fail_bytes": 338787
+    },
+    {
+      "part": "word/settings.xml",
+      "identical": false,
+      "ckpt_bytes": 835,
+      "fail_bytes": 3064
+    },
+    {
+      "part": "word/_rels/document.xml.rels",
+      "identical": false,
+      "ckpt_bytes": 5543,
+      "fail_bytes": 6728
+    },
+    {
+      "part": "word/header1.xml",
+      "identical": false,
+      "ckpt_bytes": 1056,
+      "fail_bytes": 2531
+    },
+    {
+      "part": "word/footer1.xml",
+      "identical": false,
+      "ckpt_bytes": 2132,
+      "fail_bytes": 2531
+    },
+    {
+      "part": "word/numbering.xml",
+      "identical": false,
+      "ckpt_bytes": 16163,
+      "fail_bytes": 18631
+    }
+  ]
+}

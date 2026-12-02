@@ -1,0 +1,52 @@
+{
+  "total": 9,
+  "passed": 9,
+  "failed": 0,
+  "results": [
+    {
+      "test": "counts_0_5_accuracy_minfont",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "binary_pass_flags_explicit",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "ambiguous_0_1_rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "invalid_count_rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "min_font_smallest_passed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "latency_slope_direction",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "raw_v2_binary_pass_flags",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "missing_required_rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "parity_minfont_rt_age_derived",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

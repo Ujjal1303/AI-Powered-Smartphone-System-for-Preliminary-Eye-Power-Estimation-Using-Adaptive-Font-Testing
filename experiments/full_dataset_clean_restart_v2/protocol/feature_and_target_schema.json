@@ -1,0 +1,81 @@
+{
+  "version": "clean_restart_v2_protocol",
+  "frozen_myopia_cutoff_D": -0.5,
+  "positive_class": "myopia (sphere <= -0.50 D)",
+  "normal_class": "sphere > -0.50 D and < +0.50 D per protocol context; classification uses eligible myopia/normal records as defined in manifest",
+  "out_of_scope": "hyperopia/both/unknown/missing diagnosis retained separately; regression-only if valid continuous sphere and out-of-scope for myopia/normal classification",
+  "features": {
+    "raw_measurement_columns": [
+      "near_accuracy",
+      "near_response_time_ms",
+      "near_min_font_mm",
+      "near_rt_8mm",
+      "near_rt_5mm",
+      "near_rt_3mm",
+      "near_rt_2mm",
+      "near_rt_1pt5mm",
+      "near_correct_8mm",
+      "near_correct_5mm",
+      "near_correct_3mm",
+      "near_correct_2mm",
+      "near_correct_1pt5mm",
+      "near_blur_8mm",
+      "near_blur_5mm",
+      "near_blur_3mm",
+      "near_blur_2mm",
+      "near_blur_1pt5mm",
+      "far_accuracy",
+      "far_response_time_ms",
+      "far_min_font_mm",
+      "far_rt_16mm",
+      "far_rt_10mm",
+      "far_rt_6mm",
+      "far_rt_4mm",
+      "far_rt_3mm",
+      "far_correct_16mm",
+      "far_correct_10mm",
+      "far_correct_6mm",
+      "far_correct_4mm",
+      "far_correct_3mm",
+      "far_blur_16mm",
+      "far_blur_10mm",
+      "far_blur_6mm",
+      "far_blur_4mm",
+      "far_blur_3mm"
+    ],
+    "uv_derived_features": [
+      "latency_slope",
+      "far_latency_slope",
+      "A_max",
+      "cs_factor",
+      "age"
+    ],
+    "uv_base_features": [
+      "near_min_font",
+      "near_accuracy",
+      "near_response_time",
+      "latency_slope",
+      "far_min_font",
+      "far_accuracy",
+      "far_response_time",
+      "far_latency_slope",
+      "age",
+      "cs_factor",
+      "A_max"
+    ],
+    "preprocessing": "median impute, train-only fit; scaling where model requires; no test leakage"
+  },
+  "targets": {
+    "regression": "sphere_parsed (continuous D)",
+    "classification": "y_myopia = int(sphere_parsed <= -0.50)"
+  },
+  "identifiers": [
+    "source_filename",
+    "source_relpath",
+    "sha256",
+    "parsed_pid",
+    "parsed_eye",
+    "measurement_group_id",
+    "leakage_group_id"
+  ]
+}

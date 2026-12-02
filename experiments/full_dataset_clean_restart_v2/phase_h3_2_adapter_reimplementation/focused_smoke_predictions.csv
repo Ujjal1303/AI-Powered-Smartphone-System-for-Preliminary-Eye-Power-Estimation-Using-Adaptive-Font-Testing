@@ -1,0 +1,11 @@
+key,pid_norm,eye,h32_status,h31_status,h32_pred,h31_pred,abs_diff
+data/raw/real_participant/myopia/p(4)_right_myopia.csv||4||right,4,right,OK,OK,-0.9442372147767514,-0.9442372147767514,0.0
+data/raw/real_participant/myopia/p(4)_left_myopia.csv||4||left,4,left,OK,OK,-0.6115765503321798,-0.6115765503321798,0.0
+data/raw/real_participant/myopia/p(15)_right_myopia.csv||15||right,15,right,OK,OK,-0.760945485437933,-0.7609454854379331,1.1102230246251565e-16
+data/raw/real_participant/myopia/p(15)_left_myopia.csv||15||left,15,left,OK,OK,-1.1240326599036108,-1.1240326599036108,0.0
+data/raw/real_participant/myopia/p(32)_right_myopia.csv||32||right,32,right,OK,OK,-1.3625047479770083,-1.3625047479770083,0.0
+data/raw/real_participant/myopia/p(32)_left_myopia.csv||32||left,32,left,OK,OK,-1.2037912646810092,-1.2037912646810092,0.0
+data/raw/real_participant/myopia/p(42)_right_myopia.csv||42||right,42,right,OK,OK,-0.764648803886002,-0.764648803886002,0.0
+data/raw/real_participant/myopia/p(42)_left_myopia.csv||42||left,42,left,OK,OK,-0.7800763795701033,-0.7800763795701033,0.0
+data/raw/real_participant/myopia/p(47)_right_myopia.csv||47||right,47,right,OK,OK,-1.1311788694174292,-1.1311788694174292,0.0
+data/raw/real_participant/myopia/p(47)_left_myopia.csv||47||left,47,left,OK,OK,-0.5502329366447714,-0.5502329366447714,0.0

@@ -1,0 +1,10 @@
+case,status,evidence,notes
+Right eye flow,PASS,H5 bilateral included OD,Software synthetic fixture
+Left eye flow,PASS,H5 bilateral included OS,Software synthetic fixture
+Bilateral prediction,PASS,H5 browser_test_cases.csv,UV2 backend selected
+Normal classification,PASS_IN_SMOKE,H5 synthetic low-myopia/normal-like outputs not exhaustive,Not clinical validation
+Myopia classification,PASS_IN_SMOKE,H5 synthetic fixture produced valid outputs,Not clinical validation
+Invalid input,PASS,H5 400 validation,
+Missing fellow-eye,PASS,H5 fallback,No fabrication
+Phase 3 fallback,PASS,H5,
+Repeated predictions,PASS,H5 reproducibility,

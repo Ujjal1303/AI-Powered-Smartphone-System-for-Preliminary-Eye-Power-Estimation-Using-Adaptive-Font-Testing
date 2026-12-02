@@ -1,0 +1,3 @@
+case,participant_id,eye,backend,sphere_d_mean,p_myopia_mean,cutoff_d,label_prob,label_cutoff
+bilateral_uv2,H5_SYNTH_01,right,phaseD_uv2_h32,-0.296605299677421,0.22850108950347603,-0.5,Normal,Normal
+bilateral_uv2,H5_SYNTH_01,left,phaseD_uv2_h32,-0.296605299677421,0.22850108950347603,-0.5,Normal,Normal

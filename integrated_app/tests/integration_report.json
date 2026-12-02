@@ -1,0 +1,83 @@
+[
+  {
+    "test": "api_health",
+    "status": "PASS",
+    "detail": {
+      "status": 200,
+      "ok": true
+    }
+  },
+  {
+    "test": "both_eye_prediction",
+    "status": "PASS",
+    "detail": {
+      "status": 200,
+      "n_eyes": 2,
+      "errors": null
+    }
+  },
+  {
+    "test": "right_eye_only",
+    "status": "PASS",
+    "detail": {
+      "status": 200,
+      "warnings": [
+        "Single-eye input: UV2 fellow-eye features will use missing-fellow handling (train median) inside model; confidence may be reduced."
+      ]
+    }
+  },
+  {
+    "test": "left_eye_only",
+    "status": "PASS",
+    "detail": {
+      "status": 200,
+      "warnings": [
+        "Single-eye input: UV2 fellow-eye features will use missing-fellow handling (train median) inside model; confidence may be reduced."
+      ]
+    }
+  },
+  {
+    "test": "missing_raw_feature",
+    "status": "PASS",
+    "detail": {
+      "status": 400,
+      "detail": "Missing field near_rt_8mm for eye right."
+    }
+  },
+  {
+    "test": "invalid_input_age",
+    "status": "PASS",
+    "detail": {
+      "status": 400,
+      "detail": "age must be between 5 and 120."
+    }
+  },
+  {
+    "test": "repeatability",
+    "status": "PASS",
+    "detail": {
+      "same": true
+    }
+  },
+  {
+    "test": "fresh_artifact_reload",
+    "status": "PASS",
+    "detail": {
+      "same": true
+    }
+  },
+  {
+    "test": "uv2_heterogeneity_disclosed",
+    "status": "PASS",
+    "detail": {
+      "heterogeneous": true
+    }
+  },
+  {
+    "test": "single_eye_fellow_warning",
+    "status": "PASS",
+    "detail": [
+      "Single-eye input: UV2 fellow-eye features will use missing-fellow handling (train median) inside model; confidence may be reduced."
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "baseline_vs_working": {
+    "paragraphs": {
+      "checkpoint": 1163,
+      "working": 1163,
+      "equal": true
+    },
+    "sections": {
+      "checkpoint": 4,
+      "working": 4,
+      "equal": true
+    },
+    "tables": {
+      "checkpoint": 20,
+      "working": 20,
+      "equal": true
+    },
+    "fields": {
+      "checkpoint": 195,
+      "working": 195,
+      "equal": true
+    },
+    "bookmarks": {
+      "checkpoint": 0,
+      "working": 0,
+      "equal": true
+    },
+    "inline": {
+      "checkpoint": 17,
+      "working": 17,
+      "equal": true
+    },
+    "toc": {
+      "checkpoint": 3,
+      "working": 3,
+      "equal": true
+    },
+    "tof": {
+      "checkpoint": 2,
+      "working": 2,
+      "equal": true
+    }
+  },
+  "headings_equal": true,
+  "txn_count": 16,
+  "txns_ok": true,
+  "chapter1_changed_paragraphs": 16,
+  "checkpoint_sha256": "d9b8ea5eef9a7c579721850b56b995e788edddeba37930ccb171d3c66a81c81f",
+  "working_sha256": "0570fb566ebb730b3eb7bef32e7c1d5ca0ac759164aa6361f3c54f8f91e304e8"
+}

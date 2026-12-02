@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-11-29T02:03:18",
+  "read_only": true,
+  "files": [
+    {
+      "path": "C:\\Users\\User\\Downloads\\Telegram Desktop\\Sample FYDP Report for Research_Project.docx",
+      "exists": true,
+      "size_before": 2542465,
+      "sha_before": "02ca301fcf0700ca399edf3581db41789066146c232cfeced1c479cf3ce658de",
+      "size_after": 2542465,
+      "sha_after": "02ca301fcf0700ca399edf3581db41789066146c232cfeced1c479cf3ce658de",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_DIU_Template_Final.docx",
+      "exists": true,
+      "size_before": 2724729,
+      "sha_before": "7a7fed1e48e86fbc832a1b633b14fe4beb8586f1da7d408653e89b584d15eab8",
+      "size_after": 2724729,
+      "sha_after": "7a7fed1e48e86fbc832a1b633b14fe4beb8586f1da7d408653e89b584d15eab8",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_Final_25_References.docx",
+      "exists": true,
+      "size_before": 2727800,
+      "sha_before": "d9b8ea5eef9a7c579721850b56b995e788edddeba37930ccb171d3c66a81c81f",
+      "size_after": 2727800,
+      "sha_after": "d9b8ea5eef9a7c579721850b56b995e788edddeba37930ccb171d3c66a81c81f",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_Corrected.docx",
+      "exists": true,
+      "size_before": 2691292,
+      "sha_before": "05cc08d60f8c848d2b6991272b8a60ffae8ebe8af18a647475cc5059570c1715",
+      "size_after": 2691292,
+      "sha_after": "05cc08d60f8c848d2b6991272b8a60ffae8ebe8af18a647475cc5059570c1715",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\VisionScreen_DIU_Template_Formatting_Comparison_Final.docx",
+      "exists": true,
+      "size_before": 37987,
+      "sha_before": "7d6fdfa69cdee765fc6bf16eac35d16cdc0efc25ffd9a65c2d96746077fd1583",
+      "size_after": 37987,
+      "sha_after": "7d6fdfa69cdee765fc6bf16eac35d16cdc0efc25ffd9a65c2d96746077fd1583",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\VisionScreen_Final_Scientific_QC_Report.docx",
+      "exists": true,
+      "size_before": 39074,
+      "sha_before": "9bb721ac604b911bc4e592ff3dc9a88c59add99652da66fc71ec14be88873d5c",
+      "size_after": 39074,
+      "sha_after": "9bb721ac604b911bc4e592ff3dc9a88c59add99652da66fc71ec14be88873d5c",
+      "unchanged": true
+    }
+  ],
+  "all_unchanged": true
+}

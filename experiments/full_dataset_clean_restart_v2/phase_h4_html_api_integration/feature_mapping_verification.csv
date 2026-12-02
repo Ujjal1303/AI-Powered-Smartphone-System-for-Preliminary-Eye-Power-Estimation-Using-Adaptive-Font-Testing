@@ -1,0 +1,7 @@
+html_or_payload,uv2_feature,mapping,notes
+participant_id,participant_id (runtime),direct,required; no fabrication
+eye,eye (runtime),normalize OD/OS/right/left,required
+age + near/far test fields,11 base features,app_feature_engineering.compute_eye_features,existing FE reused
+11 base features,"uv_acc_gap,uv_font_gap,uv_rt_gap,uv_slope_gap",derived in staging_inference,deterministic
+genuine fellow-eye 8 base features,ff_* 8 features,from other eye in same bilateral payload,no fabrication; unilateral UV2 rejected/fallback
+own-fellow 8 base features,own_minus_ff_* 8 features,sv-ov,no fabrication

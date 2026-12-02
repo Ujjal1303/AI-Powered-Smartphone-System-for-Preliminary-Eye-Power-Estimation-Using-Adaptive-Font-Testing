@@ -1,0 +1,20 @@
+{
+  "phase": "H3.2",
+  "generated_at": "2026-11-29T04:49:08",
+  "baseline_file_count": 6685,
+  "changed_protected": [],
+  "missing_protected": [],
+  "no_protected_files_changed": true,
+  "h32_outputs_only": true,
+  "deliverables": [
+    "__init__.py",
+    "adapter_contract.json",
+    "adapter_test_results.csv",
+    "base.py",
+    "focused_smoke_predictions.csv",
+    "phaseD_uv2_adapter_h3_2.py",
+    "runtime_dependency_report.md",
+    "source_provenance.md",
+    "uv2_feature_schema_verification.csv"
+  ]
+}

@@ -1,0 +1,47 @@
+﻿## Guide / planning docs (not for repo)
+do_not_upload/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+.venv*/
+**/.venv*/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+docs/
+conversations.json
+
+# Local artifacts / large or machine-specific
+**/browser_artifacts/
+**/catboost_info/
+**/edge_profile*/
+**/browser_profile*/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+visionscreen_model_deployment.zip
+*.log
+_tmp_*.py
+
+# Oversized artifacts
+experiments/full_dataset_clean_restart_v2/phase_h9_html_integration_final/final_verification.zip

@@ -1,0 +1,11 @@
+risk_id,risk,impact,likelihood,status,mitigation
+R1,Schema mismatch causes silent wrong predictions,High,High,Blocker,Name-based schema validation; exact columns/order/count; fail closed.
+R2,Phase D artifact format incompatible with current loader,High,Medium,Blocker,Per-family adapters; no in-place Phase 3 loader breakage.
+R3,UV2 fellow-eye fabrication/mishandling,High,Medium,Blocker,No fabrication; verify single-eye behavior; explicit warning/reject.
+R4,Unjustified CI/uncertainty emitted,High,Medium,Blocker,Emit only genuinely supported uncertainty; otherwise null+warning.
+R5,Runtime dependency/version mismatch,Medium,High,Blocker,Pin runtime; smoke-load artifacts; verify catboost/xgboost/sklearn/joblib.
+R6,Staging becomes default accidentally,High,Low,Blocker,Default phase3; explicit opt-in config/env; startup checks.
+R7,API response breaks UI,Medium,Medium,Required,Preserve required keys; additive-only; contract tests.
+R8,Scientific limitations over-interpreted,High,Medium,Required,Staging labels/disclaimers; no promotion; include Phase F/PID320 limitations.
+R9,Final vs fold ensemble semantics confused,Medium,Medium,Required,Manifest declares aggregation; response identifies it.
+R10,UV task ambiguity (internal heads/thresholds),Medium,Medium,Required,Task-specific manifest entries; runtime verification; no filename-only inference.

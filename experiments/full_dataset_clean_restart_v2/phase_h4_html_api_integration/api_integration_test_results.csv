@@ -1,0 +1,16 @@
+test,status,detail
+api_health,PASS,200
+valid_bilateral_phase3,PASS,200
+od_os_separation,PASS,"['left', 'right']"
+missing_participant_id_rejected,PASS,
+missing_fellow_eye_uv2_fallback_or_reject,PASS,"{'status': 200, 'backend': 'phase3_existing_fallback', 'fallback': {'from': 'phaseD_uv2_h32', 'reason': 'UV2 staging backend requires bilateral input (both right and left eyes) with genuine measurements; no fabrication.'}}"
+invalid_non_finite_rejected,PASS,
+uv2_model_loading_and_prediction,PASS,"{'status': 200, 'backend': 'phaseD_uv2_h32', 'err': None}"
+five_fold_ensemble_prediction,PASS,phaseD_uv2_h32
+regression_response,PASS,-0.296605299677421
+classification_response,PASS,0.22850108950347603
+frozen_threshold,PASS,
+response_compatibility,PASS,
+no_fabricated_uncertainty,PASS,
+phase3_fallback_available,PASS,
+repeated_request_reproducibility,PASS,

@@ -1,0 +1,63 @@
+[
+  {
+    "test": "GET /",
+    "ok": true,
+    "status": 200
+  },
+  {
+    "test": "GET /api/health",
+    "ok": true,
+    "status": 200
+  },
+  {
+    "test": "POST both",
+    "ok": true,
+    "status": 200,
+    "n_eyes": 2,
+    "summary": [
+      {
+        "eye": "left",
+        "sphere": -4.833473636093231,
+        "p_myopia": 0.993
+      },
+      {
+        "eye": "right",
+        "sphere": -4.816509780445467,
+        "p_myopia": 0.9489999999999998
+      }
+    ]
+  },
+  {
+    "test": "POST right only",
+    "ok": true,
+    "status": 200,
+    "n_eyes": 1,
+    "warnings": [
+      "Single-eye input: UV2 fellow-eye features will use missing-fellow handling (train median) inside model; confidence may be reduced."
+    ]
+  },
+  {
+    "test": "POST left only",
+    "ok": true,
+    "status": 200,
+    "n_eyes": 1,
+    "warnings": [
+      "Single-eye input: UV2 fellow-eye features will use missing-fellow handling (train median) inside model; confidence may be reduced."
+    ]
+  },
+  {
+    "test": "POST invalid age",
+    "ok": true,
+    "status": 400
+  },
+  {
+    "test": "POST missing raw field",
+    "ok": true,
+    "status": 400
+  },
+  {
+    "test": "repeatability",
+    "ok": true,
+    "status": 200
+  }
+]

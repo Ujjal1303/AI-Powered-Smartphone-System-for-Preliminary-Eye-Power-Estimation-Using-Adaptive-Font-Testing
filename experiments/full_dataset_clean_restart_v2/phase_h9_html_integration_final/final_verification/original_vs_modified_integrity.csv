@@ -1,0 +1,11 @@
+file,role,path,sha256,size
+"integrated_app/templates/index.html","current","integrated_app/templates/index.html","6774d3039c3bb4358b672bdd8364e8f653eedf81a6baffcc5f5b3d72998d751e","60984"
+"integrated_app/templates/index.html","h4_staging_baseline","experiments/full_dataset_clean_restart_v2/phase_h4_html_api_integration/staging_app/templates/index.html","da8ad1e0888887614a2a98558659f0d33456398656440ac1af04d72e38ab5b4f","58644"
+"integrated_app/templates/index.html","h8_staging_baseline","experiments/full_dataset_clean_restart_v2/phase_h8_security_hardening/staging_app_h8/templates/index.html","e1e286eed44c9067d4e3d45125e895122259c99e7cc9954dd72459d5a3605f61","60170"
+"integrated_app/templates/index.html","backup_original","integrated_app/backup/test_page_v3_original.html","e9cba455818284baab8573f3f49e6d72ee410e8cbf7f5ded300ca2c28425be76","47048"
+"integrated_app/validation.py","current","integrated_app/validation.py","638cba0c3948c184cd4dc4565e5d5e858d4e68813a3a6854830c99451a45414e","4373"
+"integrated_app/validation.py","h4_staging_baseline","experiments/full_dataset_clean_restart_v2/phase_h4_html_api_integration/staging_app/validation.py","69dbb4d8f7e69fb7d38f5a2f87a2905d0f9cd68da2c5e96002b3c0c6b8059a47","4054"
+"integrated_app/validation.py","h8_staging_baseline","experiments/full_dataset_clean_restart_v2/phase_h8_security_hardening/staging_app_h8/validation.py","69dbb4d8f7e69fb7d38f5a2f87a2905d0f9cd68da2c5e96002b3c0c6b8059a47","4054"
+"integrated_app/app.py","current","integrated_app/app.py","e12b64764bc9ccafa17a545dfcf4410dfe39611061f4e66921e0a7131baa8203","2381"
+"integrated_app/app.py","h4_staging_baseline","experiments/full_dataset_clean_restart_v2/phase_h4_html_api_integration/staging_app/app.py","81a37d751354a80559f9416587a420c97cd80a06109ae3b0227e09691ff087ad","2456"
+"integrated_app/app.py","h8_staging_baseline","experiments/full_dataset_clean_restart_v2/phase_h8_security_hardening/staging_app_h8/app.py","68fe01509950ac58cb3bc2d81509e8d0a443303120aa3fe6ae07fc2d9c8409c6","6908"

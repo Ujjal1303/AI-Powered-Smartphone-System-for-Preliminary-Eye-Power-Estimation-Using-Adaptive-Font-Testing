@@ -1,0 +1,331 @@
+[
+  {
+    "time": "2026-11-28T01:45:28",
+    "event": "run_start",
+    "seed": 42,
+    "cutoff": -0.5,
+    "debug": true,
+    "tasks": "reg",
+    "outer_folds": "1",
+    "gpu": "2026/11/28 01:45:28.587, NVIDIA GeForce RTX 4060, 18, 1135, 8188, 38, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:28",
+    "event": "data_loaded",
+    "n_rows": 291,
+    "n_participants": 149,
+    "myopia_m050": 190,
+    "normal_m050": 101,
+    "gpu": "2026/11/28 01:45:28.665, NVIDIA GeForce RTX 4060, 18, 1135, 8188, 38, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:28",
+    "event": "outer_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "n_tr": 233,
+    "n_te": 58,
+    "debug_mode": true,
+    "gpu": "2026/11/28 01:45:28.712, NVIDIA GeForce RTX 4060, 20, 1135, 8188, 38, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:28",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 1,
+    "n_tr": 192,
+    "n_va": 41,
+    "gpu": "2026/11/28 01:45:28.759, NVIDIA GeForce RTX 4060, 20, 1135, 8188, 38, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:36",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 1,
+    "sec": 7.99,
+    "metric": 0.45757745050561305,
+    "gpu": "2026/11/28 01:45:36.781, NVIDIA GeForce RTX 4060, 31, 1017, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:36",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 2,
+    "n_tr": 191,
+    "n_va": 42,
+    "gpu": "2026/11/28 01:45:36.827, NVIDIA GeForce RTX 4060, 31, 1017, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:44",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 2,
+    "sec": 7.17,
+    "metric": 0.7165624617809272,
+    "gpu": "2026/11/28 01:45:44.044, NVIDIA GeForce RTX 4060, 33, 997, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:44",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 3,
+    "n_tr": 193,
+    "n_va": 40,
+    "gpu": "2026/11/28 01:45:44.091, NVIDIA GeForce RTX 4060, 33, 997, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:51",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 3,
+    "sec": 7.43,
+    "metric": 0.4032269028940464,
+    "gpu": "2026/11/28 01:45:51.557, NVIDIA GeForce RTX 4060, 31, 1125, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:51",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 4,
+    "n_tr": 172,
+    "n_va": 61,
+    "gpu": "2026/11/28 01:45:51.604, NVIDIA GeForce RTX 4060, 31, 1125, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:59",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 4,
+    "sec": 7.57,
+    "metric": 0.7818379422365249,
+    "gpu": "2026/11/28 01:45:59.225, NVIDIA GeForce RTX 4060, 6, 1090, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:45:59",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 5,
+    "n_tr": 184,
+    "n_va": 49,
+    "gpu": "2026/11/28 01:45:59.272, NVIDIA GeForce RTX 4060, 6, 1090, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:06",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 5,
+    "sec": 7.41,
+    "metric": 0.8880022819251853,
+    "gpu": "2026/11/28 01:46:06.715, NVIDIA GeForce RTX 4060, 3, 1047, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:06",
+    "event": "uv2_candidate_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "score": 0.6494414078684593,
+    "gpu": "2026/11/28 01:46:06.761, NVIDIA GeForce RTX 4060, 3, 1047, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:06",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 1,
+    "n_tr": 192,
+    "n_va": 41,
+    "gpu": "2026/11/28 01:46:06.807, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:06",
+    "event": "inner_fold_error",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 1,
+    "sec": 0.04,
+    "error": "\"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"",
+    "trace": "60802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 218, in fit\n    M = self._prepare(X, fit=True)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 194, in _prepare\n    M = d[cols].values.astype(float)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\frame.py\", line 4096, in __getitem__\n    indexer = self.columns._get_indexer_strict(key, \"columns\")[1]\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6200, in _get_indexer_strict\n    self._raise_if_missing(keyarr, indexer, axis_name)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6252, in _raise_if_missing\n    raise KeyError(f\"{not_found} not in index\")\nKeyError: \"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"\n",
+    "gpu": "2026/11/28 01:46:06.886, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:06",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 2,
+    "n_tr": 191,
+    "n_va": 42,
+    "gpu": "2026/11/28 01:46:06.933, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:06",
+    "event": "inner_fold_error",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 2,
+    "sec": 0.05,
+    "error": "\"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"",
+    "trace": "60802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 218, in fit\n    M = self._prepare(X, fit=True)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 194, in _prepare\n    M = d[cols].values.astype(float)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\frame.py\", line 4096, in __getitem__\n    indexer = self.columns._get_indexer_strict(key, \"columns\")[1]\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6200, in _get_indexer_strict\n    self._raise_if_missing(keyarr, indexer, axis_name)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6252, in _raise_if_missing\n    raise KeyError(f\"{not_found} not in index\")\nKeyError: \"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"\n",
+    "gpu": "2026/11/28 01:46:07.026, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 3,
+    "n_tr": 193,
+    "n_va": 40,
+    "gpu": "2026/11/28 01:46:07.074, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "inner_fold_error",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 3,
+    "sec": 0.04,
+    "error": "\"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"",
+    "trace": "60802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 218, in fit\n    M = self._prepare(X, fit=True)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 194, in _prepare\n    M = d[cols].values.astype(float)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\frame.py\", line 4096, in __getitem__\n    indexer = self.columns._get_indexer_strict(key, \"columns\")[1]\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6200, in _get_indexer_strict\n    self._raise_if_missing(keyarr, indexer, axis_name)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6252, in _raise_if_missing\n    raise KeyError(f\"{not_found} not in index\")\nKeyError: \"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"\n",
+    "gpu": "2026/11/28 01:46:07.153, NVIDIA GeForce RTX 4060, 3, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 4,
+    "n_tr": 172,
+    "n_va": 61,
+    "gpu": "2026/11/28 01:46:07.199, NVIDIA GeForce RTX 4060, 1, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "inner_fold_error",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 4,
+    "sec": 0.04,
+    "error": "\"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"",
+    "trace": "60802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 218, in fit\n    M = self._prepare(X, fit=True)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 194, in _prepare\n    M = d[cols].values.astype(float)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\frame.py\", line 4096, in __getitem__\n    indexer = self.columns._get_indexer_strict(key, \"columns\")[1]\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6200, in _get_indexer_strict\n    self._raise_if_missing(keyarr, indexer, axis_name)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6252, in _raise_if_missing\n    raise KeyError(f\"{not_found} not in index\")\nKeyError: \"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"\n",
+    "gpu": "2026/11/28 01:46:07.276, NVIDIA GeForce RTX 4060, 1, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 5,
+    "n_tr": 184,
+    "n_va": 49,
+    "gpu": "2026/11/28 01:46:07.322, NVIDIA GeForce RTX 4060, 1, 1042, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "inner_fold_error",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 5,
+    "sec": 0.04,
+    "error": "\"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"",
+    "trace": "60802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 218, in fit\n    M = self._prepare(X, fit=True)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\src\\uv_model_v2.py\", line 194, in _prepare\n    M = d[cols].values.astype(float)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\frame.py\", line 4096, in __getitem__\n    indexer = self.columns._get_indexer_strict(key, \"columns\")[1]\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6200, in _get_indexer_strict\n    self._raise_if_missing(keyarr, indexer, axis_name)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6252, in _raise_if_missing\n    raise KeyError(f\"{not_found} not in index\")\nKeyError: \"['R', 'A', 'W', '_', 'V', '2', 'ff_R', 'ff_A', 'ff_W', 'ff__', 'ff_V', 'ff_2'] not in index\"\n",
+    "gpu": "2026/11/28 01:46:07.400, NVIDIA GeForce RTX 4060, 1, 1042, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "uv2_candidate_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "score": NaN,
+    "gpu": "2026/11/28 01:46:07.448, NVIDIA GeForce RTX 4060, 1, 1042, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "uv2_selected",
+    "task": "reg",
+    "outer_fold": 1,
+    "selected": "uv2_v3default",
+    "gpu": "2026/11/28 01:46:07.495, NVIDIA GeForce RTX 4060, 1, 1042, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "sec": 0.0,
+    "gpu": "2026/11/28 01:46:07.542, NVIDIA GeForce RTX 4060, 1, 1042, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "sec": 0.0,
+    "gpu": "2026/11/28 01:46:07.588, NVIDIA GeForce RTX 4060, 1, 1042, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "sec": 0.11,
+    "gpu": "2026/11/28 01:46:07.744, NVIDIA GeForce RTX 4060, 1, 1042, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:07",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "sec": 0.24,
+    "gpu": "2026/11/28 01:46:08.037, NVIDIA GeForce RTX 4060, 1, 1029, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:12",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "sec": 3.97,
+    "gpu": "2026/11/28 01:46:12.048, NVIDIA GeForce RTX 4060, 7, 990, 8188, 40, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:16",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "sec": 4.07,
+    "gpu": "2026/11/28 01:46:16.167, NVIDIA GeForce RTX 4060, 5, 1065, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:24",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "sec": 7.86,
+    "gpu": "2026/11/28 01:46:24.065, NVIDIA GeForce RTX 4060, 32, 1023, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T01:46:24",
+    "event": "run_end",
+    "seconds": 55.48,
+    "n_rows": 406,
+    "n_failures": 0,
+    "gpu": "2026/11/28 01:46:24.113, NVIDIA GeForce RTX 4060, 32, 1023, 8188, 43, [N/A]"
+  }
+]

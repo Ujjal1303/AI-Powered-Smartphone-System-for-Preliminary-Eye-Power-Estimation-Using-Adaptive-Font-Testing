@@ -1,0 +1,147 @@
+phase: phase2_protocol_freeze
+status: prepared_not_executed
+created_utc: '2026-11-28'
+project_root: E:/vision-screen-main-20260802T162853Z-1-001/vision-screen-main
+data:
+  primary_dataset: MAX_VALID_INDEPENDENT
+  primary_dataset_source: results/tables/complete_file_inventory.xlsx + data/processed/eye_level_dataset.csv
+    (can_safely_include_in_primary=yes; equals PRIMARY, 149 participants, 291 eyes)
+  preserve_datasets:
+  - PRIMARY
+  - SENSITIVITY
+  - SENS_B
+  exclude_quarantined: true
+  exclude_ambiguous_cross_id_duplicates: true
+  grouping_key: participant_id
+  both_eyes_same_fold: true
+  regression_target: sphere
+  classification_target: label_m050
+  myopia_cutoff_D: -0.5
+  normal_rule: sphere > -0.50 and < +0.50 in current in-scope data (no hyperopia in
+    MAX_VALID_INDEPENDENT)
+  out_of_scope: sphere >= +0.50 or hyperopia/both/unknown diagnosis
+features:
+  baseline_feature_cols:
+  - near_min_font
+  - near_accuracy
+  - near_response_time
+  - latency_slope
+  - far_min_font
+  - far_accuracy
+  - far_response_time
+  - far_latency_slope
+  - age
+  - cs_factor
+  - A_max
+  forbidden_feature_terms:
+  - sphere
+  - power
+  - label
+  - diagnosis
+  - group_folder
+  - source_file
+  uv1_views:
+    near:
+    - near_min_font
+    - near_accuracy
+    - near_response_time
+    - latency_slope
+    - age
+    - cs_factor
+    - A_max
+    far:
+    - far_min_font
+    - far_accuracy
+    - far_response_time
+    - far_latency_slope
+    - age
+    - cs_factor
+    - A_max
+    full:
+    - near_min_font
+    - near_accuracy
+    - near_response_time
+    - latency_slope
+    - far_min_font
+    - far_accuracy
+    - far_response_time
+    - far_latency_slope
+    - age
+    - cs_factor
+    - A_max
+    - uv_acc_gap
+    - uv_font_gap
+    - uv_rt_gap
+    - uv_slope_gap
+  uv2_fellow_eye:
+    enabled: true
+    lookup_scope: same_split_df_only
+    missing_fellow: NaN_then_train_median
+    no_raw_file_lookup: true
+evaluation:
+  protocol: nested_participant_level_cv
+  outer_cv:
+    type: StratifiedGroupKFold
+    n_splits: 5
+    shuffle: true
+    random_state: 42
+    group: participant_id
+    stratify: participant_label_m050
+  inner_cv:
+    type: StratifiedGroupKFold
+    n_splits: 5
+    shuffle: true
+    random_state: 42
+    group: participant_id
+    purpose: hyperparameter_selection_only
+  holdout: no_old_overlapping_holdout; recommend prospective external cohort
+  preprocessing: fit imputer/clip/scaler/feature selection only on training partition
+  duplicate_cluster_guard: MAX_VALID_INDEPENDENT excludes ambiguous cross-ID identical-measurement
+    clusters; SENSITIVITY only with content_cluster_id grouping
+metrics:
+  regression:
+  - MAE
+  - RMSE
+  - R2
+  - MedianAE
+  - within_0.25D
+  - within_0.50D
+  - fold_mean_std
+  - participant_level_bootstrap_CI
+  classification:
+  - Accuracy
+  - Precision
+  - Recall
+  - F1
+  - Sensitivity
+  - Specificity
+  - ROC_AUC
+  - PR_AUC
+  - Brier
+  - Confusion_matrix
+  - participant_level_bootstrap_CI
+models:
+  UV1:
+    preserve_architecture: true
+    source: src/uv_model.py
+    cutoff: use_locked_-0.50D
+  UV2:
+    preserve_architecture: true
+    source: src/uv_model_v2.py
+    cutoff: use_locked_-0.50D
+    document_fellow_eye: true
+  RandomForest:
+    enabled: true
+  XGBoost:
+    enabled: true
+  LinearRegression:
+    enabled: true
+  MLP:
+    enabled_if_compatible: true
+restrictions:
+  no_training: true
+  no_hyperparameter_tuning_execution: true
+  no_overwrite_models: true
+  no_modify_raw: true
+  no_delete_previous_results: true
+  no_change_uv_architecture: true

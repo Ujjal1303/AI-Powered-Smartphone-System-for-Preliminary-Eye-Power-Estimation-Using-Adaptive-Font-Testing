@@ -1,0 +1,12 @@
+{
+  "staging_only": true,
+  "routes": {
+    "/api/health": "staging_inference.StagingUV2Service.health",
+    "/api/predict": "validation.validate_payload -> app_feature_engineering.build_feature_df -> staging_inference.StagingUV2Service.predict"
+  },
+  "backends": {
+    "phase3_existing": "integrated_app/inference_service.py (copied in staging) - unchanged Phase 3 ensemble",
+    "phaseD_uv2_h32": "H3.2 PhaseDUV2AdapterH32, 5-fold reg+cls UV2, bilateral required, no fellow-eye fabrication"
+  },
+  "fallback": "phaseD_uv2_h32 -> phase3_existing_fallback when UV2 rejects (explicit warning)"
+}

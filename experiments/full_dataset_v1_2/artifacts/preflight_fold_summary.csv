@@ -1,0 +1,6 @@
+fold,test_p3_rows,test_full_rows,test_pids,test_mg,test_hash,train_pool_rows,train_reg_B,train_cls_B,train_reg_C,train_cls_C,giant_rows_full,giant_rows_train,giant_touched,giant_intact,test_missing_in_full
+1,58,58,30,50,50,896,882,874,645,659,374,374,False,True,0
+2,59,59,30,48,48,897,881,873,646,658,374,374,False,True,0
+3,58,58,30,51,51,898,881,873,644,658,374,374,False,True,0
+4,59,61,30,48,48,896,879,871,642,656,374,374,False,True,-2
+5,57,57,29,47,47,898,884,876,649,661,374,374,False,True,0

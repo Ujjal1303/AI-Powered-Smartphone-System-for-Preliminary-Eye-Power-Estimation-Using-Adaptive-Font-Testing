@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-11-29T05:24:40",
+  "phase": "H8.1",
+  "audit_type": "READ_ONLY",
+  "dependency_security": "NO_GO_FOR_PRODUCTION",
+  "cve_exposure": "MEDIUM_TO_HIGH_PARTIAL_SCAN",
+  "application_security": "CONDITIONAL_STAGING_ONLY",
+  "privacy_readiness": "PARTIAL",
+  "model_runtime_compatibility": "PASS_WITH_DEPENDENCY_RISK",
+  "staging_readiness": "CONDITIONAL_GO",
+  "production_security_readiness": "NO_GO",
+  "cve_scan_limitations": [
+    "pip-audit/safety not installed",
+    "OSV queried key packages only (18 packages), not full transitive graph",
+    "No live exploit validation performed",
+    "Severity labels taken from OSV/database_specific where available; not invented"
+  ],
+  "critical_high_findings": [
+    {
+      "id": "APP-01",
+      "severity": "HIGH",
+      "title": "Authentication bypass via env"
+    },
+    {
+      "id": "APP-11",
+      "severity": "HIGH",
+      "title": "Dependency CVEs present"
+    }
+  ],
+  "stop_conditions": [
+    "No remediation performed",
+    "No package changes",
+    "No production exposure"
+  ]
+}

@@ -1,0 +1,17 @@
+package,existing_version,proposed_version,security_reason,compatibility_evidence,expected_impact,rollback_version
+numpy,1.26.4,1.26.4,Keep baseline; no OSV advisory in H8.1.2; model numeric parity risk,H8.1.2 OSV; sklearn/xgb/catboost compat,Low; preserve parity,1.26.4
+scipy,1.13.0,1.13.0,Keep baseline; no OSV advisory in H8.1.2,H8.1.2 OSV,Low,1.13.0
+pandas,2.2.2,2.2.2,Keep baseline; no OSV advisory in H8.1.2,installed env,Low,2.2.2
+scikit-learn,1.4.2,1.5.0,Address OSV-reported PYSEC-2024-110/GHSA-jw8x-6495-233v fixed in 1.5.0; verify model load/parity,OSV details: fixed 1.5.0,MEDIUM-HIGH: joblib/pickle model compatibility risk; must parity-test,1.4.2
+joblib,1.4.0,1.4.2,Conservative patch update for stability; no OSV in H8.1.2; verify serialization,PyPI/compat,MEDIUM: serialization compatibility,1.4.0
+xgboost,3.2.0,3.2.0,No OSV in H8.1.2; model binary compatibility sensitive,H8.1.2,Low if unchanged,3.2.0
+catboost,1.2.10,1.2.10,No OSV in H8.1.2; keep for parity,H8.1.2,Low if unchanged,1.2.10
+flask,3.1.3,3.1.3,No OSV in H8.1.2; keep,H8.1.2,Low,3.1.3
+werkzeug,3.1.9,3.1.9,No OSV in H8.1.2; keep,H8.1.2,Low,3.1.9
+waitress,3.0.2,3.0.2,No OSV in H8.1.2; keep,H8.1.2,Low,3.0.2
+requests,2.34.2,2.34.2,No OSV in H8.1.2; keep,H8.1.2,Low,2.34.2
+protobuf,4.25.9,EXCLUDE,Not required by scoped inference; OSV-reported advisory; TF stack not installed,Step A + H8.1.2,Removes unused vulnerable package from R2 env,4.25.9 in original env only
+keras,3.12.4,EXCLUDE,Not required for selected inference; OSV advisories reported,Step A + H8.1.2,Removes unused vulnerable package from R2 env,3.12.4 in original env only
+tensorflow,2.16.1,EXCLUDE,Not required for selected inference; prior install failure,Step A + H8.2,Avoids broken TF install; preserves joblib inference,2.16.1 in original env only
+pillow,12.3.0,EXCLUDE_UNLESS_NEEDED,Not imported by scoped H8 inference; OSV advisories reported,Step A + H8.1.2,Exclude from minimal R2 env unless dependency requires it,12.3.0 original
+filelock,4.1.0,EXCLUDE_UNLESS_NEEDED,Not imported by scoped inference; OSV advisories reported,Step A + H8.1.2,Exclude from minimal R2 env unless dependency requires it,4.1.0 original

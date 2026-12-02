@@ -1,0 +1,1755 @@
+[
+  {
+    "time": "2026-11-28T03:16:51",
+    "event": "run_start",
+    "seed": 42,
+    "cutoff": -0.5,
+    "debug": true,
+    "tasks": "reg",
+    "outer_folds": "1",
+    "gpu": "2026/11/28 03:16:51.699, NVIDIA GeForce RTX 4060, 5, 1368, 8188, 41, [N/A]",
+    "mem_mb": 366.2
+  },
+  {
+    "time": "2026-11-28T03:16:51",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 03:16:51.699, NVIDIA GeForce RTX 4060, 5, 1368, 8188, 41, [N/A]",
+    "mem_mb": 366.2
+  },
+  {
+    "time": "2026-11-28T03:16:51",
+    "event": "data_loaded",
+    "n_rows": 291,
+    "n_participants": 149,
+    "myopia_m050": 190,
+    "normal_m050": 101,
+    "gpu": "2026/11/28 03:16:51.997, NVIDIA GeForce RTX 4060, 5, 1368, 8188, 41, [N/A]",
+    "mem_mb": 372.1
+  },
+  {
+    "time": "2026-11-28T03:16:52",
+    "event": "outer_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "n_tr": 233,
+    "n_te": 58,
+    "debug_mode": true,
+    "gpu": "2026/11/28 03:16:52.228, NVIDIA GeForce RTX 4060, 4, 1368, 8188, 40, [N/A]",
+    "mem_mb": 372.2
+  },
+  {
+    "time": "2026-11-28T03:16:52",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 1,
+    "n_tr": 192,
+    "n_va": 41,
+    "gpu": "2026/11/28 03:16:52.462, NVIDIA GeForce RTX 4060, 4, 1355, 8188, 40, [N/A]",
+    "mem_mb": 372.2
+  },
+  {
+    "time": "2026-11-28T03:16:52",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 372.2,
+    "gpu": "2026/11/28 03:16:52.896, NVIDIA GeForce RTX 4060, 12, 1353, 8188, 40, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:16:53",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 372.2,
+    "gpu": "2026/11/28 03:16:53.359, NVIDIA GeForce RTX 4060, 16, 1345, 8188, 40, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:16:53",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      192,
+      13
+    ],
+    "Xte": [
+      41,
+      13
+    ],
+    "mem_mb": 372.2,
+    "gpu": "2026/11/28 03:16:53.831, NVIDIA GeForce RTX 4060, 17, 1345, 8188, 40, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:16:54",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 372.2,
+    "gpu": "2026/11/28 03:16:54.296, NVIDIA GeForce RTX 4060, 15, 1341, 8188, 40, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:16:54",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 372.2,
+    "gpu": "2026/11/28 03:16:54.794, NVIDIA GeForce RTX 4060, 20, 1341, 8188, 40, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:02",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 663.5,
+    "gpu": "2026/11/28 03:17:02.988, NVIDIA GeForce RTX 4060, 33, 1086, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:03",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 663.5,
+    "gpu": "2026/11/28 03:17:03.472, NVIDIA GeForce RTX 4060, 1, 1086, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:04",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 41,
+    "mem_mb": 663.5,
+    "gpu": "2026/11/28 03:17:04.036, NVIDIA GeForce RTX 4060, 3, 1086, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:04",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 1,
+    "sec": 11.62,
+    "metric": 0.45757745050561177,
+    "gpu": "2026/11/28 03:17:04.314, NVIDIA GeForce RTX 4060, 1, 1086, 8188, 43, [N/A]",
+    "mem_mb": 652.3
+  },
+  {
+    "time": "2026-11-28T03:17:04",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 2,
+    "n_tr": 191,
+    "n_va": 42,
+    "gpu": "2026/11/28 03:17:04.549, NVIDIA GeForce RTX 4060, 1, 1086, 8188, 43, [N/A]",
+    "mem_mb": 652.4
+  },
+  {
+    "time": "2026-11-28T03:17:04",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 652.4,
+    "gpu": "2026/11/28 03:17:04.986, NVIDIA GeForce RTX 4060, 2, 1086, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:05",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 652.4,
+    "gpu": "2026/11/28 03:17:05.452, NVIDIA GeForce RTX 4060, 3, 1086, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:05",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      191,
+      13
+    ],
+    "Xte": [
+      42,
+      13
+    ],
+    "mem_mb": 652.4,
+    "gpu": "2026/11/28 03:17:05.936, NVIDIA GeForce RTX 4060, 3, 1086, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:06",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 652.4,
+    "gpu": "2026/11/28 03:17:06.405, NVIDIA GeForce RTX 4060, 4, 1086, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:06",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 652.5,
+    "gpu": "2026/11/28 03:17:06.871, NVIDIA GeForce RTX 4060, 4, 1086, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:07",
+    "event": "monitor",
+    "threads": 4,
+    "gpu": "2026/11/28 03:17:07.121, NVIDIA GeForce RTX 4060, 6, 1086, 8188, 41, [N/A]",
+    "mem_mb": 657.4
+  },
+  {
+    "time": "2026-11-28T03:17:14",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 666.7,
+    "gpu": "2026/11/28 03:17:14.515, NVIDIA GeForce RTX 4060, 30, 1086, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:14",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 666.7,
+    "gpu": "2026/11/28 03:17:14.986, NVIDIA GeForce RTX 4060, 1, 1086, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:15",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 42,
+    "mem_mb": 666.7,
+    "gpu": "2026/11/28 03:17:15.549, NVIDIA GeForce RTX 4060, 1, 1086, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:15",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 2,
+    "sec": 11.07,
+    "metric": 0.7165624617809266,
+    "gpu": "2026/11/28 03:17:15.848, NVIDIA GeForce RTX 4060, 1, 1086, 8188, 42, [N/A]",
+    "mem_mb": 666.7
+  },
+  {
+    "time": "2026-11-28T03:17:16",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 3,
+    "n_tr": 193,
+    "n_va": 40,
+    "gpu": "2026/11/28 03:17:16.084, NVIDIA GeForce RTX 4060, 1, 1086, 8188, 42, [N/A]",
+    "mem_mb": 666.7
+  },
+  {
+    "time": "2026-11-28T03:17:16",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 655.3,
+    "gpu": "2026/11/28 03:17:16.519, NVIDIA GeForce RTX 4060, 2, 1086, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:16",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 655.3,
+    "gpu": "2026/11/28 03:17:16.985, NVIDIA GeForce RTX 4060, 2, 1086, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:17",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      193,
+      13
+    ],
+    "Xte": [
+      40,
+      13
+    ],
+    "mem_mb": 655.3,
+    "gpu": "2026/11/28 03:17:17.455, NVIDIA GeForce RTX 4060, 3, 1086, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:17",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 655.3,
+    "gpu": "2026/11/28 03:17:17.937, NVIDIA GeForce RTX 4060, 3, 1086, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:18",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 655.3,
+    "gpu": "2026/11/28 03:17:18.404, NVIDIA GeForce RTX 4060, 9, 1086, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:22",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 03:17:22.628, NVIDIA GeForce RTX 4060, 64, 7843, 8188, 44, [N/A]",
+    "mem_mb": 769.6
+  },
+  {
+    "time": "2026-11-28T03:17:26",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 670.7,
+    "gpu": "2026/11/28 03:17:26.500, NVIDIA GeForce RTX 4060, 32, 1105, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:26",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 670.7,
+    "gpu": "2026/11/28 03:17:26.989, NVIDIA GeForce RTX 4060, 5, 1100, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:27",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 40,
+    "mem_mb": 670.7,
+    "gpu": "2026/11/28 03:17:27.551, NVIDIA GeForce RTX 4060, 5, 1104, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:27",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 3,
+    "sec": 11.52,
+    "metric": 0.4032269028940466,
+    "gpu": "2026/11/28 03:17:27.829, NVIDIA GeForce RTX 4060, 9, 1104, 8188, 43, [N/A]",
+    "mem_mb": 657.6
+  },
+  {
+    "time": "2026-11-28T03:17:28",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 4,
+    "n_tr": 172,
+    "n_va": 61,
+    "gpu": "2026/11/28 03:17:28.077, NVIDIA GeForce RTX 4060, 9, 1104, 8188, 43, [N/A]",
+    "mem_mb": 657.7
+  },
+  {
+    "time": "2026-11-28T03:17:28",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 657.7,
+    "gpu": "2026/11/28 03:17:28.560, NVIDIA GeForce RTX 4060, 6, 1102, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:29",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 657.8,
+    "gpu": "2026/11/28 03:17:29.073, NVIDIA GeForce RTX 4060, 7, 1092, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:29",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      172,
+      13
+    ],
+    "Xte": [
+      61,
+      13
+    ],
+    "mem_mb": 657.8,
+    "gpu": "2026/11/28 03:17:29.588, NVIDIA GeForce RTX 4060, 15, 1070, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:30",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 657.8,
+    "gpu": "2026/11/28 03:17:30.084, NVIDIA GeForce RTX 4060, 16, 1069, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:30",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 657.8,
+    "gpu": "2026/11/28 03:17:30.568, NVIDIA GeForce RTX 4060, 28, 1068, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:38",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 03:17:38.084, NVIDIA GeForce RTX 4060, 34, 7830, 8188, 44, [N/A]",
+    "mem_mb": 771.6
+  },
+  {
+    "time": "2026-11-28T03:17:38",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 670.6,
+    "gpu": "2026/11/28 03:17:38.697, NVIDIA GeForce RTX 4060, 1, 1082, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:39",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 670.6,
+    "gpu": "2026/11/28 03:17:39.180, NVIDIA GeForce RTX 4060, 2, 1072, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:39",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 61,
+    "mem_mb": 670.6,
+    "gpu": "2026/11/28 03:17:39.754, NVIDIA GeForce RTX 4060, 8, 1070, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:40",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 4,
+    "sec": 11.75,
+    "metric": 0.7818379422365249,
+    "gpu": "2026/11/28 03:17:40.080, NVIDIA GeForce RTX 4060, 8, 1077, 8188, 44, [N/A]",
+    "mem_mb": 669.7
+  },
+  {
+    "time": "2026-11-28T03:17:40",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 5,
+    "n_tr": 184,
+    "n_va": 49,
+    "gpu": "2026/11/28 03:17:40.330, NVIDIA GeForce RTX 4060, 9, 1077, 8188, 42, [N/A]",
+    "mem_mb": 669.7
+  },
+  {
+    "time": "2026-11-28T03:17:40",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 669.7,
+    "gpu": "2026/11/28 03:17:40.798, NVIDIA GeForce RTX 4060, 7, 1077, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:41",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 669.7,
+    "gpu": "2026/11/28 03:17:41.300, NVIDIA GeForce RTX 4060, 17, 1077, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:41",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      184,
+      13
+    ],
+    "Xte": [
+      49,
+      13
+    ],
+    "mem_mb": 669.7,
+    "gpu": "2026/11/28 03:17:41.829, NVIDIA GeForce RTX 4060, 17, 1072, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:42",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 669.7,
+    "gpu": "2026/11/28 03:17:42.358, NVIDIA GeForce RTX 4060, 18, 1072, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:42",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 669.7,
+    "gpu": "2026/11/28 03:17:42.870, NVIDIA GeForce RTX 4060, 20, 1072, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:50",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 673.6,
+    "gpu": "2026/11/28 03:17:50.943, NVIDIA GeForce RTX 4060, 32, 1046, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:51",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 673.6,
+    "gpu": "2026/11/28 03:17:51.411, NVIDIA GeForce RTX 4060, 1, 1046, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:51",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 49,
+    "mem_mb": 673.6,
+    "gpu": "2026/11/28 03:17:51.989, NVIDIA GeForce RTX 4060, 1, 1046, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:52",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 5,
+    "sec": 11.69,
+    "metric": 0.888002281925185,
+    "gpu": "2026/11/28 03:17:52.269, NVIDIA GeForce RTX 4060, 1, 1046, 8188, 44, [N/A]",
+    "mem_mb": 672.0
+  },
+  {
+    "time": "2026-11-28T03:17:52",
+    "event": "uv2_candidate_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "score": 0.6494414078684589,
+    "gpu": "2026/11/28 03:17:52.517, NVIDIA GeForce RTX 4060, 1, 1046, 8188, 44, [N/A]",
+    "mem_mb": 672.0
+  },
+  {
+    "time": "2026-11-28T03:17:52",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 1,
+    "n_tr": 192,
+    "n_va": 41,
+    "gpu": "2026/11/28 03:17:52.750, NVIDIA GeForce RTX 4060, 1, 1046, 8188, 43, [N/A]",
+    "mem_mb": 672.0
+  },
+  {
+    "time": "2026-11-28T03:17:53",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 672.0,
+    "gpu": "2026/11/28 03:17:53.172, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:53",
+    "event": "monitor",
+    "threads": 4,
+    "gpu": "2026/11/28 03:17:53.481, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]",
+    "mem_mb": 672.0
+  },
+  {
+    "time": "2026-11-28T03:17:53",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 672.0,
+    "gpu": "2026/11/28 03:17:53.653, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:54",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      192,
+      43
+    ],
+    "Xte": [
+      41,
+      43
+    ],
+    "mem_mb": 672.0,
+    "gpu": "2026/11/28 03:17:54.133, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:54",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 672.0,
+    "gpu": "2026/11/28 03:17:54.629, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:55",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 672.0,
+    "gpu": "2026/11/28 03:17:55.095, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:59",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 675.3,
+    "gpu": "2026/11/28 03:17:59.294, NVIDIA GeForce RTX 4060, 49, 1046, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:17:59",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 675.3,
+    "gpu": "2026/11/28 03:17:59.778, NVIDIA GeForce RTX 4060, 1, 1046, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:00",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 41,
+    "mem_mb": 675.4,
+    "gpu": "2026/11/28 03:18:00.400, NVIDIA GeForce RTX 4060, 0, 1046, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:00",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 1,
+    "sec": 7.7,
+    "metric": 0.4964836384934251,
+    "gpu": "2026/11/28 03:18:00.680, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]",
+    "mem_mb": 675.4
+  },
+  {
+    "time": "2026-11-28T03:18:00",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 2,
+    "n_tr": 191,
+    "n_va": 42,
+    "gpu": "2026/11/28 03:18:00.912, NVIDIA GeForce RTX 4060, 3, 1046, 8188, 42, [N/A]",
+    "mem_mb": 674.1
+  },
+  {
+    "time": "2026-11-28T03:18:01",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 674.1,
+    "gpu": "2026/11/28 03:18:01.348, NVIDIA GeForce RTX 4060, 2, 1046, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:01",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 674.1,
+    "gpu": "2026/11/28 03:18:01.830, NVIDIA GeForce RTX 4060, 3, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:02",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      191,
+      43
+    ],
+    "Xte": [
+      42,
+      43
+    ],
+    "mem_mb": 674.1,
+    "gpu": "2026/11/28 03:18:02.325, NVIDIA GeForce RTX 4060, 3, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:02",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 674.1,
+    "gpu": "2026/11/28 03:18:02.791, NVIDIA GeForce RTX 4060, 3, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:03",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 674.1,
+    "gpu": "2026/11/28 03:18:03.258, NVIDIA GeForce RTX 4060, 8, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:07",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 676.9,
+    "gpu": "2026/11/28 03:18:07.492, NVIDIA GeForce RTX 4060, 45, 1043, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:07",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 676.9,
+    "gpu": "2026/11/28 03:18:07.972, NVIDIA GeForce RTX 4060, 2, 1043, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:08",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 42,
+    "mem_mb": 676.9,
+    "gpu": "2026/11/28 03:18:08.595, NVIDIA GeForce RTX 4060, 2, 1043, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:08",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 03:18:08.875, NVIDIA GeForce RTX 4060, 9, 1043, 8188, 43, [N/A]",
+    "mem_mb": 676.9
+  },
+  {
+    "time": "2026-11-28T03:18:08",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 2,
+    "sec": 7.73,
+    "metric": 0.7478060957052338,
+    "gpu": "2026/11/28 03:18:08.875, NVIDIA GeForce RTX 4060, 9, 1043, 8188, 43, [N/A]",
+    "mem_mb": 676.9
+  },
+  {
+    "time": "2026-11-28T03:18:09",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 3,
+    "n_tr": 193,
+    "n_va": 40,
+    "gpu": "2026/11/28 03:18:09.125, NVIDIA GeForce RTX 4060, 9, 1043, 8188, 42, [N/A]",
+    "mem_mb": 678.0
+  },
+  {
+    "time": "2026-11-28T03:18:09",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 678.1,
+    "gpu": "2026/11/28 03:18:09.558, NVIDIA GeForce RTX 4060, 9, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:10",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 678.1,
+    "gpu": "2026/11/28 03:18:10.037, NVIDIA GeForce RTX 4060, 4, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:10",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      193,
+      43
+    ],
+    "Xte": [
+      40,
+      43
+    ],
+    "mem_mb": 678.1,
+    "gpu": "2026/11/28 03:18:10.521, NVIDIA GeForce RTX 4060, 7, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:11",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 678.1,
+    "gpu": "2026/11/28 03:18:11.018, NVIDIA GeForce RTX 4060, 19, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:11",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 678.1,
+    "gpu": "2026/11/28 03:18:11.502, NVIDIA GeForce RTX 4060, 18, 1043, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:15",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 625.5,
+    "gpu": "2026/11/28 03:18:15.861, NVIDIA GeForce RTX 4060, 46, 1020, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:16",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 625.5,
+    "gpu": "2026/11/28 03:18:16.360, NVIDIA GeForce RTX 4060, 4, 1020, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:16",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 40,
+    "mem_mb": 625.5,
+    "gpu": "2026/11/28 03:18:16.988, NVIDIA GeForce RTX 4060, 4, 1020, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:17",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 3,
+    "sec": 7.91,
+    "metric": 0.3211217336247816,
+    "gpu": "2026/11/28 03:18:17.267, NVIDIA GeForce RTX 4060, 1, 1020, 8188, 44, [N/A]",
+    "mem_mb": 625.5
+  },
+  {
+    "time": "2026-11-28T03:18:17",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 4,
+    "n_tr": 172,
+    "n_va": 61,
+    "gpu": "2026/11/28 03:18:17.501, NVIDIA GeForce RTX 4060, 1, 1021, 8188, 44, [N/A]",
+    "mem_mb": 625.5
+  },
+  {
+    "time": "2026-11-28T03:18:17",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 625.5,
+    "gpu": "2026/11/28 03:18:17.953, NVIDIA GeForce RTX 4060, 20, 1021, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:18",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 625.5,
+    "gpu": "2026/11/28 03:18:18.451, NVIDIA GeForce RTX 4060, 14, 1021, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:18",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      172,
+      43
+    ],
+    "Xte": [
+      61,
+      43
+    ],
+    "mem_mb": 625.5,
+    "gpu": "2026/11/28 03:18:18.948, NVIDIA GeForce RTX 4060, 9, 1021, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:19",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 625.5,
+    "gpu": "2026/11/28 03:18:19.446, NVIDIA GeForce RTX 4060, 16, 1021, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:19",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 625.5,
+    "gpu": "2026/11/28 03:18:19.928, NVIDIA GeForce RTX 4060, 10, 1020, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:24",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 625.7,
+    "gpu": "2026/11/28 03:18:24.083, NVIDIA GeForce RTX 4060, 17, 1019, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:24",
+    "event": "monitor",
+    "threads": 4,
+    "gpu": "2026/11/28 03:18:24.427, NVIDIA GeForce RTX 4060, 3, 1019, 8188, 44, [N/A]",
+    "mem_mb": 625.7
+  },
+  {
+    "time": "2026-11-28T03:18:24",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 625.7,
+    "gpu": "2026/11/28 03:18:24.567, NVIDIA GeForce RTX 4060, 3, 1019, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:25",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 61,
+    "mem_mb": 625.7,
+    "gpu": "2026/11/28 03:18:25.206, NVIDIA GeForce RTX 4060, 4, 1019, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:25",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 4,
+    "sec": 7.74,
+    "metric": 0.6999186093097429,
+    "gpu": "2026/11/28 03:18:25.486, NVIDIA GeForce RTX 4060, 4, 1019, 8188, 44, [N/A]",
+    "mem_mb": 625.7
+  },
+  {
+    "time": "2026-11-28T03:18:25",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 5,
+    "n_tr": 184,
+    "n_va": 49,
+    "gpu": "2026/11/28 03:18:25.718, NVIDIA GeForce RTX 4060, 6, 1019, 8188, 42, [N/A]",
+    "mem_mb": 625.7
+  },
+  {
+    "time": "2026-11-28T03:18:26",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 625.7,
+    "gpu": "2026/11/28 03:18:26.140, NVIDIA GeForce RTX 4060, 12, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:26",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 625.7,
+    "gpu": "2026/11/28 03:18:26.608, NVIDIA GeForce RTX 4060, 12, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:27",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      184,
+      43
+    ],
+    "Xte": [
+      49,
+      43
+    ],
+    "mem_mb": 625.7,
+    "gpu": "2026/11/28 03:18:27.107, NVIDIA GeForce RTX 4060, 3, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:27",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 625.7,
+    "gpu": "2026/11/28 03:18:27.589, NVIDIA GeForce RTX 4060, 3, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:28",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 625.7,
+    "gpu": "2026/11/28 03:18:28.071, NVIDIA GeForce RTX 4060, 3, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:32",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 627.9,
+    "gpu": "2026/11/28 03:18:32.301, NVIDIA GeForce RTX 4060, 17, 1018, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:32",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 627.9,
+    "gpu": "2026/11/28 03:18:32.782, NVIDIA GeForce RTX 4060, 2, 1018, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:33",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 49,
+    "mem_mb": 627.9,
+    "gpu": "2026/11/28 03:18:33.406, NVIDIA GeForce RTX 4060, 4, 1018, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:33",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 5,
+    "sec": 7.74,
+    "metric": 0.8373221459502834,
+    "gpu": "2026/11/28 03:18:33.685, NVIDIA GeForce RTX 4060, 15, 1018, 8188, 43, [N/A]",
+    "mem_mb": 627.9
+  },
+  {
+    "time": "2026-11-28T03:18:33",
+    "event": "uv2_candidate_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "score": 0.6205304446166934,
+    "gpu": "2026/11/28 03:18:33.917, NVIDIA GeForce RTX 4060, 15, 1018, 8188, 43, [N/A]",
+    "mem_mb": 627.9
+  },
+  {
+    "time": "2026-11-28T03:18:34",
+    "event": "uv2_selected",
+    "task": "reg",
+    "outer_fold": 1,
+    "selected": "uv2_run_uv2_selected",
+    "gpu": "2026/11/28 03:18:34.165, NVIDIA GeForce RTX 4060, 2, 1018, 8188, 42, [N/A]",
+    "mem_mb": 627.9
+  },
+  {
+    "time": "2026-11-28T03:18:34",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "kind": "baseline_reg",
+    "gpu": "2026/11/28 03:18:34.399, NVIDIA GeForce RTX 4060, 2, 1018, 8188, 42, [N/A]",
+    "mem_mb": 627.9
+  },
+  {
+    "time": "2026-11-28T03:18:34",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "mem_mb": 627.9,
+    "gpu": "2026/11/28 03:18:34.849, NVIDIA GeForce RTX 4060, 18, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:35",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "sec": 0.74,
+    "gpu": false,
+    "mem_mb": 627.9
+  },
+  {
+    "time": "2026-11-28T03:18:35",
+    "event": "stage",
+    "stage": "artifact_saved",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "path": "results\\phase3_run1\\confirmation_reg_fold1_v4\\models\\fold1\\reg\\Baseline_mean.joblib",
+    "mem_mb": 627.9,
+    "gpu": "2026/11/28 03:18:35.565, NVIDIA GeForce RTX 4060, 3, 1018, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:36",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "sec": 0.74,
+    "mem_mb": 627.9,
+    "gpu": "2026/11/28 03:18:36.032, NVIDIA GeForce RTX 4060, 16, 1018, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:36",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "kind": "sk_reg",
+    "gpu": "2026/11/28 03:18:36.325, NVIDIA GeForce RTX 4060, 19, 1018, 8188, 42, [N/A]",
+    "mem_mb": 627.9
+  },
+  {
+    "time": "2026-11-28T03:18:36",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "mem_mb": 627.9,
+    "gpu": "2026/11/28 03:18:36.775, NVIDIA GeForce RTX 4060, 16, 1018, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:37",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "sec": 0.73,
+    "gpu": false,
+    "mem_mb": 628.1
+  },
+  {
+    "time": "2026-11-28T03:18:37",
+    "event": "stage",
+    "stage": "artifact_saved",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "path": "results\\phase3_run1\\confirmation_reg_fold1_v4\\models\\fold1\\reg\\Linear_Regression.joblib",
+    "mem_mb": 628.1,
+    "gpu": "2026/11/28 03:18:37.490, NVIDIA GeForce RTX 4060, 41, 1018, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:37",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "sec": 0.73,
+    "mem_mb": 628.1,
+    "gpu": "2026/11/28 03:18:37.988, NVIDIA GeForce RTX 4060, 29, 1018, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:38",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "kind": "sk_reg",
+    "gpu": "2026/11/28 03:18:38.283, NVIDIA GeForce RTX 4060, 46, 1018, 8188, 42, [N/A]",
+    "mem_mb": 628.1
+  },
+  {
+    "time": "2026-11-28T03:18:38",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "mem_mb": 628.1,
+    "gpu": "2026/11/28 03:18:38.716, NVIDIA GeForce RTX 4060, 20, 1018, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:39",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "sec": 0.84,
+    "gpu": false,
+    "mem_mb": 628.1
+  },
+  {
+    "time": "2026-11-28T03:18:39",
+    "event": "stage",
+    "stage": "artifact_saved",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "path": "results\\phase3_run1\\confirmation_reg_fold1_v4\\models\\fold1\\reg\\Random_Forest.joblib",
+    "mem_mb": 628.3,
+    "gpu": "2026/11/28 03:18:39.585, NVIDIA GeForce RTX 4060, 9, 1018, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:39",
+    "event": "monitor",
+    "threads": 4,
+    "gpu": "2026/11/28 03:18:39.833, NVIDIA GeForce RTX 4060, 3, 1018, 8188, 42, [N/A]",
+    "mem_mb": 628.3
+  },
+  {
+    "time": "2026-11-28T03:18:40",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "sec": 0.84,
+    "mem_mb": 628.3,
+    "gpu": "2026/11/28 03:18:40.082, NVIDIA GeForce RTX 4060, 3, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:40",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "kind": "sk_reg",
+    "gpu": "2026/11/28 03:18:40.361, NVIDIA GeForce RTX 4060, 34, 1019, 8188, 42, [N/A]",
+    "mem_mb": 628.3
+  },
+  {
+    "time": "2026-11-28T03:18:40",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "mem_mb": 628.3,
+    "gpu": "2026/11/28 03:18:40.779, NVIDIA GeForce RTX 4060, 7, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:41",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "sec": 1.15,
+    "gpu": true,
+    "mem_mb": 628.7
+  },
+  {
+    "time": "2026-11-28T03:18:41",
+    "event": "stage",
+    "stage": "artifact_saved",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "path": "results\\phase3_run1\\confirmation_reg_fold1_v4\\models\\fold1\\reg\\XGBoost.joblib",
+    "mem_mb": 628.7,
+    "gpu": "2026/11/28 03:18:41.947, NVIDIA GeForce RTX 4060, 0, 1019, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:42",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "sec": 1.15,
+    "mem_mb": 628.7,
+    "gpu": "2026/11/28 03:18:42.445, NVIDIA GeForce RTX 4060, 1, 1019, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:42",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "kind": "keras_reg",
+    "gpu": "2026/11/28 03:18:42.726, NVIDIA GeForce RTX 4060, 1, 1019, 8188, 43, [N/A]",
+    "mem_mb": 628.7
+  },
+  {
+    "time": "2026-11-28T03:18:43",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "mem_mb": 628.7,
+    "gpu": "2026/11/28 03:18:43.176, NVIDIA GeForce RTX 4060, 4, 1019, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:43",
+    "event": "stage",
+    "stage": "mlp_tf_device_set",
+    "model": "MLP",
+    "mem_mb": 628.7,
+    "gpu": "2026/11/28 03:18:43.676, NVIDIA GeForce RTX 4060, 18, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:48",
+    "event": "stage",
+    "stage": "mlp_tf_cleanup_start",
+    "model": "MLP",
+    "mem_mb": 699.8,
+    "gpu": "2026/11/28 03:18:48.289, NVIDIA GeForce RTX 4060, 7, 1019, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:49",
+    "event": "stage",
+    "stage": "mlp_tf_cleanup_done",
+    "model": "MLP",
+    "mem_mb": 702.1,
+    "gpu": "2026/11/28 03:18:49.236, NVIDIA GeForce RTX 4060, 40, 1019, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:49",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "sec": 6.81,
+    "gpu": false,
+    "mem_mb": 702.2
+  },
+  {
+    "time": "2026-11-28T03:18:50",
+    "event": "stage",
+    "stage": "artifact_saved",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "path": "results\\phase3_run1\\confirmation_reg_fold1_v4\\models\\fold1\\reg\\MLP.joblib",
+    "mem_mb": 703.3,
+    "gpu": "2026/11/28 03:18:50.001, NVIDIA GeForce RTX 4060, 31, 1019, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:50",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "sec": 6.81,
+    "mem_mb": 703.3,
+    "gpu": "2026/11/28 03:18:50.500, NVIDIA GeForce RTX 4060, 8, 1019, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:50",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "kind": "uv1_reg",
+    "gpu": "2026/11/28 03:18:50.780, NVIDIA GeForce RTX 4060, 40, 1002, 8188, 41, [N/A]",
+    "mem_mb": 703.3
+  },
+  {
+    "time": "2026-11-28T03:18:51",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "mem_mb": 703.3,
+    "gpu": "2026/11/28 03:18:51.263, NVIDIA GeForce RTX 4060, 8, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:51",
+    "event": "stage",
+    "stage": "transition_mlp_to_uv1",
+    "task": "reg",
+    "outer_fold": 1,
+    "mem_mb": 703.3,
+    "gpu": "2026/11/28 03:18:51.758, NVIDIA GeForce RTX 4060, 8, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:52",
+    "event": "stage",
+    "stage": "uv1_init_start",
+    "task": "reg",
+    "model": "UV1",
+    "mem_mb": 703.3,
+    "gpu": "2026/11/28 03:18:52.253, NVIDIA GeForce RTX 4060, 36, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:52",
+    "event": "stage",
+    "stage": "uv1_features_ready",
+    "Xtr": [
+      233,
+      13
+    ],
+    "Xte": [
+      58,
+      13
+    ],
+    "mem_mb": 703.3,
+    "gpu": "2026/11/28 03:18:52.749, NVIDIA GeForce RTX 4060, 29, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:53",
+    "event": "stage",
+    "stage": "uv1_model_created",
+    "model": "UV1",
+    "mem_mb": 703.3,
+    "gpu": "2026/11/28 03:18:53.249, NVIDIA GeForce RTX 4060, 41, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:53",
+    "event": "stage",
+    "stage": "uv1_fit_start",
+    "model": "UV1",
+    "mem_mb": 703.3,
+    "gpu": "2026/11/28 03:18:53.762, NVIDIA GeForce RTX 4060, 22, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:55",
+    "event": "monitor",
+    "threads": 10,
+    "gpu": "2026/11/28 03:18:55.276, NVIDIA GeForce RTX 4060, 9, 990, 8188, 41, [N/A]",
+    "mem_mb": 704.3
+  },
+  {
+    "time": "2026-11-28T03:18:58",
+    "event": "stage",
+    "stage": "uv1_fit_done",
+    "model": "UV1",
+    "mem_mb": 712.2,
+    "gpu": "2026/11/28 03:18:58.205, NVIDIA GeForce RTX 4060, 27, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:58",
+    "event": "stage",
+    "stage": "uv1_predict_start",
+    "model": "UV1",
+    "mem_mb": 712.4,
+    "gpu": "2026/11/28 03:18:58.701, NVIDIA GeForce RTX 4060, 11, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:59",
+    "event": "stage",
+    "stage": "uv1_predict_done",
+    "model": "UV1",
+    "n": 58,
+    "mem_mb": 712.7,
+    "gpu": "2026/11/28 03:18:59.341, NVIDIA GeForce RTX 4060, 6, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:18:59",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "sec": 8.85,
+    "gpu": false,
+    "mem_mb": 712.8
+  },
+  {
+    "time": "2026-11-28T03:19:00",
+    "event": "stage",
+    "stage": "artifact_saved",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "path": "results\\phase3_run1\\confirmation_reg_fold1_v4\\models\\fold1\\reg\\UV1.joblib",
+    "mem_mb": 718.2,
+    "gpu": "2026/11/28 03:19:00.271, NVIDIA GeForce RTX 4060, 38, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:00",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "sec": 8.85,
+    "mem_mb": 718.2,
+    "gpu": "2026/11/28 03:19:00.766, NVIDIA GeForce RTX 4060, 21, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:01",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "kind": "uv2_reg",
+    "gpu": "2026/11/28 03:19:01.061, NVIDIA GeForce RTX 4060, 21, 990, 8188, 41, [N/A]",
+    "mem_mb": 718.2
+  },
+  {
+    "time": "2026-11-28T03:19:01",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "mem_mb": 718.2,
+    "gpu": "2026/11/28 03:19:01.510, NVIDIA GeForce RTX 4060, 35, 990, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:02",
+    "event": "stage",
+    "stage": "transition_uv1_to_uv2",
+    "task": "reg",
+    "outer_fold": 1,
+    "mem_mb": 718.2,
+    "gpu": "2026/11/28 03:19:02.007, NVIDIA GeForce RTX 4060, 35, 989, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:02",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "UV2",
+    "mem_mb": 718.2,
+    "gpu": "2026/11/28 03:19:02.502, NVIDIA GeForce RTX 4060, 40, 989, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:03",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 718.2,
+    "gpu": "2026/11/28 03:19:03.001, NVIDIA GeForce RTX 4060, 41, 989, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:03",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      233,
+      43
+    ],
+    "Xte": [
+      58,
+      43
+    ],
+    "mem_mb": 718.2,
+    "gpu": "2026/11/28 03:19:03.498, NVIDIA GeForce RTX 4060, 37, 989, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:04",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 718.2,
+    "gpu": "2026/11/28 03:19:03.998, NVIDIA GeForce RTX 4060, 11, 989, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:04",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "UV2",
+    "mem_mb": 718.2,
+    "gpu": "2026/11/28 03:19:04.496, NVIDIA GeForce RTX 4060, 12, 989, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:08",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "UV2",
+    "mem_mb": 725.5,
+    "gpu": "2026/11/28 03:19:08.704, NVIDIA GeForce RTX 4060, 3, 1036, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:09",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "UV2",
+    "mem_mb": 725.5,
+    "gpu": "2026/11/28 03:19:09.195, NVIDIA GeForce RTX 4060, 3, 1020, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:09",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "UV2",
+    "n": 58,
+    "mem_mb": 725.5,
+    "gpu": "2026/11/28 03:19:09.844, NVIDIA GeForce RTX 4060, 3, 1018, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:10",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "sec": 9.08,
+    "gpu": true,
+    "mem_mb": 725.5
+  },
+  {
+    "time": "2026-11-28T03:19:10",
+    "event": "monitor",
+    "threads": 3,
+    "gpu": "2026/11/28 03:19:10.691, NVIDIA GeForce RTX 4060, 0, 1018, 8188, 42, [N/A]",
+    "mem_mb": 704.0
+  },
+  {
+    "time": "2026-11-28T03:19:10",
+    "event": "stage",
+    "stage": "artifact_saved",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "path": "results\\phase3_run1\\confirmation_reg_fold1_v4\\models\\fold1\\reg\\UV2.joblib",
+    "mem_mb": 703.9,
+    "gpu": "2026/11/28 03:19:10.691, NVIDIA GeForce RTX 4060, 0, 1018, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:11",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "sec": 9.08,
+    "mem_mb": 704.2,
+    "gpu": "2026/11/28 03:19:11.185, NVIDIA GeForce RTX 4060, 0, 1018, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:11",
+    "event": "run_end",
+    "seconds": 139.52,
+    "n_rows": 406,
+    "n_failures": 0,
+    "gpu": "2026/11/28 03:19:11.463, NVIDIA GeForce RTX 4060, 0, 1001, 8188, 42, [N/A]",
+    "mem_mb": 704.4
+  },
+  {
+    "time": "2026-11-28T03:19:11",
+    "event": "stage",
+    "stage": "save_artifacts_start",
+    "mem_mb": 704.4,
+    "gpu": "2026/11/28 03:19:11.895, NVIDIA GeForce RTX 4060, 0, 1001, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:12",
+    "event": "stage",
+    "stage": "save_predictions_csv",
+    "mem_mb": 704.4,
+    "gpu": "2026/11/28 03:19:12.374, NVIDIA GeForce RTX 4060, 0, 1001, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:12",
+    "event": "stage",
+    "stage": "save_metrics_by_fold",
+    "mem_mb": 700.2,
+    "gpu": "2026/11/28 03:19:12.871, NVIDIA GeForce RTX 4060, 0, 1001, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:13",
+    "event": "stage",
+    "stage": "save_metrics_fold_mean_std",
+    "mem_mb": 700.2,
+    "gpu": "2026/11/28 03:19:13.350, NVIDIA GeForce RTX 4060, 0, 1001, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:14",
+    "event": "stage",
+    "stage": "save_paired_uv1_uv2",
+    "mem_mb": 701.2,
+    "gpu": "2026/11/28 03:19:14.774, NVIDIA GeForce RTX 4060, 0, 1001, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:15",
+    "event": "stage",
+    "stage": "save_artifacts_done",
+    "mem_mb": 701.2,
+    "gpu": "2026/11/28 03:19:15.265, NVIDIA GeForce RTX 4060, 0, 1001, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:15",
+    "event": "stage",
+    "stage": "write_manifest_start",
+    "mem_mb": 701.2,
+    "gpu": "2026/11/28 03:19:15.729, NVIDIA GeForce RTX 4060, 0, 1001, 8188, 41, [N/A]"
+  },
+  {
+    "time": "2026-11-28T03:19:16",
+    "event": "stage",
+    "stage": "write_manifest_done",
+    "mem_mb": 701.2,
+    "gpu": "2026/11/28 03:19:16.221, NVIDIA GeForce RTX 4060, 0, 1001, 8188, 41, [N/A]"
+  }
+]

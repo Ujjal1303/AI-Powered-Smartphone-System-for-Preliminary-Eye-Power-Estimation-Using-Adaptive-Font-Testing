@@ -1,0 +1,2 @@
+discrepancy_id,artifact,location,expected,actual,severity,evidence,scientific_impact,recommended_action
+NONE,N/A,N/A,No discrepancies,No discrepancies detected by automated checks executed,INFO,Automated audit checks completed,None identified by executed checks,None

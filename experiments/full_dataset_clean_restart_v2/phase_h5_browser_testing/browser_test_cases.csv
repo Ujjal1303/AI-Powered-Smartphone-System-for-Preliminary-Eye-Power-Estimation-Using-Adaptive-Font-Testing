@@ -1,0 +1,15 @@
+test_case,status,detail
+browser_api_health,PASS,"{'allowed_backends': ['phase3_existing', 'phaseD_uv2_h32'], 'cutoff_D': -0.5, 'default_backend': 'phase3_existing', 'ok': True, 'phase3': {'config_summary': {'cls_rf': {'folds': [{'artifact_version': 'v4', 'cutoff': -0.5, 'extra_cols': None, 'extra_ff': None, 'feature_cols': ['near_min_font', 'near_accuracy', 'near_response_time', 'latency_slope', 'far_min_font', 'far_accuracy', 'far_response_time', 'far_latency_slope', 'age', 'cs_factor', 'A_max'], 'fold': 1, 'learners': None, 'meta_alpha': Non"
+ui_elements_present,PASS,"{'banner': True, 'backend': True, 'backendVal': 'phase3_existing'}"
+bilateral_uv2_prediction,PASS,"{'backend': 'phaseD_uv2_h32', 'n_eyes': 2}"
+uv2_backend_identification,PASS,"{'backend': 'phaseD_uv2_h32', 'version': 'phaseD_uv2_h32_5fold'}"
+uv2_five_fold_models,PASS,"{'reg': ['fold1_reg_UV2', 'fold2_reg_UV2', 'fold3_reg_UV2', 'fold4_reg_UV2', 'fold5_reg_UV2'], 'cls': ['fold1_cls_UV2', 'fold2_cls_UV2', 'fold3_cls_UV2', 'fold4_cls_UV2', 'fold5_cls_UV2']}"
+od_os_separation,PASS,"['right', 'left']"
+sphere_diopters_present,PASS,
+myopia_probability_present,PASS,
+frozen_cutoff_minus_0_50,PASS,
+no_fabricated_uncertainty,PASS,
+repeated_submission_reproducibility,PASS,
+phase3_fallback_unilateral,PASS,"{'backend': 'phase3_existing_fallback', 'fallback': {'from': 'phaseD_uv2_h32', 'reason': 'UV2 staging backend requires bilateral input (both right and left eyes) with genuine measurements; no fabrication.'}}"
+invalid_nonfinite_error_handling,PASS,"{'status': 400, 'body': {'detail': 'Field near_rt_8mm for eye left must be a finite number.', 'error': 'validation_error', 'ok': False}}"
+ui_backend_selection_change,PASS,phaseD_uv2_h32

@@ -1,0 +1,25 @@
+{
+  "run": "phase3_run1",
+  "timestamp": "2026-11-28T01:31:42.906142",
+  "seed": 42,
+  "myopia_cutoff_D": -0.5,
+  "dataset": "MAX_VALID_INDEPENDENT (149 participants, 291 eyes; 190 myopia/101 normal @ -0.50)",
+  "protocol": "nested participant-level CV, outer=5 StratifiedGroupKFold, inner=5 StratifiedGroupKFold, random_state=42",
+  "models": [
+    "UV1",
+    "UV2",
+    "RandomForest",
+    "XGBoost",
+    "LinearRegression",
+    "MLP"
+  ],
+  "gpu": {
+    "rtx4060": true,
+    "xgboost": "device=cuda,tree_method=hist",
+    "catboost": "task_type=GPU,devices=0 (UV2 patched)",
+    "mlp": "CPU",
+    "rf_lr": "CPU"
+  },
+  "uv2_candidates": "frozen v3default + run_uv2_selected; inner CV selection only; no outer-test tuning",
+  "no_package_changes": true
+}

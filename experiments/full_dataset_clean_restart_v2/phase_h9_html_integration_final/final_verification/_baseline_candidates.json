@@ -1,0 +1,209 @@
+{
+  "integrated_app/templates/index.html": {
+    "current": {
+      "path": "integrated_app/templates/index.html",
+      "sha256": "6774d3039c3bb4358b672bdd8364e8f653eedf81a6baffcc5f5b3d72998d751e",
+      "size": 60984
+    },
+    "candidates": [
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h4_html_api_integration/staging_app/templates/index.html",
+        "sha256": "da8ad1e0888887614a2a98558659f0d33456398656440ac1af04d72e38ab5b4f",
+        "size": 58644,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h5_browser_testing/staging_app_h5/templates/index.html",
+        "sha256": "e24d79ca20f950c5ce076aafbfbd83efdd8ab0f87ca7d8a4818f54b7c28e647d",
+        "size": 58986,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation/staging_app_h82_base/templates/index.html",
+        "sha256": "e1e286eed44c9067d4e3d45125e895122259c99e7cc9954dd72459d5a3605f61",
+        "size": 60170,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation_r2/staging_app_h82_r2/templates/index.html",
+        "sha256": "e1e286eed44c9067d4e3d45125e895122259c99e7cc9954dd72459d5a3605f61",
+        "size": 60170,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_security_hardening/staging_app_h8/templates/index.html",
+        "sha256": "e1e286eed44c9067d4e3d45125e895122259c99e7cc9954dd72459d5a3605f61",
+        "size": 60170,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h9_html_integration_final/isolated_final_app/templates/index.html",
+        "sha256": "6774d3039c3bb4358b672bdd8364e8f653eedf81a6baffcc5f5b3d72998d751e",
+        "size": 60984,
+        "same_as_current": true
+      },
+      {
+        "path": "integrated_app/templates/index.html",
+        "sha256": "6774d3039c3bb4358b672bdd8364e8f653eedf81a6baffcc5f5b3d72998d751e",
+        "size": 60984,
+        "same_as_current": true
+      }
+    ]
+  },
+  "integrated_app/validation.py": {
+    "current": {
+      "path": "integrated_app/validation.py",
+      "sha256": "638cba0c3948c184cd4dc4565e5d5e858d4e68813a3a6854830c99451a45414e",
+      "size": 4373
+    },
+    "candidates": [
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h4_html_api_integration/staging_app/validation.py",
+        "sha256": "69dbb4d8f7e69fb7d38f5a2f87a2905d0f9cd68da2c5e96002b3c0c6b8059a47",
+        "size": 4054,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h5_browser_testing/staging_app_h5/validation.py",
+        "sha256": "69dbb4d8f7e69fb7d38f5a2f87a2905d0f9cd68da2c5e96002b3c0c6b8059a47",
+        "size": 4054,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation/.venv_h82/Lib/site-packages/keras/src/layers/preprocessing/image_preprocessing/bounding_boxes/validation.py",
+        "sha256": "0486e42c1a2ca16597022aaa81e0dc83bc3b3693f72bd3835d6aefd5361c785a",
+        "size": 7192,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation/.venv_h82/Lib/site-packages/sklearn/utils/validation.py",
+        "sha256": "86eb94a308019aef893f136691d740e90eb6c14c80587e81e208f0a2d4798b71",
+        "size": 91220,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation/staging_app_h82_base/validation.py",
+        "sha256": "69dbb4d8f7e69fb7d38f5a2f87a2905d0f9cd68da2c5e96002b3c0c6b8059a47",
+        "size": 4054,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation_r2/.venv_h82_r2/Lib/site-packages/sklearn/utils/validation.py",
+        "sha256": "e80e6ab8628031d31ee01f0b9d118557455664a22dbc861b5cab28648b5918e7",
+        "size": 93332,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation_r2/staging_app_h82_r2/validation.py",
+        "sha256": "69dbb4d8f7e69fb7d38f5a2f87a2905d0f9cd68da2c5e96002b3c0c6b8059a47",
+        "size": 4054,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_security_hardening/staging_app_h8/validation.py",
+        "sha256": "69dbb4d8f7e69fb7d38f5a2f87a2905d0f9cd68da2c5e96002b3c0c6b8059a47",
+        "size": 4054,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h9_html_integration_final/isolated_final_app/validation.py",
+        "sha256": "638cba0c3948c184cd4dc4565e5d5e858d4e68813a3a6854830c99451a45414e",
+        "size": 4373,
+        "same_as_current": true
+      },
+      {
+        "path": "integrated_app/validation.py",
+        "sha256": "638cba0c3948c184cd4dc4565e5d5e858d4e68813a3a6854830c99451a45414e",
+        "size": 4373,
+        "same_as_current": true
+      }
+    ]
+  },
+  "integrated_app/app.py": {
+    "current": {
+      "path": "integrated_app/app.py",
+      "sha256": "e12b64764bc9ccafa17a545dfcf4410dfe39611061f4e66921e0a7131baa8203",
+      "size": 2381
+    },
+    "candidates": [
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h4_html_api_integration/staging_app/app.py",
+        "sha256": "81a37d751354a80559f9416587a420c97cd80a06109ae3b0227e09691ff087ad",
+        "size": 2456,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h5_browser_testing/staging_app_h5/app.py",
+        "sha256": "81a37d751354a80559f9416587a420c97cd80a06109ae3b0227e09691ff087ad",
+        "size": 2456,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation/.venv_h82/Lib/site-packages/absl/app.py",
+        "sha256": "888081f4cb5dd44c9fabef267c0c85e6e82c1f3c489545a265cec268b23d13d1",
+        "size": 17887,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation/.venv_h82/Lib/site-packages/flask/app.py",
+        "sha256": "93bb56f0b1d14a57548baccab0528aec0c5afd62f8ceed5edb03cdb6122cbbba",
+        "size": 61719,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation/.venv_h82/Lib/site-packages/flask/sansio/app.py",
+        "sha256": "c211944500e43748e6852e021ceec343de861a5652d2411390a9009284639785",
+        "size": 38106,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation/.venv_h82/Lib/site-packages/tensorboard/compat/tensorflow_stub/app.py",
+        "sha256": "ab679cc59397275194e57d4a9ce69b9e1a417cba672bd467ecfd433c4ec46124",
+        "size": 3681,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation/staging_app_h82_base/app.py",
+        "sha256": "68fe01509950ac58cb3bc2d81509e8d0a443303120aa3fe6ae07fc2d9c8409c6",
+        "size": 6908,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation_r2/.venv_h82_r2/Lib/site-packages/flask/app.py",
+        "sha256": "93bb56f0b1d14a57548baccab0528aec0c5afd62f8ceed5edb03cdb6122cbbba",
+        "size": 61719,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation_r2/.venv_h82_r2/Lib/site-packages/flask/sansio/app.py",
+        "sha256": "c211944500e43748e6852e021ceec343de861a5652d2411390a9009284639785",
+        "size": 38106,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_2_security_remediation_r2/staging_app_h82_r2/app.py",
+        "sha256": "68fe01509950ac58cb3bc2d81509e8d0a443303120aa3fe6ae07fc2d9c8409c6",
+        "size": 6908,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h8_security_hardening/staging_app_h8/app.py",
+        "sha256": "68fe01509950ac58cb3bc2d81509e8d0a443303120aa3fe6ae07fc2d9c8409c6",
+        "size": 6908,
+        "same_as_current": false
+      },
+      {
+        "path": "experiments/full_dataset_clean_restart_v2/phase_h9_html_integration_final/isolated_final_app/app.py",
+        "sha256": "e12b64764bc9ccafa17a545dfcf4410dfe39611061f4e66921e0a7131baa8203",
+        "size": 2381,
+        "same_as_current": true
+      },
+      {
+        "path": "integrated_app/app.py",
+        "sha256": "e12b64764bc9ccafa17a545dfcf4410dfe39611061f4e66921e0a7131baa8203",
+        "size": 2381,
+        "same_as_current": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "generated_at": "2026-11-28T16:38:26.647735Z",
+  "phase": "Phase12",
+  "tolerance_policy": {
+    "exact": "diff==0",
+    "near_exact": "abs_diff<=1e-12",
+    "pass_reproduction": "abs_diff<=1e-9",
+    "warn": "1e-9<abs_diff<=1e-6",
+    "fail": "abs_diff>1e-6 or missing"
+  },
+  "reproduction_summary": {
+    "R1_CV_OOF": {
+      "groups_total": 70,
+      "groups_ok": 70,
+      "groups_error": 0,
+      "predictions_compared": 4074,
+      "max_abs_diff_y_pred_overall": 1.3322676295501878e-15,
+      "mean_abs_diff_y_pred_overall": 3.222295203314274e-17,
+      "all_within_1e-12": true,
+      "all_within_1e-9": true,
+      "all_within_1e-6": true,
+      "prob_max_abs_diff": 3.8857805861880484e-16
+    },
+    "R1_per_model": [
+      {
+        "task": "cls",
+        "model": "Baseline_majority",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 0.0,
+        "max_abs_diff_y_prob": 0.0,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "cls",
+        "model": "Logistic_Regression",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 0.0,
+        "max_abs_diff_y_prob": 1.1102230246251563e-16,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "cls",
+        "model": "MLP",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 0.0,
+        "max_abs_diff_y_prob": 1.1102230246251563e-16,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "cls",
+        "model": "Random_Forest",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 0.0,
+        "max_abs_diff_y_prob": 0.0,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "cls",
+        "model": "UV1",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 0.0,
+        "max_abs_diff_y_prob": 1.1102230246251563e-16,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "cls",
+        "model": "UV2",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 0.0,
+        "max_abs_diff_y_prob": 3.8857805861880484e-16,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "cls",
+        "model": "XGBoost",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 0.0,
+        "max_abs_diff_y_prob": 1.1102230246251563e-16,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "reg",
+        "model": "Baseline_mean",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 4.440892098500626e-16,
+        "max_abs_diff_y_prob": null,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "reg",
+        "model": "Linear_Regression",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 4.440892098500626e-16,
+        "max_abs_diff_y_prob": null,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "reg",
+        "model": "MLP",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 8.881784197001252e-16,
+        "max_abs_diff_y_prob": null,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "reg",
+        "model": "Random_Forest",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 8.881784197001252e-16,
+        "max_abs_diff_y_prob": null,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "reg",
+        "model": "UV1",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 1.3322676295501878e-15,
+        "max_abs_diff_y_prob": 1.1102230246251563e-16,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "reg",
+        "model": "UV2",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 8.881784197001252e-16,
+        "max_abs_diff_y_prob": 2.220446049250313e-16,
+        "within_1e-9_all": true
+      },
+      {
+        "task": "reg",
+        "model": "XGBoost",
+        "folds": 5,
+        "ok_folds": 5,
+        "n_compared": 291,
+        "max_abs_diff_y_pred": 4.440892098500626e-16,
+        "max_abs_diff_y_prob": null,
+        "within_1e-9_all": true
+      }
+    ],
+    "R2_deployment_inference_tests": {
+      "tests_total": 23,
+      "ok": 23,
+      "bad": 0,
+      "max_abs_diff": 0.0,
+      "all_within_1e-9": true
+    },
+    "R3_PRIMARY_v3": {
+      "status": "NOT_REPRODUCIBLE_WITHOUT_RETRAINING",
+      "reason": "No per-fold CV artifacts archived; v3 used different fold split than phase2 outer_fold; reproducing CV rows requires retraining prohibited by Phase 12.",
+      "rows": 4200
+    }
+  },
+  "model_metrics": [
+    {
+      "task": "cls",
+      "model": "Baseline_majority",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "Accuracy": 0.6529209621993127,
+      "F1": 0.7900207900207901,
+      "Sensitivity": 1.0,
+      "Specificity": 0.0,
+      "ROC_AUC": 0.5,
+      "PR_AUC": 0.6529209621993127,
+      "Brier": 0.3470790378006873,
+      "reproduction_max_abs_diff": 0.0,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "cls",
+      "model": "Logistic_Regression",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "Accuracy": 0.8831615120274914,
+      "F1": 0.907608695652174,
+      "Sensitivity": 0.8789473684210526,
+      "Specificity": 0.8910891089108911,
+      "ROC_AUC": 0.9723293381969776,
+      "PR_AUC": 0.9848642060346565,
+      "Brier": 0.07327090117205491,
+      "reproduction_max_abs_diff": 0.0,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "cls",
+      "model": "MLP",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "Accuracy": 0.8762886597938144,
+      "F1": 0.9032258064516129,
+      "Sensitivity": 0.8842105263157894,
+      "Specificity": 0.8613861386138614,
+      "ROC_AUC": 0.9622720166753518,
+      "PR_AUC": 0.9795007291928477,
+      "Brier": 0.0870244088442961,
+      "reproduction_max_abs_diff": 0.0,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "cls",
+      "model": "Random_Forest",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "Accuracy": 0.9175257731958762,
+      "F1": 0.9378238341968912,
+      "Sensitivity": 0.9526315789473684,
+      "Specificity": 0.8514851485148515,
+      "ROC_AUC": 0.9715476810838979,
+      "PR_AUC": 0.9830341054781586,
+      "Brier": 0.06135042955326459,
+      "reproduction_max_abs_diff": 0.0,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "cls",
+      "model": "UV1",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "Accuracy": 0.9175257731958762,
+      "F1": 0.9358288770053476,
+      "Sensitivity": 0.9210526315789473,
+      "Specificity": 0.9108910891089109,
+      "ROC_AUC": 0.9748306409588328,
+      "PR_AUC": 0.9845761106102454,
+      "Brier": 0.06541188950954319,
+      "reproduction_max_abs_diff": 0.0,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "cls",
+      "model": "UV2",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "Accuracy": 0.9175257731958762,
+      "F1": 0.9361702127659575,
+      "Sensitivity": 0.9263157894736842,
+      "Specificity": 0.900990099009901,
+      "ROC_AUC": 0.9781657113079728,
+      "PR_AUC": 0.9874203937005481,
+      "Brier": 0.05815594207353478,
+      "reproduction_max_abs_diff": 0.0,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "cls",
+      "model": "XGBoost",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "Accuracy": 0.9072164948453608,
+      "F1": 0.9295039164490861,
+      "Sensitivity": 0.9368421052631579,
+      "Specificity": 0.8514851485148515,
+      "ROC_AUC": 0.974048983845753,
+      "PR_AUC": 0.9856386447163527,
+      "Brier": 0.07451554440826391,
+      "reproduction_max_abs_diff": 0.0,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "reg",
+      "model": "Baseline_mean",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "MAE": 1.6968357991059628,
+      "RMSE": 2.105819188020641,
+      "R2": -0.009147847359229022,
+      "MedianAE": 1.6199570815450643,
+      "within_0.50D": 0.15120274914089346,
+      "reproduction_max_abs_diff": 4.440892098500626e-16,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "reg",
+      "model": "Linear_Regression",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "MAE": 0.7045781939943903,
+      "RMSE": 1.016242073400472,
+      "R2": 0.7649788304106806,
+      "MedianAE": 0.4464231900871425,
+      "within_0.50D": 0.5498281786941581,
+      "reproduction_max_abs_diff": 4.440892098500626e-16,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "reg",
+      "model": "MLP",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "MAE": 0.6978623629922105,
+      "RMSE": 1.0521474305342216,
+      "R2": 0.7480781489260038,
+      "MedianAE": 0.4143362045288086,
+      "within_0.50D": 0.5567010309278351,
+      "reproduction_max_abs_diff": 8.881784197001252e-16,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "reg",
+      "model": "Random_Forest",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "MAE": 0.6496780927835052,
+      "RMSE": 0.9938061604498807,
+      "R2": 0.7752415595353865,
+      "MedianAE": 0.40249999999999997,
+      "within_0.50D": 0.5601374570446735,
+      "reproduction_max_abs_diff": 8.881784197001252e-16,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "reg",
+      "model": "UV1",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "MAE": 0.6626679932528096,
+      "RMSE": 1.010940906583246,
+      "R2": 0.7674243833189536,
+      "MedianAE": 0.3342544915791729,
+      "within_0.50D": 0.5601374570446735,
+      "reproduction_max_abs_diff": 1.3322676295501878e-15,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "reg",
+      "model": "UV2",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "MAE": 0.6346657899134707,
+      "RMSE": 0.9831348924703596,
+      "R2": 0.7800424565187075,
+      "MedianAE": 0.3838049200511988,
+      "within_0.50D": 0.5773195876288659,
+      "reproduction_max_abs_diff": 8.881784197001252e-16,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    },
+    {
+      "task": "reg",
+      "model": "XGBoost",
+      "scope": "CV_OOF_pooled_outer_test",
+      "n": 291,
+      "n_participants": 149,
+      "MAE": 0.7652556614777476,
+      "RMSE": 1.212298023512487,
+      "R2": 0.6655498191625255,
+      "MedianAE": 0.362591028213501,
+      "within_0.50D": 0.5498281786941581,
+      "reproduction_max_abs_diff": 4.440892098500626e-16,
+      "reproduction_status": "IDENTICAL_WITHIN_TOLERANCE"
+    }
+  ],
+  "bilateral": {
+    "eye_level_two_eye_participants": 142,
+    "canon11_identical_participants": 47,
+    "canon11_identical_od_os_diff_participants": 2,
+    "canon11_identical_od_os_diff_pids": [
+      31,
+      209
+    ],
+    "flags_identical_features_different_arch_pred": 0,
+    "focus_31_201_209_note": "pid 201 has only 1 eye row in data/processed/eye_level_dataset.csv so not a bilateral pair in CV; pids 31,209 are canon11-identical with OD!=OS and have identical archived predictions across eyes for all key models.",
+    "phase11_context": {
+      "prediction_dataset_same_participant_left_right_identical": 175,
+      "prediction_dataset_class_a_od_os_diff": 21,
+      "primary_members_phase11": [
+        31,
+        201,
+        209
+      ],
+      "scope_difference": "Phase 11 file-level prediction_dataset vs Phase 12 canonical-11 features in eye_level_dataset (149 participants, 291 rows)."
+    }
+  },
+  "integrity": {
+    "baseline_file": "C:\\Users\\User\\AppData\\Local\\Temp\\opencode\\phase12_baseline.json",
+    "baseline_files": 2218,
+    "note": "Post-run verification performed separately; see report."
+  }
+}

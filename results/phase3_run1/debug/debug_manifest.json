@@ -1,0 +1,222 @@
+[
+  {
+    "path": "results/phase3_run1/debug/debug_execution_report.md",
+    "size": 1541,
+    "mtime": "2026-11-28T01:54:52.698891"
+  },
+  {
+    "path": "results/phase3_run1/debug/debug_stderr.log",
+    "size": 2586,
+    "mtime": "2026-11-28T01:50:45.738846"
+  },
+  {
+    "path": "results/phase3_run1/debug/debug_stderr_fix.log",
+    "size": 4788,
+    "mtime": "2026-11-28T01:48:39.166059"
+  },
+  {
+    "path": "results/phase3_run1/debug/debug_stderr_fix2.log",
+    "size": 2586,
+    "mtime": "2026-11-28T01:50:45.738846"
+  },
+  {
+    "path": "results/phase3_run1/debug/debug_stdout.log",
+    "size": 8378,
+    "mtime": "2026-11-28T01:51:03.056428"
+  },
+  {
+    "path": "results/phase3_run1/debug/debug_stdout_fix.log",
+    "size": 8746,
+    "mtime": "2026-11-28T01:48:38.235379"
+  },
+  {
+    "path": "results/phase3_run1/debug/debug_stdout_fix2.log",
+    "size": 8378,
+    "mtime": "2026-11-28T01:51:03.056428"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/logs/failures.json",
+    "size": 2,
+    "mtime": "2026-11-28T01:46:24.123470"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/logs/failures_checkpoint.json",
+    "size": 2,
+    "mtime": "2026-11-28T01:46:24.075466"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/logs/gpu_events.json",
+    "size": 15203,
+    "mtime": "2026-11-28T01:46:24.124467"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/logs/gpu_events_checkpoint.json",
+    "size": 14976,
+    "mtime": "2026-11-28T01:46:24.076466"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/logs/gpu_events_live.json",
+    "size": 15203,
+    "mtime": "2026-11-28T01:46:24.120471"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/logs/run.log",
+    "size": 10259,
+    "mtime": "2026-11-28T01:46:24.124467"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/logs/run_checkpoint.log",
+    "size": 10177,
+    "mtime": "2026-11-28T01:46:24.076466"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/logs/run_live.log",
+    "size": 10259,
+    "mtime": "2026-11-28T01:46:24.119475"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/predictions/outer_test_predictions_all.csv",
+    "size": 46728,
+    "mtime": "2026-11-28T01:46:24.122469"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/predictions/outer_test_predictions_checkpoint.csv",
+    "size": 46728,
+    "mtime": "2026-11-28T01:46:24.074474"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/tables/metrics_by_fold_and_pooled.csv",
+    "size": 2095,
+    "mtime": "2026-11-28T01:46:24.136469"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/tables/metrics_fold_mean_std.csv",
+    "size": 1154,
+    "mtime": "2026-11-28T01:46:24.140467"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/tables/participant_level_cls.csv",
+    "size": 2,
+    "mtime": "2026-11-28T01:46:25.048040"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/tables/participant_level_reg.csv",
+    "size": 25029,
+    "mtime": "2026-11-28T01:46:24.254678"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/tables/uv2_inner_selection_log.csv",
+    "size": 195,
+    "mtime": "2026-11-28T01:46:24.122469"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1/tables/uv2_inner_selection_log_checkpoint.csv",
+    "size": 195,
+    "mtime": "2026-11-28T01:46:24.075466"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/logs/failures.json",
+    "size": 2,
+    "mtime": "2026-11-28T01:48:38.238818"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/logs/failures_checkpoint.json",
+    "size": 2,
+    "mtime": "2026-11-28T01:48:38.192651"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/logs/gpu_events.json",
+    "size": 9446,
+    "mtime": "2026-11-28T01:48:38.238818"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/logs/gpu_events_checkpoint.json",
+    "size": 9221,
+    "mtime": "2026-11-28T01:48:38.195311"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/logs/gpu_events_live.json",
+    "size": 9446,
+    "mtime": "2026-11-28T01:48:38.235379"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/logs/run.log",
+    "size": 4370,
+    "mtime": "2026-11-28T01:48:38.238818"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/logs/run_checkpoint.log",
+    "size": 4288,
+    "mtime": "2026-11-28T01:48:38.196311"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/logs/run_live.log",
+    "size": 4370,
+    "mtime": "2026-11-28T01:48:38.235379"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/predictions/outer_test_predictions_all.csv",
+    "size": 46153,
+    "mtime": "2026-11-28T01:48:38.237891"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/predictions/outer_test_predictions_checkpoint.csv",
+    "size": 46153,
+    "mtime": "2026-11-28T01:48:38.191644"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/tables/metrics_by_fold_and_pooled.csv",
+    "size": 2067,
+    "mtime": "2026-11-28T01:48:38.251338"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/tables/metrics_fold_mean_std.csv",
+    "size": 1140,
+    "mtime": "2026-11-28T01:48:38.255722"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/tables/participant_level_cls.csv",
+    "size": 2,
+    "mtime": "2026-11-28T01:48:39.164555"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/tables/participant_level_reg.csv",
+    "size": 25025,
+    "mtime": "2026-11-28T01:48:38.369341"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/tables/uv2_inner_selection_log.csv",
+    "size": 217,
+    "mtime": "2026-11-28T01:48:38.237891"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix/tables/uv2_inner_selection_log_checkpoint.csv",
+    "size": 217,
+    "mtime": "2026-11-28T01:48:38.192651"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix2/logs/gpu_events_live.json",
+    "size": 8985,
+    "mtime": "2026-11-28T01:51:03.056428"
+  },
+  {
+    "path": "results/phase3_run1/debug/diag_reg_fold1_fix2/logs/run_live.log",
+    "size": 4186,
+    "mtime": "2026-11-28T01:51:03.056428"
+  },
+  {
+    "path": "results/phase3_run1/debug/exit_code.txt",
+    "size": 3,
+    "mtime": "2026-11-28T01:46:25.454587"
+  },
+  {
+    "path": "results/phase3_run1/debug/exit_code_fix.txt",
+    "size": 3,
+    "mtime": "2026-11-28T01:48:39.526258"
+  },
+  {
+    "path": "results/phase3_run1/debug/failure_diagnosis.md",
+    "size": 5570,
+    "mtime": "2026-11-28T01:54:38.589414"
+  }
+]

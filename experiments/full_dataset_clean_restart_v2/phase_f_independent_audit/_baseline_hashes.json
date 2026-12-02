@@ -1,0 +1,911 @@
+{
+  "generated_at": "2026-11-29T01:51:52",
+  "count": 181,
+  "files": [
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/artifacts/final_fit_manifest.csv",
+      "size": 307,
+      "sha256": "4b7e4c965c857d91ec6503a02df34d27da8fbdf20876404a12fb9f008a99eee7"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/classification_metrics.csv",
+      "size": 2298,
+      "sha256": "0b94995f48fd4b973d4f59fbd65d8005b832dba4ca7ba4a9883233e1b5e877a9"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/classification_training_population.csv",
+      "size": 1599450,
+      "sha256": "842512dc07cc5af34e929098393bd29d9f00a83d2e161c541b933582cd50b2a8"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/CLEAN_RESTART_EXPERIMENT_REPORT.md",
+      "size": 2185,
+      "sha256": "9f5cdc00e1f93332f6b86db6270860902dac4d4ae7b59d3e8ec47a4304f9e480"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD2_parser_verification/comparable_raw_text_values.csv",
+      "size": 276,
+      "sha256": "11809310c279a916714b24ba70d95a483e6180e8bacc375bb3d00d35cf6451ed"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD2_parser_verification/parser_rule_comparison.csv",
+      "size": 1011,
+      "sha256": "eb43379d224270787ded0341494be3ec4f6e0d5051aea77d8925ac1a6c7f70aa"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD2_parser_verification/phaseD2_integrity_report.json",
+      "size": 734,
+      "sha256": "3985c7cac0000625bff62ef0ea224459d31a85d20a1df6e214f9596def2ebae6"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD2_parser_verification/PID320_PARSING_VERIFICATION_REPORT.md",
+      "size": 4060,
+      "sha256": "98e0fde9f368a3d9dbecb61426ccb0cd5d27cc8d62103a49cc17f48f9298f188"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD2_parser_verification/recommended_population_correction.json",
+      "size": 1619,
+      "sha256": "6b6d4d74190e4f1890e3fb9a11d8c536f9b1466d464e848bb382bf7588cd4b9f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD_oof_reconciliation/expected_vs_actual_test_records.csv",
+      "size": 56104,
+      "sha256": "84c10103e122efbf385f746ddc8996446f04dd50f85f7e4bf2f23552818788ad"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD_oof_reconciliation/missing_test_record_investigation.csv",
+      "size": 1011,
+      "sha256": "5859e5ebe2543bd7f4959a14842aed5ce478c7fdfc2f72b82dc3d241a1d550d0"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD_oof_reconciliation/oof_record_identity_audit.csv",
+      "size": 47852,
+      "sha256": "d5a9f12d65722b5554d5cf9477afe9a451785fd4fa296d8d070b1b2eeb7a48ca"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD_oof_reconciliation/PHASE_D_OOF_RECONCILIATION_REPORT.md",
+      "size": 1649,
+      "sha256": "187fab692551607af08651805ae76eeb7a1c3440222a48168855989e71fb2f7b"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD_oof_reconciliation/reconciliation_integrity_report.json",
+      "size": 1421,
+      "sha256": "653750d2d053ffd6504ef0476f19245403330085f85b3a836caf2745b3662703"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/diagnostics/prediction_error_analysis.csv",
+      "size": 1439,
+      "sha256": "4176fed1005f4cfa27521fab6156bf6c13f6cbead7b73ea0db58bf96608ca64e"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/captions/figure_captions.md",
+      "size": 7904,
+      "sha256": "1d407239a8da4001273fd3d55ff707589ee7382f804390e8bd5f03b0ac812d9a"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/figure_inventory.csv",
+      "size": 6274,
+      "sha256": "a02722009f3f305d2aa90097be2ee98b7bbb4e96c31b929bf5240914ea74ad1b"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/FIGURE_QUALITY_CONTROL_REPORT.md",
+      "size": 2225,
+      "sha256": "28af0504e2e7ef3d71c47be9eaabbf984f37571a59b208c3402fb6a6733e35e5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure10_within_diopter_accuracy.pdf",
+      "size": 18274,
+      "sha256": "0824eea59137d3e76ab541d19e9ad3a2bc41b049089b4bc15b171bc523ec677c"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure11_confusion_matrices.pdf",
+      "size": 16973,
+      "sha256": "adbd40ab85911196f283cf145f70ad3cc8525efff08c34362cf280ff52c7c7ab"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure12_roc_curves.pdf",
+      "size": 18506,
+      "sha256": "d72d48b354a06bcb1a174431ddd5388ba875912d7e79e0793385806895ea342e"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure13_pr_curves.pdf",
+      "size": 19149,
+      "sha256": "500dea301d7171423d95d181aa4ee6953dd4245244b5d58d9664b383ab24726d"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure14_calibration_plots.pdf",
+      "size": 19525,
+      "sha256": "89902c4aec58476569b358f6aed8535252f1633bda2cd54850ea0ed4aec68928"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure15_feature_importance.pdf",
+      "size": 16225,
+      "sha256": "00517f99be9ba55fa3e4d59306f86760278f513703d1006c9d24606d37f35428"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure16_prediction_error_analysis.pdf",
+      "size": 30732,
+      "sha256": "315ac1fa3121e8d99320592344f598b697f5dbfa49cdd08f29b8230346a6a217"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure17_primary_vs_expanded.pdf",
+      "size": 17819,
+      "sha256": "028d6daa7cc25a74f0420bd2800c1bf7cad63312706abdb9e59710b9c736452d"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure18_od_vs_os.pdf",
+      "size": 24602,
+      "sha256": "4ba6d6d40deeefc74fa0cfab45e3c3b1a032ed7d0f5078eb4b86ddf6b326ecad"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure1_dataset_utilization.pdf",
+      "size": 17721,
+      "sha256": "303cb8a55f22b573dad5fe135787caaeba4168987006ad4781660c39b7334200"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure2_dataset_composition.pdf",
+      "size": 14433,
+      "sha256": "f20232bf165c620b693f0f5eae7a4a1b9e2d5b726b2c95a41f475fca7c6b72cf"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure3_sphere_distribution.pdf",
+      "size": 21368,
+      "sha256": "b8d2e28dac726ba394efab28884dc49e8fbfc9bd34b50136c7066dffb812d712"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure4_UV1_architecture.pdf",
+      "size": 17652,
+      "sha256": "02a7da66da105245fc944822876e311e6308b490300f53ee72a994186c219268"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure5_UV2_architecture.pdf",
+      "size": 16389,
+      "sha256": "717149760522ff78f75fd4a2be4425e2f97c315521179de922793817b104fdf7"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure6_validation_workflow.pdf",
+      "size": 18143,
+      "sha256": "d73df1e88a9df9e5faf1f0ed38fd0bbbdda25e270e5fe313d24d9c56097f0824"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure7_actual_vs_predicted.pdf",
+      "size": 35184,
+      "sha256": "3d672e90b263766b6da1fcfedaf2ba8448d9496a3bc84f483b5bc1f45e2b9964"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure8_residual_distribution.pdf",
+      "size": 22778,
+      "sha256": "7a5d60be9bca094572f39b616a816f038448724863748720e6cd7f9bb2f20a9f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PDF/Figure9_regression_performance.pdf",
+      "size": 16455,
+      "sha256": "e9d19f65100d12bd3f416ccc805f8b6286531719088015a5b0297c7f62692679"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PHASE_E_FIGURE_GENERATION_REPORT.md",
+      "size": 6751,
+      "sha256": "eb9d116144ec6fa26ff9c0ac3eca18351bdfb15c78b8f7c7732e0648915a79c5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure10_within_diopter_accuracy.png",
+      "size": 117348,
+      "sha256": "e3170e5a8e9c229fffc0214761f047d606cefd2e6470ee3d0a01f80f4f39708f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure11_confusion_matrices.png",
+      "size": 172638,
+      "sha256": "8b862ecc6a803956058a45d126c8f74c5d247636ef657dedc80b9e3e43c5b3b7"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure12_roc_curves.png",
+      "size": 151715,
+      "sha256": "718bcfe5a4808ea5659e90d552236396b9e43c36cd90976deba5a09adbbd46df"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure13_pr_curves.png",
+      "size": 164431,
+      "sha256": "e3ce413317917789f380ecb0f43cdc53c12559a6e85f2a82d4c8bdb14122c7c5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure14_calibration_plots.png",
+      "size": 279826,
+      "sha256": "a641640e14894227791e0202a4efff4275850760366f3192388c2fb5fe3d1934"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure15_feature_importance.png",
+      "size": 96553,
+      "sha256": "495c1fdce26c3e3a3a76cce7d3bc70141ac3c40c5d571c399d2650a58166b0a7"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure16_prediction_error_analysis.png",
+      "size": 504526,
+      "sha256": "c5ceb6eadd6956b2682965c9461b0f5302ebb047c6117b545540a93eeee2cafc"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure17_primary_vs_expanded.png",
+      "size": 208425,
+      "sha256": "4bf44d1e7fb04a3baaaaccf616969027bbd6ade43c79e2ad04598d899f9eb719"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure18_od_vs_os.png",
+      "size": 291796,
+      "sha256": "bcbaf1336893763b7a8d87cb6c80124f35c8c1c9b7e5d4a4cf135cc02fb2cb82"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure1_dataset_utilization.png",
+      "size": 167565,
+      "sha256": "6ed4cdce1e64399da4d37408dbf1198407bfa98bf604577d2ae55906ee79765e"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure2_dataset_composition.png",
+      "size": 69435,
+      "sha256": "565948b28b3533e5cb0b2342ab2812a04149b72ae7d7c3a621a8ba88df41fbe3"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure3_sphere_distribution.png",
+      "size": 106147,
+      "sha256": "0c8b39b5c935b3a221c1501affbe0748db35f6b6dd99096f6ce661eb9d7491c2"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure4_UV1_architecture.png",
+      "size": 226700,
+      "sha256": "da2ec2ed250ee4efd04174ac02f40d3f8f723ae6fc8269e5bb1758755416a648"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure5_UV2_architecture.png",
+      "size": 144793,
+      "sha256": "78feb20b9f5478d2ba1138df10302e47029ca3d0c1c196127c680f583f0e3672"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure6_validation_workflow.png",
+      "size": 196845,
+      "sha256": "375d63ca376687bdcefa8950ff0f60ae1eaea1388660b22a5b463ef6d2a1eab2"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure7_actual_vs_predicted.png",
+      "size": 524179,
+      "sha256": "ace512268a7a79f5b1b50264ca04848e3c085fd2fd34d3e321073166cd008e9a"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure8_residual_distribution.png",
+      "size": 234834,
+      "sha256": "964e16cf5f43912be779cc9f9ba87a489e11e61e611b0ca62f9bc9f4021d8262"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/PNG/Figure9_regression_performance.png",
+      "size": 114908,
+      "sha256": "f54058fe6aec435a92783941d6d7bbf4bfa3b109f88a6d3b2d5074ab2fc5a130"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/provenance/figure_provenance_register.csv",
+      "size": 9268,
+      "sha256": "f2e8ed4668bcfed7eecbc574ab1724fb73f99e97ce81c392de005dd3a534aaf0"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/scripts/phaseE_generate_figures.py",
+      "size": 46145,
+      "sha256": "f6b352f686f2aefeb12080dd0ca8094eab9852fdda7ff52c8afed00471603e56"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure10_within_diopter_accuracy.svg",
+      "size": 49325,
+      "sha256": "c232b7009148f32ca7b8b7c5d2bc15b2249de9a5f47359643a5584d17bf71bc9"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure11_confusion_matrices.svg",
+      "size": 58145,
+      "sha256": "f9756c933a581acdcb2eee0aecb269f2a58b027d393aa8b9189b125c45daad06"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure12_roc_curves.svg",
+      "size": 50766,
+      "sha256": "6cda5cf74b9304f25f6a47957e07dff011fda8c45b1e13838eda9cd4135c8504"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure13_pr_curves.svg",
+      "size": 51541,
+      "sha256": "8ed7098a8f989cc24114ee85ff69cd9852b8ad0cece36e389d89eee9da3db592"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure14_calibration_plots.svg",
+      "size": 50193,
+      "sha256": "f6a41e9abfa30a796bc07fd12900eb090a19569f0656e80786cb591cd1661344"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure15_feature_importance.svg",
+      "size": 49588,
+      "sha256": "bb8327e8abd62d43199a75b74f07245ccb70224c8783d77dbbaad890a67c5475"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure16_prediction_error_analysis.svg",
+      "size": 200001,
+      "sha256": "f6677a494fdf153342bb580de6a359ef83316509fd4944b016067f67ca22b10d"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure17_primary_vs_expanded.svg",
+      "size": 57712,
+      "sha256": "a24a74f3defff4b377564fd20a5c2822a0f53c0116b30137219c345352811947"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure18_od_vs_os.svg",
+      "size": 143874,
+      "sha256": "5b10fa0662773d2ffd61779e01e575760ce27600b7a6243c4a0c2687169271b3"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure1_dataset_utilization.svg",
+      "size": 38814,
+      "sha256": "53862c8615c9823ac976a26ce1fe06a747292574aeb44789871fa6d36a56f861"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure2_dataset_composition.svg",
+      "size": 29625,
+      "sha256": "24ce59a8e6b177e2544dadc4d6e184e15c6954663fd801733f5db7505bbaa3c2"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure3_sphere_distribution.svg",
+      "size": 129228,
+      "sha256": "e306b4775037d02a523e13d52da401b085b484b5d08c51ec86a88c48056bbf12"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure4_UV1_architecture.svg",
+      "size": 45090,
+      "sha256": "ba87dd21ffcd0e0595e44a1708bc4a72d7ccc7969e7210989aeb9ca913bee332"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure5_UV2_architecture.svg",
+      "size": 38808,
+      "sha256": "9244c3ff19d910655bc980cb0bde0d72cce5cbb5805802f8543dc5a5b95416d5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure6_validation_workflow.svg",
+      "size": 47239,
+      "sha256": "50dc1c3256660d72ed700627bf8f34581474168274bc6e8c449ba047c8c9680d"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure7_actual_vs_predicted.svg",
+      "size": 319660,
+      "sha256": "c71dd9a96c04bcac5545e606cae6ad58de8349fc204b6ac53d7766b4d1917527"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure8_residual_distribution.svg",
+      "size": 122025,
+      "sha256": "42f4c0a3302b58b856a33ce9d992145e7410fb440898123e092193a7d2078f0f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/SVG/Figure9_regression_performance.svg",
+      "size": 41780,
+      "sha256": "0b0db86c105bf4027f04c8bd38129bff23c73ff847abe52e79af1f9db510a64b"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/table_inventory.csv",
+      "size": 3437,
+      "sha256": "bff57edc1421022469d1d8d7c4dabccd344ec5f30ac4747d230e079635bc62eb"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table10_validation_leakage_audit_summary.csv",
+      "size": 424,
+      "sha256": "f0bedfbd2d48f96d3baa39e73b980e3814a027785339865c17ae93d11a39c45d"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table10_validation_leakage_audit_summary.md",
+      "size": 484,
+      "sha256": "306daa8467be252d822c7bfe320d10c73b0839a72694b1724215d2417f175fa1"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table11_model_configurations_hyperparameters.csv",
+      "size": 36,
+      "sha256": "4e9e0446dc4ccd7757eb9ba6c107bfd96476cd9c2d1aecc5c60ea28936fa8e21"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table11_model_configurations_hyperparameters.md",
+      "size": 96,
+      "sha256": "4035a656f59ab3b5d05f3b8e162cdc08c14e481160513c1d5f2f0dccdfa5144b"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table12_missing_unresolved_evidence.csv",
+      "size": 470,
+      "sha256": "39dfa11bc70844c2435e4664003ca19d7725f8d3021e0ff2f4fdcd2f54b13a43"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table12_missing_unresolved_evidence.md",
+      "size": 525,
+      "sha256": "4e99c429ae6eaa82a3e7968a40c13b4a9da74ee891a349ee44bc756e4a12dee4"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table1_original_dataset_composition.csv",
+      "size": 457,
+      "sha256": "ce00a0218a4e7011775da0a8d91d97e3a9325590918a2b3a1cf6a1902bf0c6e6"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table1_original_dataset_composition.md",
+      "size": 509,
+      "sha256": "b2e790560a141838c1a935c310da5c47dde40f700a674427c0e7cbe02e5902bc"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table2_regression_classification_eligibility.csv",
+      "size": 239,
+      "sha256": "7081f67ece0e9faaed97967e1b82c75efdd9f8033958d480431dd77db4b20086"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table2_regression_classification_eligibility.md",
+      "size": 301,
+      "sha256": "c0688907779f1555ad703b5db47753a5500ba4234d0b486c14e20a72da0d6f38"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table3_uv1_uv2_regression_results.csv",
+      "size": 575,
+      "sha256": "ab175b599f57b220c06e0594e1d30096506d80b9c1819c4305b9d092301a541f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table3_uv1_uv2_regression_results.md",
+      "size": 625,
+      "sha256": "7067b8024b8f63829d4b22b026d87e42490c0b54144b964c723449c1474a3e5c"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table4_classification_model_performance.csv",
+      "size": 1810,
+      "sha256": "6722051db85b6b8b4dbcae485a52e75d8b6b3233a0b397923f7c1bd761f37e2c"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table4_classification_model_performance.md",
+      "size": 1865,
+      "sha256": "32facab6dc6f22ad66789a99e441d9b0f356dee1997e77c09cc53ab73e18b68d"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table5_primary_vs_expanded_comparison.csv",
+      "size": 1523,
+      "sha256": "b3b5e8788e585eff9397062681a8d87fae7458fc3aa6a73b105caa09f1b1c386"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table5_primary_vs_expanded_comparison.md",
+      "size": 1591,
+      "sha256": "0aec96e0832ed8ec93f327a02774570bbb39a38480b63be473b7f5b8fc3e130f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table6_fold_level_regression_metrics.csv",
+      "size": 1632,
+      "sha256": "d9727d745a7f7196750fc07e15e7b5193bff9ace76147450fe22edfd39a942b7"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table6_fold_level_regression_metrics.md",
+      "size": 1704,
+      "sha256": "894ff3904561b61b40722712f2bc62b38e013a3b9fd1f066613d28b8855c20be"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table7_fold_level_classification_metrics.csv",
+      "size": 2824,
+      "sha256": "e89a7f305f66bea9f15d9940ae1215be4d829643c528de0b801b8a1925771e3e"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table7_fold_level_classification_metrics.md",
+      "size": 2900,
+      "sha256": "4dc86e5398f3669bfdb8f09d396832b53ac75bbaa8f4e07392b749e933849f29"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table8_prediction_error_analysis.csv",
+      "size": 1436,
+      "sha256": "28f9f6bb381c603e10c707ecb28fd1816bd9c78b9faa9f0f1d48bd2d21559b03"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table8_prediction_error_analysis.md",
+      "size": 1489,
+      "sha256": "a885634e08b7f8a88bb00221950aa481baf891709530720ec24f75eb75613ae2"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table9_data_quality_conflict_summary.csv",
+      "size": 396,
+      "sha256": "4755086ebca6b082a40d9e03d3655a8aae3fb6bd1caadf2e2559fd620608e79b"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/figures/tables/Table9_data_quality_conflict_summary.md",
+      "size": 462,
+      "sha256": "bea99f8cebd5435937168d53f8145e2afe03d32b2e165ea7e9808b340beac118"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/final_experiment_manifest.json",
+      "size": 353,
+      "sha256": "00ab9bbbfb60be6b0b59601b23f6b154f36a4ee001f7a91af1115e34fd562271"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/fold_assignments.csv",
+      "size": 50274,
+      "sha256": "7a9a6697344a3e5a1cdbc1f25d0e3b7dead5be7d452b4aa6d4db2d37d5d14c57"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/full_958_file_inventory.csv",
+      "size": 1640334,
+      "sha256": "231424a4ca0120552de69c5a7bb2310b105fd25b9e1c9d9efe588c01c3536bce"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/model_reproducibility_report.md",
+      "size": 409,
+      "sha256": "9b792512000d1388c75792f93ee0ba563acaa42d5d015237f7f2c0a1ed01d704"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_cls_LogisticRegression.joblib",
+      "size": 4254,
+      "sha256": "3a68dd4a5318836aaade81e38776e4e7f11ff613acc98c1b42c8e9b6b570c5e9"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_cls_RandomForestClassifier.joblib",
+      "size": 5489279,
+      "sha256": "e1d23fdf289ccf8e566edc065aec83d99ca17c2f31f8605c587a2b4fda22b6ec"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_cls_UV1.joblib",
+      "size": 56377856,
+      "sha256": "7b5eb303573509a424817bbfdbfbf35d9139716e1b6723b8493cc98b6c40284a"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_cls_UV2.joblib",
+      "size": 23236917,
+      "sha256": "54445f080c316a261638ffebf3a211b8faf97b136a447c48de081967621e4f56"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_cls_XGBClassifier.joblib",
+      "size": 424080,
+      "sha256": "904113871a281a1263511dfcf29c383304351af4fd6f78e07e0acec27c664243"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_reg_RandomForestRegressor.joblib",
+      "size": 6771191,
+      "sha256": "a3ad216135bcd1f03a5e694c517f6f1ef7b70b30215f37cdc7bf3d1072f00cff"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_reg_Ridge.joblib",
+      "size": 3945,
+      "sha256": "9d6f3c9c7a468ebe7631cded90e473ca44c6c8c53c85ff191dcffb3fbaf4cc53"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_reg_UV1.joblib",
+      "size": 57471008,
+      "sha256": "14235ed2de33a265d3c78c66a4bdc1e9ffbd82d3db3a3a43d2d1f4a03b75619a"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_reg_UV2.joblib",
+      "size": 23681749,
+      "sha256": "089441213505e033d8dfd015cb66462d496376a022d27095d02cc5886984e79e"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/final_reg_XGBRegressor.joblib",
+      "size": 470774,
+      "sha256": "7c375cf270c9972feb0118c839118758b6433a4a39fc61cc2b554acead465b75"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_cls_LogisticRegression.joblib",
+      "size": 4254,
+      "sha256": "05dbba48eee7f3f774c1d35ba8e3325f8f4c2af0cb54b6627e6fc8698eb785e7"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_cls_RandomForestClassifier.joblib",
+      "size": 4977279,
+      "sha256": "e65107bf10645d96ec49179b70fc432372083233ff20b452398c04eb53a467de"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_cls_UV1.joblib",
+      "size": 50529688,
+      "sha256": "93d20b083ce97404db0e23b90fdc28ca3b4fcd4bd1774bc82650da5314522a3d"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_cls_UV2.joblib",
+      "size": 20901085,
+      "sha256": "eb667cab831c0b01230d7854c6f2715d3f6749af114a60c520d03e1dde5682a8"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_cls_XGBClassifier.joblib",
+      "size": 421225,
+      "sha256": "68a15ea2ed53f043a5e0801c12ef02eb4ff78a5b927e5fdb4c6fbb38f99440ea"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_reg_RandomForestRegressor.joblib",
+      "size": 5691191,
+      "sha256": "8c8746c745576c5d212598e9ec0302fbf113d35422f0acfef57f972a656816c5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_reg_Ridge.joblib",
+      "size": 3945,
+      "sha256": "6a26bce9583cff292007cb3a01b21ac986c86014b1a6398793c6e7785beb39aa"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_reg_UV1.joblib",
+      "size": 51540184,
+      "sha256": "c9f2abefec931467551fce41c7cd068170af1d052321c508619c2780551981c0"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_reg_UV2.joblib",
+      "size": 21319357,
+      "sha256": "4e2b8eb528db1b4ddfddaa5c469aeacbbb51bb2e0efdabc67ab138cb0ee83034"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold1_reg_XGBRegressor.joblib",
+      "size": 467714,
+      "sha256": "d8597befbdc14066c9a48360e3e22519f80f2cd76fa81130f4c06db4df1dfea4"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_cls_LogisticRegression.joblib",
+      "size": 4254,
+      "sha256": "a1514c37abc18b520173a74170c746344c83476108653f405fd6c86d48b07392"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_cls_RandomForestClassifier.joblib",
+      "size": 5143679,
+      "sha256": "5f3b7baa45532e29cf07110f66614b103bf24401eb228438bc4e7d3a6c5dfc90"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_cls_UV1.joblib",
+      "size": 51203888,
+      "sha256": "91533d3d321174e6cca5a6709e73be0c91de129ff23e08cbf0ff784a57b6f771"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_cls_UV2.joblib",
+      "size": 21215797,
+      "sha256": "0f64417d3553768232c2dbffe95e44240a6ee768214bbe257a4a0b6a1befc010"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_cls_XGBClassifier.joblib",
+      "size": 415708,
+      "sha256": "28a02a2670197fcaab1238d36e040d16411adab510e9fa84be0ceb3eaf79f7f6"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_reg_RandomForestRegressor.joblib",
+      "size": 5907191,
+      "sha256": "ec9774910820e850315c2f635eb9727aa674e398eca81b6d5b08836ad316c5fc"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_reg_Ridge.joblib",
+      "size": 3945,
+      "sha256": "f92f69367b109ed22279cccd63494d39860a2cd403a4766a8b167005ac154aad"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_reg_UV1.joblib",
+      "size": 52182592,
+      "sha256": "3e4cd277c1acb6d1906a271cffd302e3c2fdb8168d9a241bc346907fde479cdd"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_reg_UV2.joblib",
+      "size": 21661093,
+      "sha256": "c37c70e8d909dc90cc989b3ba8fff4b7063014954b16d89fb199c0383fba8be0"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold2_reg_XGBRegressor.joblib",
+      "size": 455746,
+      "sha256": "63535931aaccaa6fe4946a5938a97743c191109fc9fc769c876986b5382da6ac"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_cls_LogisticRegression.joblib",
+      "size": 4254,
+      "sha256": "fffd8c60373eaa17d925f7bc264ee386f37cd1fd359b357c32e886e6b3c1c057"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_cls_RandomForestClassifier.joblib",
+      "size": 4970239,
+      "sha256": "a3751ea8e433c7c14723aa87bbc4c57a13527a00d02ba18069e761998b3b4990"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_cls_UV1.joblib",
+      "size": 50138768,
+      "sha256": "9a1c2812a2c6de88c0dd41791c45d3c1d0e5a9e59e3607c29ce073d37be0bf34"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_cls_UV2.joblib",
+      "size": 20735509,
+      "sha256": "5715a6970760946c9b676f344528445c57b51007967dd553a016eae281d9a7ee"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_cls_XGBClassifier.joblib",
+      "size": 410740,
+      "sha256": "098a7b3a2df5c67c1529872cc4f6f24f237d0cf4596fc064efc1d089421263b5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_reg_RandomForestRegressor.joblib",
+      "size": 5734391,
+      "sha256": "3599f0fafa0e5bf95c80284b267d1d8b8cc833afd6b01973eabdbe9dec9a5870"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_reg_Ridge.joblib",
+      "size": 3945,
+      "sha256": "6ad1acc08e1c620bef15d6002573ce28f7e8249172ca6ad261e85ababb522653"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_reg_UV1.joblib",
+      "size": 51297616,
+      "sha256": "d5283bac1e127e1f07e364a7d481adb14ad1f48fdc07fc9b39e28789c7a4b87b"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_reg_UV2.joblib",
+      "size": 21175397,
+      "sha256": "c15e0f4ce4de348592850b790bafe5350b77d261081728b7c98b46dc4a616cf0"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold3_reg_XGBRegressor.joblib",
+      "size": 471454,
+      "sha256": "91c179f874c2d614af4ee38b2c5ea2b830c08d6f7c9d9417d22f08fb9c7c94a5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_cls_LogisticRegression.joblib",
+      "size": 4254,
+      "sha256": "9deeafd916bc9a514f33fb89ed4492a3f1029c5efc482f004533a604d6d9746f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_cls_RandomForestClassifier.joblib",
+      "size": 5120799,
+      "sha256": "20c1a0d422cf1bbed4dee9bb63dde320a28e902a45a0eff65984da8bfd099c8c"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_cls_UV1.joblib",
+      "size": 50822784,
+      "sha256": "0abb00796b1956a1e2e2ea78aaaa262bd9b1410ecf9373b7045e449b546564e7"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_cls_UV2.joblib",
+      "size": 21185253,
+      "sha256": "6f86eaedda27b5d182806185769167804191a317c1f22a04f7ebccb38b3955c5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_cls_XGBClassifier.joblib",
+      "size": 419044,
+      "sha256": "0fb995a9268ab5f507ee1861f19c278793c6d3a90c004ef21ed67e06a31a81e4"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_reg_RandomForestRegressor.joblib",
+      "size": 6166391,
+      "sha256": "b87a85a6a4ba4e34d5543dee79123ee1cf65746afa2846c524601f263dfaf12f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_reg_Ridge.joblib",
+      "size": 3945,
+      "sha256": "718a5de9eedb3f623fd8e1f808f22d26f2b82feff012e55507d26b4d4d5b4684"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_reg_UV1.joblib",
+      "size": 51848256,
+      "sha256": "51126395347e3b3420fe43eae02503963be703795630104b780141c2d4edd065"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_reg_UV2.joblib",
+      "size": 21631125,
+      "sha256": "5319afb7b213357fb2b7c164c0f44e0601da85e6ca19f84ca161f6c122255ed6"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold4_reg_XGBRegressor.joblib",
+      "size": 457990,
+      "sha256": "301555bd678e20dc2ac214e07b8711d13803934769baf81b3e182bc7d7b82f3f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_cls_LogisticRegression.joblib",
+      "size": 4254,
+      "sha256": "d8d4c1be451731455c47d761a04f51c54e3c91e23d988b99365f08d4ff7eb223"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_cls_RandomForestClassifier.joblib",
+      "size": 5031999,
+      "sha256": "67dbd6a4da47094a587f9a7e9b4d447ced5c5a999180aa66d82f10659452199f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_cls_UV1.joblib",
+      "size": 50916792,
+      "sha256": "105a9b36352cfebcbfd768409d42fa66ccf05b453ecbe9d0974b696281d70f67"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_cls_UV2.joblib",
+      "size": 21038941,
+      "sha256": "613e797e563e0986ab0c52e7120fa79de3b5784e0030c250caf654cf603fadb6"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_cls_XGBClassifier.joblib",
+      "size": 418098,
+      "sha256": "78517bd815f5dd96684f402d66f9dd9eae7e394473d5dc1b5917d95531dde0f4"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_reg_RandomForestRegressor.joblib",
+      "size": 5820791,
+      "sha256": "b0b2e22a2d96935a8d8aab17f8b77954e2b14906ad2c6225ee8c170337d69f25"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_reg_Ridge.joblib",
+      "size": 3945,
+      "sha256": "19b488e9c6e2ffa3b9be071d30e287a080ad6c440ccb5254165489f09f9a2a8d"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_reg_UV1.joblib",
+      "size": 51929768,
+      "sha256": "7ff1df45cebe48fa48293f74cba56007be7a8d24a1c3e53d471bd8aface34ef6"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_reg_UV2.joblib",
+      "size": 21450445,
+      "sha256": "05b16f2bfb507d46c8e3ffda348c732133ae4bce13498458c0410a58770fe68f"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/models/fold5_reg_XGBRegressor.joblib",
+      "size": 459758,
+      "sha256": "d1469074a0f67985a28a9c3b2d46e90bed4442aebb4cee46f9d070a9b52a4654"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/new_model_selection.json",
+      "size": 7568,
+      "sha256": "e44a705d05a1177aa64f73b3d558d33b0e41c9bc3676d12721bc5680feb0688c"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/predictions/oof_prediction_records.csv",
+      "size": 487339,
+      "sha256": "c7cf5150226eaf3d56084cac38120b096c014e35f44970ab2282631baf41a6bd"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/predictions/oof_prediction_records_checkpoint.csv",
+      "size": 487339,
+      "sha256": "c7cf5150226eaf3d56084cac38120b096c014e35f44970ab2282631baf41a6bd"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/primary_vs_new_model_comparison.csv",
+      "size": 4657,
+      "sha256": "0ecd2a763c5b9ba2ba1345225c7e90d0e99a244caf6d211986c9cd1fb69b9aa0"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/protocol/approved_model_configurations.json",
+      "size": 4380,
+      "sha256": "db1872e8d77d7190211b72d175188cc64297cfb0ede1c1fb4005b3f093443c24"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/protocol/approved_training_population_manifest.csv",
+      "size": 317952,
+      "sha256": "b89c0e2cd3b7164a36b904574713dfef7364f72f885627862c5a12752acbb4b5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/protocol/CLEAN_TRAINING_PROTOCOL.md",
+      "size": 2939,
+      "sha256": "c04ad1fc5befad8f37bf700ffcc2a1e8dc1142801eff8d8d535f65d68d67c8b7"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/protocol/feature_and_target_schema.json",
+      "size": 2258,
+      "sha256": "aa6739904d71e779bdb6bce9527757d030ea1681b73372ec66d6e018bc312de7"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/protocol/no_undersampling_guard_specification.md",
+      "size": 997,
+      "sha256": "a628556a604cdc8bfbeb8f2b0e79fcce20a5f949028b80950d0116a8f4a08bd4"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/protocol/protocol_integrity_report.md",
+      "size": 498,
+      "sha256": "c371ca4ff4271ca58ba9f40c4bb652deaf3c8aa756f18c837fd602e9a65eb7c5"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/protocol/validation_strategy_specification.md",
+      "size": 1430,
+      "sha256": "bce8a8b67efefa1cbfc6ec1f888a29deddbce388a04a41efdb896261dc8fbe8a"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/regression_metrics.csv",
+      "size": 2067,
+      "sha256": "2f0ac3d47a49542b688f79f5a6bc9509712636b100229e24023a407e5ffbf0aa"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/regression_training_population.csv",
+      "size": 1612930,
+      "sha256": "013f7c1cb6d5c3b53f4f21dfd1947c64a38ad0b0cd56721b7d90673895098954"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/validation/fold_metrics.csv",
+      "size": 10583,
+      "sha256": "90e67f8c2bbfa9d46806a7dde9bc7d1a85eb670e85f664b8e1ddaaa40267fc21"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/validation/fold_metrics_checkpoint.csv",
+      "size": 10583,
+      "sha256": "90e67f8c2bbfa9d46806a7dde9bc7d1a85eb670e85f664b8e1ddaaa40267fc21"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/validation/fold_population_checkpoint.csv",
+      "size": 108,
+      "sha256": "393838f296bdc7226428e077bd32dbafdfb701af48d158401da6a40fc0d041cd"
+    },
+    {
+      "path": "experiments/full_dataset_clean_restart_v2/validation/fold_population_counts.csv",
+      "size": 216,
+      "sha256": "bc9d3b21c4172c6628c315d6d22aefcc1f103912e5a9010f0a67002473f668c7"
+    }
+  ]
+}

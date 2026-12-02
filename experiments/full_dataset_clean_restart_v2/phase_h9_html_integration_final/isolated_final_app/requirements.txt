@@ -1,0 +1,9 @@
+flask>=3.0
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+xgboost
+catboost
+tensorflow

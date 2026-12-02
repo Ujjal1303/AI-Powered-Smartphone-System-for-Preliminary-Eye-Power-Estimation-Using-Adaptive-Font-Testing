@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "username": "h8_tester",
+      "role": "admin",
+      "salt_hex": "c1171d10949aee31c740f16fe2a06690",
+      "iterations": 200000,
+      "pw_hash": "e85179089047983f7e16c2c1e8e0949168bc065d4010890e383dd8afb6ba051a",
+      "created_at": 1795907849
+    }
+  ],
+  "bootstrap_required": false
+}

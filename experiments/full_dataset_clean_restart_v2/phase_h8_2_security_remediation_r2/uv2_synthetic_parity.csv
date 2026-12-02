@@ -1,0 +1,11 @@
+fold,task,status,n,sample
+1,regression,PASS,6,"{""sphere"": -24.08686805413837}"
+1,classification,PASS,6,"{""p_myopia"": 0.9999999999861822, ""label"": ""Myopia"", ""thr"": 0.34}"
+2,regression,PASS,6,"{""sphere"": -17.736976882633176}"
+2,classification,PASS,6,"{""p_myopia"": 0.9999857432934406, ""label"": ""Myopia"", ""thr"": 0.41000000000000003}"
+3,regression,PASS,6,"{""sphere"": -23.581116915229007}"
+3,classification,PASS,6,"{""p_myopia"": 0.9999999999999438, ""label"": ""Myopia"", ""thr"": 0.32000000000000006}"
+4,regression,PASS,6,"{""sphere"": -2.467573979562732}"
+4,classification,PASS,6,"{""p_myopia"": 0.8758731786749671, ""label"": ""Myopia"", ""thr"": 0.28}"
+5,regression,PASS,6,"{""sphere"": -29.812379679713324}"
+5,classification,PASS,6,"{""p_myopia"": 0.9999999999999998, ""label"": ""Myopia"", ""thr"": 0.35000000000000003}"

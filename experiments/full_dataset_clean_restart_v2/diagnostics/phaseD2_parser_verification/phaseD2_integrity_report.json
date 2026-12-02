@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-11-29T01:21:49",
+  "baseline": 2441,
+  "added": 4,
+  "removed": 0,
+  "modified": 0,
+  "outside_allowed": 0,
+  "added_files": [
+    "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD2_parser_verification/PID320_PARSING_VERIFICATION_REPORT.md",
+    "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD2_parser_verification/comparable_raw_text_values.csv",
+    "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD2_parser_verification/parser_rule_comparison.csv",
+    "experiments/full_dataset_clean_restart_v2/diagnostics/phaseD2_parser_verification/recommended_population_correction.json"
+  ],
+  "removed_files": [],
+  "modified_files": [],
+  "outside_files": []
+}

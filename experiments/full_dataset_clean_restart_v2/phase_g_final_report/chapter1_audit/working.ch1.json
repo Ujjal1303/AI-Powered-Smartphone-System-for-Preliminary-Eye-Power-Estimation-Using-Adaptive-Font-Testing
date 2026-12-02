@@ -1,0 +1,442 @@
+﻿[
+    {
+        "start":  15751,
+        "end":  15774,
+        "style":  "Heading 1",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Chapter 1\u000bIntroduction"
+    },
+    {
+        "start":  15774,
+        "end":  15791,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.1 Introduction"
+    },
+    {
+        "start":  15791,
+        "end":  16210,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Refractive error is a major cause of avoidable visual impairment. Myopia, or short-sightedness, causes distant objects to appear blurred when uncorrected. VisionScreen is a browser-based research prototype designed to estimate refractive spherical power from monocular near- and far-distance visual-acuity behavioural responses. The system is intended for screening and research evaluation, not for clinical diagnosis."
+    },
+    {
+        "start":  16210,
+        "end":  16588,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Digital screening tools can improve accessibility for preliminary vision assessment, but browser-based acuity behaviour is not equivalent to comprehensive clinical refraction. This manuscript integrates the Phase D clean full-dataset restart and the Phase F independent audit while preserving the original six-chapter DIU FYDP structure and updating claims to audited evidence."
+    },
+    {
+        "start":  16588,
+        "end":  16878,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "The project evaluates whether structured behavioural responses, age, and eye-specific features can support spherical refractive power estimation and myopia screening under leakage-controlled validation. It does not estimate cylinder/astigmatism and does not diagnose physical eye diseases."
+    },
+    {
+        "start":  16878,
+        "end":  17299,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Mandatory scientific disclosures are preserved throughout: 958 original raw files (not 958 independent participants), 941 regression-eligible records, 933 classification-eligible records, 17 missing/unparseable supervised targets, 290/291 canonical OOF coverage, PID 320 OD unresolved, five outer folds, no external/prospective clinical validation, and no demonstrated robust superiority of expanded models over PRIMARY."
+    },
+    {
+        "start":  17299,
+        "end":  17314,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.2 Motivation"
+    },
+    {
+        "start":  17314,
+        "end":  17656,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Conventional refraction requires clinical equipment and trained personnel. A browser-based screening workflow may improve accessibility for preliminary screening, especially where routine eye examination access is limited. However, any such system must be evaluated with participant-aware validation and transparent reporting of limitations."
+    },
+    {
+        "start":  17656,
+        "end":  18021,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "The motivation for this clean-restart phase was to use the complete eligible dataset with manifest-verified no-undersampling, leakage controls, and independent audit. The research contribution lies in the auditable pipeline, UV1/UV2/baseline comparison on identical common-test observations, and transparent reporting rather than overclaiming clinical performance."
+    },
+    {
+        "start":  18021,
+        "end":  18036,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.3 Objectives"
+    },
+    {
+        "start":  18036,
+        "end":  18137,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Prepare and audit the complete raw dataset (958 files) with traceable eligibility and quality rules."
+    },
+    {
+        "start":  18137,
+        "end":  18337,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Build leakage-safe supervised regression and classification populations (941 regression-eligible, 933 classification-eligible; 17 missing/unparseable supervised targets retained without fabrication)."
+    },
+    {
+        "start":  18337,
+        "end":  18433,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Evaluate UV1, UV2, and baseline models using PRIMARY-anchored five-fold common-test validation."
+    },
+    {
+        "start":  18433,
+        "end":  18521,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Report audited performance with mandatory limitations and no clinical-diagnosis claims."
+    },
+    {
+        "start":  18521,
+        "end":  18603,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Preserve reproducibility artifacts, manifests, OOF predictions, and audit trails."
+    },
+    {
+        "start":  18603,
+        "end":  18737,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Compare expanded models against PRIMARY on identical common-test observations and avoid over-interpreting small or mixed differences."
+    },
+    {
+        "start":  18737,
+        "end":  18863,
+        "style":  "List Bullet",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Maintain research-only status: no external clinical validation, no disease diagnosis, and no cylinder/astigmatism estimation."
+    },
+    {
+        "start":  18863,
+        "end":  18917,
+        "style":  "Table Caption",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Table 1.1. Project objectives and measurable outputs."
+    },
+    {
+        "start":  18917,
+        "end":  18927,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Objective"
+    },
+    {
+        "start":  18927,
+        "end":  18945,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Measurable output"
+    },
+    {
+        "start":  18945,
+        "end":  18946,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  18946,
+        "end":  18963,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Data preparation"
+    },
+    {
+        "start":  18963,
+        "end":  19029,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "291 eye records from 149 participants in the final Phase 3 cohort"
+    },
+    {
+        "start":  19029,
+        "end":  19030,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  19030,
+        "end":  19047,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Model evaluation"
+    },
+    {
+        "start":  19047,
+        "end":  19132,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Five outer folds; seven model families; separate regression and classification tasks"
+    },
+    {
+        "start":  19132,
+        "end":  19133,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  19133,
+        "end":  19149,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Leakage control"
+    },
+    {
+        "start":  19149,
+        "end":  19226,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Participant-level fold assignment; both eyes held within the same outer fold"
+    },
+    {
+        "start":  19226,
+        "end":  19227,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  19227,
+        "end":  19242,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Evidence audit"
+    },
+    {
+        "start":  19242,
+        "end":  19303,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "4,074 OOF rows and Phase 4/4.1 integrity/statistical reports"
+    },
+    {
+        "start":  19303,
+        "end":  19304,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  19304,
+        "end":  19325,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "Software feasibility"
+    },
+    {
+        "start":  19325,
+        "end":  19394,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  "HTTP, browser and local Waitress verification reported in Phases 6–8"
+    },
+    {
+        "start":  19394,
+        "end":  19395,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  1,
+        "text":  ""
+    },
+    {
+        "start":  19395,
+        "end":  19396,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  ""
+    },
+    {
+        "start":  19396,
+        "end":  19412,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.4 Methodology"
+    },
+    {
+        "start":  19412,
+        "end":  19798,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "The methodology follows a traceable raw-to-model pipeline: raw CSV inventory, parsing/eligibility checks, leakage-safe grouped validation, model training, OOF prediction generation, independent audit, and reporting. The frozen myopia cutoff is spherical power \u003c= -0.50 D. Canonical OOF coverage is 290/291 per model-task; PID 320 OD remains unresolved and excluded without fabrication."
+    },
+    {
+        "start":  19798,
+        "end":  19818,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.5 Project Outcome"
+    },
+    {
+        "start":  19818,
+        "end":  20181,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "The Phase D clean restart produced audited model comparisons under no-undersampling and leakage controls. Phase F independent audit verified frozen checkpoints and recalculated metrics with no checked metric mismatches, reporting PASS WITH LIMITATIONS. The results support research feasibility for spherical power screening, not clinical diagnosis or deployment."
+    },
+    {
+        "start":  20181,
+        "end":  20212,
+        "style":  "Heading 2",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "1.6 Organization of the Report"
+    },
+    {
+        "start":  20212,
+        "end":  20558,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  "Chapter 1 introduces the research problem, objectives, scope, and disclosures. Chapter 2 reviews relevant literature. Chapter 3 describes dataset, preprocessing, UV1/UV2, validation, and leakage controls. Chapter 4 documents implementation. Chapter 5 presents audited results and discussion. Chapter 6 concludes with limitations and future work."
+    },
+    {
+        "start":  20558,
+        "end":  20560,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "tables":  0,
+        "text":  ""
+    }
+]

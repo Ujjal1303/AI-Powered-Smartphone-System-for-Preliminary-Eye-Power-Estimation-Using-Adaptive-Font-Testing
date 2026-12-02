@@ -1,0 +1,10 @@
+feature,n,passed,max_abs_diff,pass_rate
+A_max,291,291,0.0,1.0
+age,291,291,0.0,1.0
+cs_factor,291,291,0.0,1.0
+far_latency_slope,291,291,0.0,1.0
+far_min_font,291,291,0.0,1.0
+far_response_time,291,291,0.7999999999999545,1.0
+latency_slope,291,291,0.0,1.0
+near_min_font,291,291,0.0,1.0
+near_response_time,291,291,0.6000000000000227,1.0

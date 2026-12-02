@@ -1,0 +1,13 @@
+id,severity,title,evidence,location,recommendation
+APP-01,HIGH,Authentication bypass via env,`H8_AUTH_ENABLED` defaults to enabled but can disable auth if env set to 0,security_auth.py,Require immutable production config; disallow disabling auth in prod
+APP-02,MEDIUM,Bootstrap credentials via env,Default user created from env vars; weak passwords not enforced,security_auth.py,"Enforce password policy, account lockout, MFA for production"
+APP-03,MEDIUM,In-memory rate limiter,Rate limiter is per-process memory; not shared across workers/instances; resets on restart,rate_limit.py/app.py,Use shared store (Redis) for production
+APP-04,MEDIUM,Session secret fallback,"If H8_SECRET_KEY missing, app uses os.urandom(32); sessions invalidated on restart",app.py,Require persistent secret from secure secret manager
+APP-05,MEDIUM,HTTPS enforcement test override,H8_TEST_MODE/H8_ALLOW_INSECURE_TRANSPORT can bypass HTTPS enforcement,app.py,Disallow overrides in production build/config
+APP-06,LOW,CSRF token not rotated per request,CSRF token issued at login/session; not rotated per form/request,security_auth.py,Rotate on sensitive actions; bind to session
+APP-07,LOW,staging_users.json stored in app dir,User hash file inside staging app directory; file permissions depend on OS,security_auth.py,Store outside web root with restricted permissions
+APP-08,MEDIUM,CORS allowlist static localhost,Allowed origins fixed to localhost https; production origins require config change,security_config.json,Externalize config with strict deployment review
+APP-09,INFORMATIONAL,No account lockout/audit log,No brute-force lockout or centralized auth audit trail,app.py/security_auth.py,"Add lockout, audit logging, monitoring"
+APP-10,INFORMATIONAL,Debug guard exists,Debug enabled only by H8_DEBUG env; default off,app.py,Ensure production env never sets H8_DEBUG
+APP-11,HIGH,Dependency CVEs present,OSV reports vulnerabilities in keras/protobuf/scikit-learn installed versions (queried key packages only),dependency_vulnerability_report/cve scan,Remediate per CVE scan with separate approval; validate model compatibility before upgrades
+APP-12,MEDIUM,No comprehensive CVE scan of all transitive deps,Only key packages queried via OSV; pip-audit/safety not installed; full transitive CVE coverage incomplete,H8.1 audit,Install/run approved scanner in isolated env with approval

@@ -1,0 +1,30 @@
+{
+  "phase": "H3",
+  "generated_at": "2026-11-29T04:23:26",
+  "baseline_file_count": 131,
+  "missing_protected": [],
+  "changed_protected": [
+    "experiments/full_dataset_clean_restart_v2/phase_h2_staging/model_adapters/phaseD_uv2_adapter.py",
+    "experiments/full_dataset_clean_restart_v2/phase_h2_staging/model_adapters/__pycache__/phaseD_uv2_adapter.cpython-310.pyc"
+  ],
+  "no_protected_files_changed": false,
+  "output_dir": "experiments/full_dataset_clean_restart_v2/phase_h3_prediction_testing",
+  "deliverables": [
+    "_baseline_integrity.json",
+    "api_response_compatibility_report.md",
+    "canonical_test_records.csv",
+    "classification_prediction_metrics.csv",
+    "eye_wise_prediction_audit.csv",
+    "failed_prediction_cases.csv",
+    "model_selection_recommendation.json",
+    "phase3_phaseD_prediction_comparison.csv",
+    "prediction_reproducibility_audit.csv",
+    "regression_prediction_metrics.csv",
+    "predictions/phaseD_fold_predictions.csv"
+  ],
+  "prediction_rows": 2910,
+  "ok": 2272,
+  "rejected": 118,
+  "error": 510,
+  "skipped": 10
+}

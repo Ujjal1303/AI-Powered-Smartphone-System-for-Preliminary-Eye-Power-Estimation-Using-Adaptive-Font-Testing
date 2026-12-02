@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-11-28T23:51:10",
+  "total_files": 958,
+  "folders": {
+    "myopia": 566,
+    "Normal": 392
+  },
+  "unique_parsed_pids": 430,
+  "files_with_parsed_pid": 945,
+  "supervised_regression_eligible": 941,
+  "supervised_classification_eligible": 933,
+  "oos_regression_only": 8,
+  "unsupervised_eligible": 958,
+  "measurement_groups": 354,
+  "groups_with_pid_gt1": 69,
+  "groups_with_sphere_conflict": 32,
+  "groups_with_class_conflict": 25,
+  "exact_same_id_duplicate_variants": 4
+}

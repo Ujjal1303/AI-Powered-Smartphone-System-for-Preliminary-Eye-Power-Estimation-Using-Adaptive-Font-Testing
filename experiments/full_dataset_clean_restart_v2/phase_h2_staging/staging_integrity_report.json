@@ -1,0 +1,11 @@
+{
+  "phase": "H2",
+  "generated_at": "2026-11-29T03:11:37",
+  "staging_dir": "experiments/full_dataset_clean_restart_v2/phase_h2_staging",
+  "baseline_count": 6807,
+  "after_count": 6807,
+  "changed": [],
+  "removed": [],
+  "no_protected_files_changed": true,
+  "tests_csv": "adapter_test_results.csv"
+}

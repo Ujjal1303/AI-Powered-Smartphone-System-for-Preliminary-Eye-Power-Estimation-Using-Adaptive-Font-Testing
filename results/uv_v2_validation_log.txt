@@ -1,0 +1,82 @@
+Config: {'learners': ('et', 'rf', 'xgb'), 'use_fellow': True, 'use_deltas': False, 'extra_cols': ('near_rt_8mm', 'near_rt_5mm', 'near_rt_3mm', 'near_rt_2mm', 'near_rt_1pt5mm', 'near_correct_8mm', 'near_correct_5mm', 'near_correct_3mm', 'near_correct_2mm', 'near_correct_1pt5mm', 'near_blur_8mm', 'near_blur_5mm', 'near_blur_3mm', 'near_blur_2mm', 'near_blur_1pt5mm', 'far_rt_16mm', 'far_rt_10mm', 'far_rt_6mm', 'far_rt_4mm', 'far_rt_3mm', 'far_correct_16mm', 'far_correct_10mm', 'far_correct_6mm', 'far_correct_4mm', 'far_correct_3mm', 'far_blur_16mm', 'far_blur_10mm', 'far_blur_6mm', 'far_blur_4mm', 'far_blur_3mm'), 'extra_ff': True, 'meta_alpha': 25.0}
+Data: 329 rows, 156 participants
+======================================================================
+1) LONE-EYE EVALUATION (fixed test split; no tuning)
+======================================================================
+  HybridUV2    (a) both eyes present                    MAE=0.313 R2=0.810 AUC=1.000 cov=0.913
+  HybridUV2    (b) lone-eye (fellow masked->imputed)    MAE=0.764 R2=0.591 AUC=0.991 cov=0.899
+  RandomForest (a) both eyes present                    MAE=0.369 R2=0.762 AUC=0.961 cov=0.899
+  RandomForest (b) lone-eye (no fellow features)        MAE=0.369 R2=0.762 AUC=0.961 cov=0.899
+  NOTE: RF uses 11 base FEATURE_COLS only (no fellow-eye features), so (b)==(a) by construction.
+  NOTE: HybridUV2 lone-eye isolates each row (participant_id set unique) so ff_* become NaN and are filled by training-fold medians.
+
+======================================================================
+3) LEAKAGE CHECK
+======================================================================
+  Final feature count: 83
+  Feature names: ['near_min_font', 'near_accuracy', 'near_response_time', 'latency_slope', 'far_min_font', 'far_accuracy', 'far_response_time', 'far_latency_slope', 'age', 'cs_factor', 'A_max', 'uv_acc_gap', 'uv_font_gap', 'uv_rt_gap', 'uv_slope_gap', 'near_rt_8mm', 'near_rt_5mm', 'near_rt_3mm', 'near_rt_2mm', 'near_rt_1pt5mm', 'near_correct_8mm', 'near_correct_5mm', 'near_correct_3mm', 'near_correct_2mm', 'near_correct_1pt5mm', 'near_blur_8mm', 'near_blur_5mm', 'near_blur_3mm', 'near_blur_2mm', 'near_blur_1pt5mm', 'far_rt_16mm', 'far_rt_10mm', 'far_rt_6mm', 'far_rt_4mm', 'far_rt_3mm', 'far_correct_16mm', 'far_correct_10mm', 'far_correct_6mm', 'far_correct_4mm', 'far_correct_3mm', 'far_blur_16mm', 'far_blur_10mm', 'far_blur_6mm', 'far_blur_4mm', 'far_blur_3mm', 'ff_near_min_font', 'ff_near_accuracy', 'ff_near_response_time', 'ff_latency_slope', 'ff_far_min_font', 'ff_far_accuracy', 'ff_far_response_time', 'ff_far_latency_slope', 'ff_near_rt_8mm', 'ff_near_rt_5mm', 'ff_near_rt_3mm', 'ff_near_rt_2mm', 'ff_near_rt_1pt5mm', 'ff_near_correct_8mm', 'ff_near_correct_5mm', 'ff_near_correct_3mm', 'ff_near_correct_2mm', 'ff_near_correct_1pt5mm', 'ff_near_blur_8mm', 'ff_near_blur_5mm', 'ff_near_blur_3mm', 'ff_near_blur_2mm', 'ff_near_blur_1pt5mm', 'ff_far_rt_16mm', 'ff_far_rt_10mm', 'ff_far_rt_6mm', 'ff_far_rt_4mm', 'ff_far_rt_3mm', 'ff_far_correct_16mm', 'ff_far_correct_10mm', 'ff_far_correct_6mm', 'ff_far_correct_4mm', 'ff_far_correct_3mm', 'ff_far_blur_16mm', 'ff_far_blur_10mm', 'ff_far_blur_6mm', 'ff_far_blur_4mm', 'ff_far_blur_3mm']
+  Target/label-derived name matches: NONE
+  Fellow-eye (ff_*) feature count: 38
+  Each ff_* source is a measurement column in processed data (not sphere/label): True
+  ff_* source names matching target terms: NONE
+  CONCLUSION (static): no fellow-eye feature contains sphere/label/target-derived columns; ff_* copy paired-eye measurement values only.
+
+======================================================================
+4) AUC SANITY (fixed test split, reported as-is; no tuning)
+======================================================================
+  AUC (row-level, as reported): 1.000000
+  Test participants per class: {'myopia': 21, 'normal': 9} (total 30)
+  Test rows per class: {'myopia_rows': 45, 'normal_rows': 24}
+  AUC 95% bootstrap CI (resample participants, n=30, 10k; valid draws=10000): [1.0000, 1.0000]
+  Participant-level AUC (mean p_myopia/participant): 1.000000
+  Participant-level AUC 95% CI: [1.0000, 1.0000] (valid 10000)
+  EXPLANATION: AUC=1.000 means p_myopia perfectly ranks all myopic test rows above all normal test rows in THIS fixed split. However the test set is small (n=30 participants: 21 myopia, 9 normal; 45 myopic / 24 normal rows) and rows within a participant are correlated, so row-level AUC is optimistic and high-variance. Participant-resampled 95% CI is [1.0000, 1.0000] (row-level) and [1.0000, 1.0000] (participant-level), so 1.000 is NOT a precise claim of perfect general discrimination. Prior grouped runs were lower (UV v1 ~0.964-0.978), consistent with a small-sample split artifact rather than credible perfect real-world performance.
+
+======================================================================
+3b) SHUFFLED-LABEL TEST - 5-fold x 5-repeat GroupKFold
+     sphere permuted within each training fold; MAE should collapse
+======================================================================
+  repeat 1/5 done (27s)
+  repeat 2/5 done (54s)
+  repeat 3/5 done (81s)
+  repeat 4/5 done (108s)
+  repeat 5/5 done (147s)
+  Real labels   MAE = 0.299 +/- 0.091
+  Shuffled      MAE = 1.292 +/- 0.134
+  Const-mean    MAE = 1.296 +/- 0.129 (no-signal baseline)
+  => COLLAPSED to no-signal baseline (no leakage signal detected)
+
+======================================================================
+2,5) POOLED OOF - 5-fold x 10-repeat GroupKFold, all 156 participants
+     Full pipeline inside each fold (impute/meta/threshold/conformal/pseudo per fold)
+======================================================================
+  repeat 1/10 done (129s elapsed)
+  repeat 2/10 done (258s elapsed)
+  repeat 4/10 done (509s elapsed)
+  repeat 6/10 done (771s elapsed)
+  repeat 8/10 done (998s elapsed)
+  repeat 10/10 done (1126s elapsed)
+  pooled OOF compute time: 1126s
+  saved: E:\vision-screen-main-20260802T162853Z-1-001\vision-screen-main\results\uv_v2_validation_oof.csv
+  HybridUV2 (pseudo)       MAE=0.292 +/- 0.007 (per-repeat)  R2_pooled=-0.727  MAE_pooled=0.292
+  HybridUV2 (no pseudo)    MAE=0.293 +/- 0.009 (per-repeat)  R2_pooled=-0.709  MAE_pooled=0.293
+  RandomForest             MAE=0.340 +/- 0.016 (per-repeat)  R2_pooled=-1.081  MAE_pooled=0.340
+  XGBoost                  MAE=0.352 +/- 0.018 (per-repeat)  R2_pooled=-1.191  MAE_pooled=0.352
+  UV v1                    MAE=0.365 +/- 0.012 (per-repeat)  R2_pooled=-1.149  MAE_pooled=0.365
+
+  Paired HybridUV2(pseudo) vs RF (per-participant pooled MAE, n=156):
+    mean dMAE (RF - H2) = +0.0472 D  95% CI [+0.0195, +0.0763]
+    Wilcoxon p = 0.001413   HybridUV2 better for 88/156 participants (56.4%)
+
+  Pseudo-label ablation (per-participant pooled MAE, n=156):
+    mean dMAE (no-pseudo - pseudo) = +0.0021 D  95% CI [-0.0020, +0.0061]
+    Wilcoxon p = 0.000384   pseudo better for 106/156 participants (67.9%)
+    => NO SIGNIFICANT GAIN from self-training on pooled OOF.
+--- R2 CORRECTION: pooled OOF recomputed with per-fold R2 (fold-averaged per repeat) and pooled R2 = 1-MSE/Var ---
+{'section': 'pooled_oof', 'model': 'HybridUV2 (pseudo)', 'mae_mean': 0.2922880870023198, 'mae_std': 0.0065599150155568825, 'r2_mean': 0.8256014287384119, 'r2_std': 0.010222662332708372, 'r2_pooled': 0.8272430935401832, 'mae_pooled': 0.2922565620951004, 'n_participants': 156}
+{'section': 'pooled_oof', 'model': 'HybridUV2 (no pseudo)', 'mae_mean': 0.29264002068825534, 'mae_std': 0.008583090675521435, 'r2_mean': 0.8276070239683507, 'r2_std': 0.01256304386200167, 'r2_pooled': 0.8290944554273192, 'mae_pooled': 0.29263687523109194, 'n_participants': 156}
+{'section': 'pooled_oof', 'model': 'RandomForest', 'mae_mean': 0.33973758009814264, 'mae_std': 0.016381769206030992, 'r2_mean': 0.7910321821254749, 'r2_std': 0.010402226942747315, 'r2_pooled': 0.791882056178928, 'mae_pooled': 0.33975381461981957, 'n_participants': 156}
+{'section': 'pooled_oof', 'model': 'XGBoost', 'mae_mean': 0.35202497564949403, 'mae_std': 0.018090679311261654, 'r2_mean': 0.7795344411603347, 'r2_std': 0.01427781657844145, 'r2_pooled': 0.7809239839584892, 'mae_pooled': 0.3520552595883552, 'n_participants': 156}
+{'section': 'pooled_oof', 'model': 'UV v1', 'mae_mean': 0.36502221703900306, 'mae_std': 0.01171486178047216, 'r2_mean': 0.7829858171721781, 'r2_std': 0.016072105562802058, 'r2_pooled': 0.785096753402974, 'mae_pooled': 0.3650407308110992, 'n_participants': 156}
+{'section': 'pooled_oof_paired', 'comparison': 'HybridUV2(pseudo) vs RF', 'n_participants': 156, 'mean_delta': 0.047249593725705585, 'ci_lo': 0.01961480869518753, 'ci_hi': 0.07639357494102306, 'wilcoxon_p': 0.0013453874432255858, 'frac_better': 0.5705128205128205}
+{'section': 'pseudo_ablation', 'comparison': 'no-pseudo vs pseudo (HybridUV2)', 'n_participants': 156, 'mean_delta': 0.0021318328809559126, 'ci_lo': -0.0019871410614387347, 'ci_hi': 0.006235958952169528, 'wilcoxon_p': 0.0004355844842260736, 'frac_better': 0.6794871794871795, 'significant_gain': False}

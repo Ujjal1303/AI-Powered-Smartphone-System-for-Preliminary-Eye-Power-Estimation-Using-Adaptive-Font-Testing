@@ -1,0 +1,13 @@
+declared,installed,status,note
+flask>=3.0,3.1.3,OK,
+numpy,1.26.4,OK,
+pandas,2.2.1,OK,
+scikit-learn,1.4.2,OK,
+scipy,1.13.0,OK,
+joblib,1.4.0,OK,
+xgboost,3.2.0,OK,
+catboost,1.2.10,OK,
+tensorflow,2.16.1,OK,
+pip check,,PASS,"No broken requirements found.
+
+"

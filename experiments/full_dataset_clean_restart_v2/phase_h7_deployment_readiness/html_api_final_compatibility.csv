@@ -1,0 +1,11 @@
+area,status,evidence,notes
+Staging HTML copy,PASS,H4 staging_app_h5/templates/index.html,Original integrated_app/templates/index.html unchanged
+Backend selection,PASS,H4/H5,"phase3_existing default, phaseD_uv2_h32 explicit"
+UV2 5-fold ensemble,PASS,"H4 api_integration_test_results.csv, H5 backend_selection_verification.csv",5 reg + 5 cls fold models verified
+OD/OS separation,PASS,H4/H5 tests,Per-eye results returned
+Bilateral requirement/no fabrication,PASS,H4/H5 tests,Unilateral UV2 -> Phase 3 fallback with warning
+-0.50D cutoff,PASS,H4/H5 tests,Frozen cutoff preserved
+Regression D / Myopia probability,PASS,H4/H5 tests,Sphere D and p_myopia present
+No fabricated CI/SD/uncertainty,PASS,H4/H5 tests,CI/std null; warnings included
+Phase 3 fallback,PASS,H4/H5 tests,Available and tested
+Original HTML/prod API unchanged,PASS,H7 baseline integrity,No production modification

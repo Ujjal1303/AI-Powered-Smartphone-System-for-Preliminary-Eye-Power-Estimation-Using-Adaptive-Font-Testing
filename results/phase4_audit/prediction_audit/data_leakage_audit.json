@@ -1,0 +1,62 @@
+{
+  "feature_cols": [
+    "near_min_font",
+    "near_accuracy",
+    "near_response_time",
+    "latency_slope",
+    "far_min_font",
+    "far_accuracy",
+    "far_response_time",
+    "far_latency_slope",
+    "age",
+    "cs_factor",
+    "A_max"
+  ],
+  "n_feature_cols": 11,
+  "forbidden_feature_hits": [],
+  "dataset_rows": 291,
+  "participants": 149,
+  "myopia_m050": 190,
+  "normal_m050": 101,
+  "outer_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "both_eyes_same_fold_violations": 0,
+  "fold_overlap": [
+    {
+      "fold": 1,
+      "overlap_n": 0
+    },
+    {
+      "fold": 2,
+      "overlap_n": 0
+    },
+    {
+      "fold": 3,
+      "overlap_n": 0
+    },
+    {
+      "fold": 4,
+      "overlap_n": 0
+    },
+    {
+      "fold": 5,
+      "overlap_n": 0
+    }
+  ],
+  "preprocess_uses_train_only_fit": true,
+  "latency_clip_pm3sigma": "latency_slope,far_latency_slope in train fit",
+  "scaler": "StandardScaler train fit",
+  "uv2_fellow_eye": "same-split df lookup by participant_id opposite eye; no fellow label/sphere/diagnosis; train median for missing",
+  "target_cols_present_in_df": [
+    "sphere",
+    "y_cls",
+    "diagnosis"
+  ],
+  "exact_feature_sphere_duplicate_rows": 90,
+  "exact_feature_sphere_duplicate_participants": 45
+}

@@ -1,0 +1,13 @@
+package,installed_version,used_by_visionscreen,evidence,compatibility_risk,remediation_note
+keras,3.12.4,YES,TensorFlow/Keras model runtime dependency present in env; advisories reported by OSV,HIGH,Pin/test before any change; validate model load/predict parity
+tensorflow,2.16.1,YES,Core ML runtime; no OSV advisories returned in queried batch? check inventory,HIGH,Any upgrade can change serialization/operators; isolated parity required
+scikit-learn,1.4.2,YES,Phase 3/UV2 related sklearn artifacts may be sensitive to pickle/joblib version,HIGH,Validate all joblib/pickle loads and predictions before upgrade
+joblib,1.4.0,YES,Model serialization/loading,HIGH,Test load/predict with existing artifacts
+numpy,1.26.4,YES,Numeric arrays/features,MEDIUM,Numeric behavior usually stable but verify prediction parity
+scipy,1.13.0,YES,Scientific compute dependency,MEDIUM,Verify tests/parity
+xgboost,3.2.0,YES,Model runtime for UV2/XGB artifacts,HIGH,Model binary compatibility must be validated
+catboost,1.2.10,YES,Possible model runtime,HIGH,Validate artifact load/predict
+protobuf,4.25.9,YES_TRANSITIVE,TensorFlow/proto dependency; OSV advisories reported,HIGH,Upgrade can break TF stack; test carefully
+flask,3.1.3,YES,H8 staging web app,MEDIUM,Regression test auth/CSRF/CORS/rate limit
+werkzeug,3.1.9,YES,Flask dependency,MEDIUM,Regression test
+waitress,3.0.2,YES,Staging WSGI server used in prior phases,MEDIUM,Regression test

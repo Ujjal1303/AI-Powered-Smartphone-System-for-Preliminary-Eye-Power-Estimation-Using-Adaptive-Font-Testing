@@ -1,0 +1,32 @@
+{
+  "status": "FAIL",
+  "exit_code": "MISSING",
+  "files": [
+    {
+      "path": "logs/gpu_events_live.json",
+      "size": 8741,
+      "mtime": "2026-11-28T01:59:20.957974"
+    },
+    {
+      "path": "logs/run_live.log",
+      "size": 4069,
+      "mtime": "2026-11-28T01:59:20.957974"
+    },
+    {
+      "path": "stderr.log",
+      "size": 2586,
+      "mtime": "2026-11-28T01:59:11.640179"
+    },
+    {
+      "path": "stdout.log",
+      "size": 8144,
+      "mtime": "2026-11-28T01:59:20.957974"
+    }
+  ],
+  "required_missing": [
+    "fold1_predictions.csv",
+    "fold1_metrics.json",
+    "selected_uv2_config.json",
+    "checkpoint_manifest.json (complete)"
+  ]
+}

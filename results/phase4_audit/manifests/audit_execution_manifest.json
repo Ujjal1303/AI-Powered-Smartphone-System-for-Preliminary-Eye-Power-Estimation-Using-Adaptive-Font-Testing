@@ -1,0 +1,23 @@
+{
+  "generated": "2026-11-28T04:15:24",
+  "audit": "phase4_audit",
+  "scope": "results/phase3_full_run1 read-only",
+  "status": "PASS WITH MINOR ISSUES",
+  "inventory_files": 338,
+  "prediction_rows": 4074,
+  "expected_prediction_rows": 4074,
+  "metric_comparisons": 105,
+  "metric_mismatches": 0,
+  "artifact_verification_source": "results/phase3_full_run1/manifests/artifact_verification.csv",
+  "key_results": {
+    "best_reg_mae_model": "UV2",
+    "best_reg_mae_mean": 0.6114,
+    "best_cls_f1_model": "Random_Forest",
+    "best_cls_f1_mean": 0.9378,
+    "best_cls_auc_model": "UV2",
+    "best_cls_auc_mean": 0.9791,
+    "uv1_uv2_reg_mae_p": 0.1264144724289158,
+    "uv1_uv2_cls_acc_p": 0.9758916824507968
+  },
+  "no_phase3_modifications": true
+}

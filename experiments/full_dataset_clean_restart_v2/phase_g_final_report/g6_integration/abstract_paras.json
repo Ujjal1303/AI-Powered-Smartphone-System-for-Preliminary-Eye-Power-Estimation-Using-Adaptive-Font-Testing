@@ -1,0 +1,596 @@
+﻿[
+    {
+        "start":  3238,
+        "end":  3854,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "VisionScreen Myopia is a browser-based research prototype that investigates whether behavioural responses during near- and far-distance visual tasks can support eye-specific spherical refractive power estimation and myop"
+    },
+    {
+        "start":  3854,
+        "end":  4540,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "The primary Phase 3 cohort contained 291 eye-level records from 149 participants. The locked classification threshold was −0.50 diopters (D), yielding 190 myopic and 101 normal eye records. A five-fold nested participant"
+    },
+    {
+        "start":  4540,
+        "end":  5230,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "Subsequent Phase 4 audit files report 4,074 out-of-fold prediction rows, zero duplicate prediction keys, zero fold mismatches and zero participant overlap across outer folds; the detailed metric reconciliation contains 1"
+    },
+    {
+        "start":  5230,
+        "end":  5385,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "Keywords: myopia screening; refractive sphere; visual response; machine learning; nested cross-validation; participant grouping; browser-based assessment."
+    },
+    {
+        "start":  5385,
+        "end":  5387,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  ""
+    },
+    {
+        "start":  5387,
+        "end":  5405,
+        "style":  "Normal",
+        "fields":  0,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "TABLE OF CONTENTS"
+    },
+    {
+        "start":  5405,
+        "end":  5505,
+        "style":  "TOC 1",
+        "fields":  119,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "APPROVAL\ti"
+    },
+    {
+        "start":  5505,
+        "end":  5584,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "DECLARATION\tii"
+    },
+    {
+        "start":  5584,
+        "end":  5669,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "ACKNOWLEDGEMENTS\tiii"
+    },
+    {
+        "start":  5669,
+        "end":  5745,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "ABSTRACT\tiv"
+    },
+    {
+        "start":  5745,
+        "end":  5829,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "LIST OF FIGURES\tvii"
+    },
+    {
+        "start":  5829,
+        "end":  5913,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "LIST OF TABLES\tviii"
+    },
+    {
+        "start":  5913,
+        "end":  6002,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "Chapter 1 Introduction\t1"
+    },
+    {
+        "start":  6002,
+        "end":  6085,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "1.1 Introduction\t1"
+    },
+    {
+        "start":  6085,
+        "end":  6166,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "1.2 Motivation\t1"
+    },
+    {
+        "start":  6166,
+        "end":  6247,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "1.3 Objectives\t2"
+    },
+    {
+        "start":  6247,
+        "end":  6329,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "1.4 Methodology\t2"
+    },
+    {
+        "start":  6329,
+        "end":  6415,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "1.5 Project Outcome\t2"
+    },
+    {
+        "start":  6415,
+        "end":  6512,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "1.6 Organization of the Report\t3"
+    },
+    {
+        "start":  6512,
+        "end":  6599,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "Chapter 2 Background\t4"
+    },
+    {
+        "start":  6599,
+        "end":  6682,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "2.1 Introduction\t4"
+    },
+    {
+        "start":  6682,
+        "end":  6770,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "2.2 Literature Review\t4"
+    },
+    {
+        "start":  6770,
+        "end":  6861,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "2.2.1 Existing Solutions\t7"
+    },
+    {
+        "start":  6861,
+        "end":  6944,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "2.3 Gap Analysis\t8"
+    },
+    {
+        "start":  6944,
+        "end":  7022,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "2.4 Summary\t8"
+    },
+    {
+        "start":  7022,
+        "end":  7121,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "Chapter 3 Design and Methodology\t9"
+    },
+    {
+        "start":  7121,
+        "end":  7203,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "3.1 Methodology\t9"
+    },
+    {
+        "start":  7203,
+        "end":  7284,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "3.1.1 Overview\t9"
+    },
+    {
+        "start":  7284,
+        "end":  7377,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "3.1.2 Proposed Methodology\t9"
+    },
+    {
+        "start":  7377,
+        "end":  7497,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "3.1.3 Requirements Analysis and Design Specification\t10"
+    },
+    {
+        "start":  7497,
+        "end":  7588,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "3.2 Experimental Design\t10"
+    },
+    {
+        "start":  7588,
+        "end":  7672,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "3.3 Project Plan\t13"
+    },
+    {
+        "start":  7672,
+        "end":  7759,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "3.4 Task Allocation\t13"
+    },
+    {
+        "start":  7759,
+        "end":  7862,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "3.5 Risk, Challenges and Mitigation\t14"
+    },
+    {
+        "start":  7862,
+        "end":  7941,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "3.6 Summary\t14"
+    },
+    {
+        "start":  7941,
+        "end":  8045,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "Chapter 4 Implementation and Results\t15"
+    },
+    {
+        "start":  8045,
+        "end":  8135,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "4.1 Experimental Setup\t15"
+    },
+    {
+        "start":  8135,
+        "end":  8227,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "4.2 Comparative Analysis\t17"
+    },
+    {
+        "start":  8227,
+        "end":  8321,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "4.3 Results and Discussion\t27"
+    },
+    {
+        "start":  8321,
+        "end":  8410,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "4.4 Research Findings\t27"
+    },
+    {
+        "start":  8410,
+        "end":  8489,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "4.5 Summary\t29"
+    },
+    {
+        "start":  8489,
+        "end":  8610,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "Chapter 5 Engineering Standards and Design Challenges\t30"
+    },
+    {
+        "start":  8610,
+        "end":  8711,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.1 Compliance with the Standards\t30"
+    },
+    {
+        "start":  8711,
+        "end":  8803,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.1.1 Software standards\t30"
+    },
+    {
+        "start":  8803,
+        "end":  8895,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.1.2 Hardware Standards\t30"
+    },
+    {
+        "start":  8895,
+        "end":  8992,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.1.3 Communication Standards\t30"
+    },
+    {
+        "start":  8992,
+        "end":  9113,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.2 Impact on Society, Environment and Sustainability\t31"
+    },
+    {
+        "start":  9113,
+        "end":  9201,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.2.1 Impact on Life\t31"
+    },
+    {
+        "start":  9201,
+        "end":  9306,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.2.2 Impact on Society \u0026 Environment\t31"
+    },
+    {
+        "start":  9306,
+        "end":  9395,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.2.3 Ethical Aspects\t32"
+    },
+    {
+        "start":  9395,
+        "end":  9488,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.2.4 Sustainability Plan\t32"
+    },
+    {
+        "start":  9488,
+        "end":  9601,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.3 Project Management and Financial Analysis\t32"
+    },
+    {
+        "start":  9601,
+        "end":  9700,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.4 Complex Engineering Problem\t32"
+    },
+    {
+        "start":  9700,
+        "end":  9797,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.4.1 Complex Problem Solving\t32"
+    },
+    {
+        "start":  9797,
+        "end":  9893,
+        "style":  "TOC 3",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.4.2 Engineering Activities\t34"
+    },
+    {
+        "start":  9893,
+        "end":  10001,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.5 PO-Wise Evidence Traceability Matrix\t34"
+    },
+    {
+        "start":  10001,
+        "end":  10080,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "5.6 Summary\t36"
+    },
+    {
+        "start":  10080,
+        "end":  10168,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "Chapter 6 Conclusion\t37"
+    },
+    {
+        "start":  10168,
+        "end":  10247,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "6.1 Summary\t37"
+    },
+    {
+        "start":  10247,
+        "end":  10329,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "6.2 Limitation\t37"
+    },
+    {
+        "start":  10329,
+        "end":  10412,
+        "style":  "TOC 2",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "6.3 Future Work\t38"
+    },
+    {
+        "start":  10412,
+        "end":  10490,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "REFERENCES\t39"
+    },
+    {
+        "start":  10490,
+        "end":  10600,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "APPENDIX A: EXPERIMENTAL EVIDENCE REGISTER\t40"
+    },
+    {
+        "start":  10600,
+        "end":  10711,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "APPENDIX B: FIGURE PROVENANCE AND SELECTION\t42"
+    },
+    {
+        "start":  10711,
+        "end":  10830,
+        "style":  "TOC 1",
+        "fields":  2,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  "APPENDIX C: REPORT COMPLETION AND ORIGINALITY CHECK\t43"
+    },
+    {
+        "start":  10830,
+        "end":  10833,
+        "style":  "TOC 1",
+        "fields":  119,
+        "bookmarks":  0,
+        "inlines":  0,
+        "text":  ""
+    }
+]

@@ -1,0 +1,6 @@
+{
+  "task": "reg",
+  "outer_fold": 1,
+  "selected": "uv2_run_uv2_selected",
+  "candidates": "[{\"candidate\": \"uv2_run_uv2_selected\", \"score_mae\": 0.6205304446166935}, {\"candidate\": \"uv2_v3default\", \"score_mae\": 0.6494414078684594}]"
+}

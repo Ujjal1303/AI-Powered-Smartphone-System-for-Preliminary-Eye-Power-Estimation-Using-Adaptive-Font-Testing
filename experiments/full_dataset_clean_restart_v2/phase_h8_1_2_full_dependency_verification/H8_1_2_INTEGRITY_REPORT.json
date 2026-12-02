@@ -1,0 +1,22 @@
+{
+  "phase": "H8.1.2",
+  "generated_at": "2026-11-29T05:29:47",
+  "baseline_file_count": 28498,
+  "changed_protected": [],
+  "missing_protected": [],
+  "no_protected_files_changed": true,
+  "deliverables": [
+    "FULL_DEPENDENCY_VULNERABILITY_REPORT.md",
+    "H8_1_2_FINAL_RISK_ASSESSMENT.json",
+    "_baseline_integrity.json",
+    "_installed_packages.json",
+    "_osv_all.json",
+    "_osv_vuln_details.json",
+    "affected_dependency_analysis.csv",
+    "all_87_package_cve_inventory.csv",
+    "fixed_version_compatibility.csv",
+    "model_dependency_compatibility.csv",
+    "prioritized_remediation_plan.md",
+    "verified_cve_advisories.csv"
+  ]
+}

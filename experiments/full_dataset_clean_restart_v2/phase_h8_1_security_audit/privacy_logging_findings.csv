@@ -1,0 +1,6 @@
+id,severity,title,evidence,location,recommendation
+PRIV-01,MEDIUM,Access/IP logging not fully specified,Flask/Waitress default logs may include IP/path; no retention/redaction policy,deployment,"Configure log redaction, retention, access control"
+PRIV-02,LOW,Username logged on login success,logger.info logs username; no password/input logging observed,app.py,Acceptable for audit if logs protected; avoid excess PII
+PRIV-03,MEDIUM,staging_users.json contains password hashes/salts,Hash file persisted in app dir; compromise risk if filesystem exposed,staging_users.json,Restrict permissions; move outside app dir; encrypt at rest if needed
+PRIV-04,INFORMATIONAL,Prediction inputs not logged by app code,No request body logging in H8 app code paths reviewed,app.py,Maintain; verify reverse proxy logs
+PRIV-05,HIGH,No formal secret management,H8_SECRET_KEY/bootstrap credentials via env; no vault/KMS evidence,deployment,Use secret manager/KMS before production

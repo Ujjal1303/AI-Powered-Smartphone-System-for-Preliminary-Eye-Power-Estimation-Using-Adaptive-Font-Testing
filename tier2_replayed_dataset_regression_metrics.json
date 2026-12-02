@@ -1,0 +1,516 @@
+{
+  "artifact": "tier2_replayed_dataset_regression_metrics.json",
+  "generated_utc": "2026-11-28T15:10:32Z",
+  "evidence_tier": "TIER2_REPLAYED_DATASET_ROWS",
+  "clinical_validation_status": "NO CLINICAL VALIDATION IS CLAIMED BY THIS ARTIFACT",
+  "data_type": "replayed_dataset_row_not_new_clinical_session",
+  "scope_statement": "These metrics are computed from real measured refraction values joined to real outputs of the deployed inference pipeline for 10 pre-existing participants whose rows were re-fed to the app. They are NOT results of new clinical participant testing and must not be presented as clinical validation.",
+  "classification_rule": {
+    "positive_class": "myopia",
+    "frozen_cutoff_d": -0.5,
+    "rule": "myopia if sphere <= -0.50 D, else normal",
+    "out_of_scope_rule": "sphere >= +0.50 D is out of scope and excluded from binary classification metrics",
+    "predicted_label_source": "predicted sphere <= -0.50 D (identical to stored label_cutoff in source xlsx; 0/40 disagreements)",
+    "cutoff_altered": false
+  },
+  "clinical_deployment_session_metrics": {
+    "status": "NOT FOUND",
+    "normal_participants_clinically_tested_via_deployed_app": "NOT FOUND",
+    "myopic_participants_clinically_tested_via_deployed_app": "NOT FOUND",
+    "total_participants_clinically_tested_via_deployed_app": "NOT FOUND",
+    "od_measurements_clinical_sessions": "NOT FOUND",
+    "os_measurements_clinical_sessions": "NOT FOUND",
+    "actual_clinical_reference_sphere_od_os_from_live_sessions": "NOT FOUND",
+    "predicted_sphere_od_os_from_live_sessions": "NOT FOUND",
+    "actual_vs_predicted_classification_live_sessions": "NOT FOUND",
+    "confusion_matrix": "NOT FOUND",
+    "accuracy": "NOT FOUND",
+    "sensitivity": "NOT FOUND",
+    "specificity": "NOT FOUND",
+    "precision": "NOT FOUND",
+    "f1": "NOT FOUND",
+    "mae_d": "NOT FOUND",
+    "rmse_d": "NOT FOUND",
+    "reason": "No deployment/HTTP/browser/Waitress artifact in this repository records a ground-truth refraction alongside a deployed prediction for a new human test session. Browser and HTTP payloads are synthetic fixtures (P_BROWSER, P_UI, P8_BROWSER) or replayed dataset rows with no ground truth recorded. Browser testing is software validation only and is not clinical validation.",
+    "evidence_searched": [
+      "integrated_app/tests/*.md",
+      "integrated_app/tests/*.json",
+      "integrated_app/tests/*.log",
+      "integrated_app/tests/browser_artifacts/*",
+      "results/phase5_deployment/*",
+      "results/phase5_1_production_strategy/*",
+      "visionscreen_model_deployment.zip (54 entries)"
+    ]
+  },
+  "dataset_scope_counts_not_clinical_sessions": {
+    "eye_level_dataset_participants": 149,
+    "eye_level_dataset_eye_rows": 291,
+    "eye_level_dataset_od_rows": 147,
+    "eye_level_dataset_os_rows": 144,
+    "participant_level_status_counts": {
+      "excluded": 309,
+      "included": 142,
+      "included_partial": 7
+    },
+    "raw_real_participants_rows": 342,
+    "raw_real_participants_unique_ids": 156
+  },
+  "tier2_record_counts": {
+    "source_file": "model_prediction_regression_tests.xlsx",
+    "source_sheet": "predictions",
+    "rows": 40,
+    "unique_participants": 10,
+    "participant_ids_normal_case_group": [
+      16,
+      36,
+      49,
+      87,
+      220
+    ],
+    "participant_ids_myopia_case_group": [
+      4,
+      7,
+      8,
+      9,
+      10
+    ],
+    "duplicate_rows": 0,
+    "rows_missing_required_values": 0,
+    "joins_against_eye_level_dataset_failed": 0,
+    "joins_against_participant_level_dataset_failed": 0,
+    "actual_sphere_value_mismatches_between_the_two_ground_truth_files": 0,
+    "all_eye_level_records_are_eye_level_not_participant_level": true,
+    "od_os_kept_separate": true
+  },
+  "out_of_scope_exclusions": {
+    "rule": "actual_sphere >= +0.50 D OR predicted_sphere >= +0.50 D excluded from binary classification metrics",
+    "records_excluded_total": 0,
+    "actual_sphere_range_d": [
+      -7.0,
+      0.0
+    ],
+    "predicted_sphere_range_d": [
+      -4.182702943567007,
+      -0.05026765398060601
+    ]
+  },
+  "metrics_by_mode": {
+    "both": {
+      "mode": "both",
+      "participant_count": 10,
+      "eye_level_record_count": 20,
+      "od_records": 10,
+      "os_records": 10,
+      "out_of_scope_records_excluded_from_classification": 0,
+      "out_of_scope_exclusion_rule": "actual_sphere >= +0.50 D OR predicted_sphere >= +0.50 D",
+      "records_used_for_classification": 20,
+      "classification": {
+        "n_eye_level_records": 20,
+        "confusion_matrix_positive_class_myopia": {
+          "TP": 11,
+          "FP": 1,
+          "TN": 8,
+          "FN": 0
+        },
+        "support_myopia": 11,
+        "support_normal": 9,
+        "accuracy": 0.95,
+        "sensitivity": 1.0,
+        "specificity": 0.8888888888888888,
+        "precision": 0.9166666666666666,
+        "f1": 0.9565217391304348
+      },
+      "regression_all_paired_records": {
+        "n_paired_records": 20,
+        "mae_d": 0.773801167437576,
+        "rmse_d": 1.1502263033711606,
+        "mean_error_d_predicted_minus_actual": 0.30952232873382224,
+        "max_abs_error_d": 2.906897683916468
+      },
+      "regression_in_scope_records": {
+        "n_paired_records": 20,
+        "mae_d": 0.773801167437576,
+        "rmse_d": 1.1502263033711606,
+        "mean_error_d_predicted_minus_actual": 0.30952232873382224,
+        "max_abs_error_d": 2.906897683916468
+      },
+      "actual_label_distribution": {
+        "myopia": 11,
+        "normal": 9
+      },
+      "predicted_label_distribution": {
+        "myopia": 12,
+        "normal": 8
+      }
+    },
+    "right_only": {
+      "mode": "right_only",
+      "participant_count": 10,
+      "eye_level_record_count": 10,
+      "od_records": 10,
+      "os_records": 0,
+      "out_of_scope_records_excluded_from_classification": 0,
+      "out_of_scope_exclusion_rule": "actual_sphere >= +0.50 D OR predicted_sphere >= +0.50 D",
+      "records_used_for_classification": 10,
+      "classification": {
+        "n_eye_level_records": 10,
+        "confusion_matrix_positive_class_myopia": {
+          "TP": 6,
+          "FP": 2,
+          "TN": 2,
+          "FN": 0
+        },
+        "support_myopia": 6,
+        "support_normal": 4,
+        "accuracy": 0.8,
+        "sensitivity": 1.0,
+        "specificity": 0.5,
+        "precision": 0.75,
+        "f1": 0.8571428571428571
+      },
+      "regression_all_paired_records": {
+        "n_paired_records": 10,
+        "mae_d": 1.1008207751469956,
+        "rmse_d": 1.622933071053051,
+        "mean_error_d_predicted_minus_actual": 0.5625388449910236,
+        "max_abs_error_d": 3.831642670936935
+      },
+      "regression_in_scope_records": {
+        "n_paired_records": 10,
+        "mae_d": 1.1008207751469956,
+        "rmse_d": 1.622933071053051,
+        "mean_error_d_predicted_minus_actual": 0.5625388449910236,
+        "max_abs_error_d": 3.831642670936935
+      },
+      "actual_label_distribution": {
+        "myopia": 6,
+        "normal": 4
+      },
+      "predicted_label_distribution": {
+        "myopia": 8,
+        "normal": 2
+      }
+    },
+    "left_only": {
+      "mode": "left_only",
+      "participant_count": 10,
+      "eye_level_record_count": 10,
+      "od_records": 0,
+      "os_records": 10,
+      "out_of_scope_records_excluded_from_classification": 0,
+      "out_of_scope_exclusion_rule": "actual_sphere >= +0.50 D OR predicted_sphere >= +0.50 D",
+      "records_used_for_classification": 10,
+      "classification": {
+        "n_eye_level_records": 10,
+        "confusion_matrix_positive_class_myopia": {
+          "TP": 5,
+          "FP": 3,
+          "TN": 2,
+          "FN": 0
+        },
+        "support_myopia": 5,
+        "support_normal": 5,
+        "accuracy": 0.7,
+        "sensitivity": 1.0,
+        "specificity": 0.4,
+        "precision": 0.625,
+        "f1": 0.7692307692307693
+      },
+      "regression_all_paired_records": {
+        "n_paired_records": 10,
+        "mae_d": 1.0808450567474763,
+        "rmse_d": 1.4784666498066956,
+        "mean_error_d_predicted_minus_actual": 0.41222555757132967,
+        "max_abs_error_d": 3.778445805287033
+      },
+      "regression_in_scope_records": {
+        "n_paired_records": 10,
+        "mae_d": 1.0808450567474763,
+        "rmse_d": 1.4784666498066956,
+        "mean_error_d_predicted_minus_actual": 0.41222555757132967,
+        "max_abs_error_d": 3.778445805287033
+      },
+      "actual_label_distribution": {
+        "normal": 5,
+        "myopia": 5
+      },
+      "predicted_label_distribution": {
+        "myopia": 8,
+        "normal": 2
+      }
+    }
+  },
+  "metrics_both_mode_canonical_eye_level_view": {
+    "mode": "both_canonical",
+    "participant_count": 10,
+    "eye_level_record_count": 20,
+    "od_records": 10,
+    "os_records": 10,
+    "out_of_scope_records_excluded_from_classification": 0,
+    "out_of_scope_exclusion_rule": "actual_sphere >= +0.50 D OR predicted_sphere >= +0.50 D",
+    "records_used_for_classification": 20,
+    "classification": {
+      "n_eye_level_records": 20,
+      "confusion_matrix_positive_class_myopia": {
+        "TP": 11,
+        "FP": 1,
+        "TN": 8,
+        "FN": 0
+      },
+      "support_myopia": 11,
+      "support_normal": 9,
+      "accuracy": 0.95,
+      "sensitivity": 1.0,
+      "specificity": 0.8888888888888888,
+      "precision": 0.9166666666666666,
+      "f1": 0.9565217391304348
+    },
+    "regression_all_paired_records": {
+      "n_paired_records": 20,
+      "mae_d": 0.773801167437576,
+      "rmse_d": 1.1502263033711606,
+      "mean_error_d_predicted_minus_actual": 0.30952232873382224,
+      "max_abs_error_d": 2.906897683916468
+    },
+    "regression_in_scope_records": {
+      "n_paired_records": 20,
+      "mae_d": 0.773801167437576,
+      "rmse_d": 1.1502263033711606,
+      "mean_error_d_predicted_minus_actual": 0.30952232873382224,
+      "max_abs_error_d": 2.906897683916468
+    },
+    "actual_label_distribution": {
+      "myopia": 11,
+      "normal": 9
+    },
+    "predicted_label_distribution": {
+      "myopia": 12,
+      "normal": 8
+    }
+  },
+  "participation_vs_record_count_note": "Participant counts and eye-level record counts are reported separately. Each participant contributes 2 eye-level records in mode=both, 1 in right_only (OD) and 1 in left_only (OS). Participants are counted once; eyes are never counted as participants.",
+  "known_source_discrepancies_preserved": [
+    {
+      "id": "D-01",
+      "description": "Stored true_label in model_prediction_regression_tests.xlsx disagrees with the frozen per-eye -0.50 D rule for participant 87 (OD): stored=normal, frozen rule=myopia (actual sphere -0.50 D). Source assigns true_label from a participant-set selection (_audit_run.py lines 68-70), not per eye.",
+      "affected_records": [
+        "T2-014",
+        "T2-015"
+      ],
+      "affected_row_count": 2,
+      "resolution": "PRESERVED, NOT RESOLVED. Metrics in this file use the frozen per-eye -0.50 D rule."
+    },
+    {
+      "id": "D-02",
+      "description": "eye_level_dataset.csv label column disagrees with the frozen -0.50 D cutoff for 21 of 291 eye rows (12 participants), all with measured sphere > -0.50 D yet labelled myopia.",
+      "affected_participants": [
+        16,
+        49,
+        87,
+        248,
+        249,
+        263,
+        305,
+        311,
+        372,
+        379,
+        380,
+        390
+      ],
+      "affected_rows": [
+        {
+          "participant_id": 16,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 16,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 49,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 49,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 87,
+          "eye": "left",
+          "sphere": -0.35,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 248,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 248,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 249,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 249,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 263,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 305,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 305,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 311,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 372,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 372,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 379,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 379,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 380,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 380,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 390,
+          "eye": "right",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        },
+        {
+          "participant_id": 390,
+          "eye": "left",
+          "sphere": -0.25,
+          "label": "myopia",
+          "diagnosis": "myopia",
+          "cutoff_label": "normal"
+        }
+      ],
+      "resolution": "PRESERVED, NOT RESOLVED. No source file was modified."
+    },
+    {
+      "id": "D-03",
+      "description": "eye_level_dataset.csv diagnosis column disagrees with the frozen -0.50 D cutoff for 22 of 291 eye rows.",
+      "affected_row_count": 22,
+      "resolution": "PRESERVED, NOT RESOLVED."
+    },
+    {
+      "id": "D-04",
+      "description": "data/raw/real_participants.csv condition column is folder-derived: 11 participants with condition=myopia have a recorded sphere > -0.50 D on their first row; 0 condition=Normal participants have sphere <= -0.50 D.",
+      "resolution": "PRESERVED, NOT RESOLVED."
+    },
+    {
+      "id": "D-05",
+      "description": "README.md documents 311 raw rows / 300 processed rows / 148 participants and a confusion matrix of 39/1/0; the actual files hold 342 raw rows, 329 processed rows, 149 participants, and results/best_model_confusion_matrix.csv holds 45/0/2/22.",
+      "resolution": "PRESERVED, NOT RESOLVED."
+    }
+  ],
+  "limitations": [
+    "N=10 participants / 20 eyes is a regression fixture set, not a study cohort; metrics are indicative only.",
+    "The same 10 participants were drawn from the training/development dataset; this is not held-out external validation.",
+    "No confidence intervals are reported for such a small sample.",
+    "Confusion matrix is computed per mode from paired eye-level records under the frozen -0.50 D rule.",
+    "Metrics for genuine clinical deployment sessions are NOT FOUND and cannot be computed from available evidence."
+  ]
+}

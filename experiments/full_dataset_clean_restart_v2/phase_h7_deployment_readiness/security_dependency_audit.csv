@@ -1,0 +1,13 @@
+item,status,risk,notes
+Authentication,MISSING,High,No auth on staging/prod Flask endpoints observed
+HTTPS/TLS,MISSING,High,Waitress/Flask local HTTP; TLS termination not configured
+Input validation,PARTIAL,Medium,validation.py checks types/ranges; needs hardening/review before prod
+CORS,RISKY,Medium,H1/H4 evidence shows permissive CORS in app patterns; verify before prod
+CSRF,MISSING,Medium,No CSRF tokens observed for JSON POST API
+Debug mode,PASS_IF_OFF,High,Must ensure debug=False in deployment
+Secret management,UNKNOWN,Medium,No secret scan performed; env vars not audited
+Dependency pinning/CVEs,PARTIAL,Medium,requirements present; no CVE scan executed
+Model artifact integrity,PASS,Low,SHA-256 verified for UV2 artifacts; manifest present
+Logging/privacy,PARTIAL,Medium,No PHI/PII logging audit; research-use only
+Backup/rollback,MISSING_FORMAL,Medium,Archives exist; formal prod rollback procedure not defined
+Rate limiting/abuse,MISSING,Medium,No rate limiting observed

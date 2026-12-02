@@ -1,0 +1,126 @@
+metric_name,model_version,target,original_reported_value,independently_recalculated_value,sample_size,absolute_difference,verification_status,source_artifact,notes
+MAE_mean_fold,RandomForestRegressor,regression,0.9929686588194068,0.9929686588194068,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+RMSE_mean_fold,RandomForestRegressor,regression,1.7840177514603637,1.784017751460364,290,2.220446049250313e-16,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+R2_mean_fold,RandomForestRegressor,regression,0.1747968710660696,0.17479687106606964,290,5.551115123125783e-17,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MedianAE_mean_fold,RandomForestRegressor,regression,0.5387499999999983,0.5387499999999983,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.25D_mean_fold,RandomForestRegressor,regression,0.3867725640811555,0.38677256408115557,290,5.551115123125783e-17,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.50D_mean_fold,RandomForestRegressor,regression,0.5010311430241295,0.5010311430241295,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_1.00D_mean_fold,RandomForestRegressor,regression,0.6900288052099859,0.6900288052099859,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MAE_pooled_oof,RandomForestRegressor,regression,,0.9929263441196066,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF (not necessarily reported as same field)
+RMSE_pooled_oof,RandomForestRegressor,regression,,1.9396728213803929,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+R2_pooled_oof,RandomForestRegressor,regression,,0.18200817708321115,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+MAE_mean_fold,Ridge,regression,0.963300344706721,0.963300344706721,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+RMSE_mean_fold,Ridge,regression,1.4270044974346323,1.4270044974346328,290,4.440892098500626e-16,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+R2_mean_fold,Ridge,regression,0.5134024309049083,0.5134024309049083,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MedianAE_mean_fold,Ridge,regression,0.6616870435319703,0.6616870435319703,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.25D_mean_fold,Ridge,regression,0.3343095098939634,0.3343095098939634,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.50D_mean_fold,Ridge,regression,0.4680575269266093,0.4680575269266093,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_1.00D_mean_fold,Ridge,regression,0.6158971361776739,0.6158971361776739,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MAE_pooled_oof,Ridge,regression,,0.9610057341374182,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF (not necessarily reported as same field)
+RMSE_pooled_oof,Ridge,regression,,1.4492897959830295,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+R2_pooled_oof,Ridge,regression,,0.5433300129232019,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+MAE_mean_fold,UV1,regression,0.8454210685099277,0.8454210685099277,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+RMSE_mean_fold,UV1,regression,1.3371892166981771,1.3371892166981771,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+R2_mean_fold,UV1,regression,0.543583002446243,0.543583002446243,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MedianAE_mean_fold,UV1,regression,0.4541839303714088,0.4541839303714088,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.25D_mean_fold,UV1,regression,0.3802392084829256,0.3802392084829256,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.50D_mean_fold,UV1,regression,0.5142857142857142,0.5142857142857142,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_1.00D_mean_fold,UV1,regression,0.7136219420556065,0.7136219420556065,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MAE_pooled_oof,UV1,regression,,0.8455886892345696,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF (not necessarily reported as same field)
+RMSE_pooled_oof,UV1,regression,,1.3470627174229415,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+R2_pooled_oof,UV1,regression,,0.6054812631720727,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+MAE_mean_fold,UV2,regression,0.8488492921701786,0.8488492921701786,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+RMSE_mean_fold,UV2,regression,1.5191931888164871,1.5191931888164873,290,2.220446049250313e-16,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+R2_mean_fold,UV2,regression,0.318319377484009,0.3183193774840091,290,1.1102230246251565e-16,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MedianAE_mean_fold,UV2,regression,0.531728124462004,0.5317281244620041,290,1.1102230246251565e-16,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.25D_mean_fold,UV2,regression,0.3519078233280454,0.3519078233280454,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.50D_mean_fold,UV2,regression,0.5100338148117225,0.5100338148117225,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_1.00D_mean_fold,UV2,regression,0.7300200384069467,0.7300200384069467,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MAE_pooled_oof,UV2,regression,,0.8478587155516677,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF (not necessarily reported as same field)
+RMSE_pooled_oof,UV2,regression,,1.5824664992480266,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+R2_pooled_oof,UV2,regression,,0.45554617807346687,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+MAE_mean_fold,XGBRegressor,regression,1.1047553264746082,1.1047553264746082,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+RMSE_mean_fold,XGBRegressor,regression,2.458793836639633,2.4587938366396327,290,4.440892098500626e-16,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+R2_mean_fold,XGBRegressor,regression,-1.6599300728601305,-1.6599300728601303,290,2.220446049250313e-16,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MedianAE_mean_fold,XGBRegressor,regression,0.6475476041436196,0.6475476041436194,290,1.1102230246251565e-16,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.25D_mean_fold,XGBRegressor,regression,0.3139058194873507,0.31390581948735075,290,5.551115123125783e-17,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_0.50D_mean_fold,XGBRegressor,regression,0.4480170326459046,0.44801703264590464,290,5.551115123125783e-17,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+within_1.00D_mean_fold,XGBRegressor,regression,0.6538991400183685,0.6538991400183685,290,0.0,MATCH,regression_metrics.csv; predictions/oof_prediction_records.csv,
+MAE_pooled_oof,XGBRegressor,regression,,1.1041983414356245,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF (not necessarily reported as same field)
+RMSE_pooled_oof,XGBRegressor,regression,,2.8789221787885046,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+R2_pooled_oof,XGBRegressor,regression,,-0.8019878240019633,290,,UNVERIFIED,regression_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+Accuracy_mean_fold,LogisticRegression,classification,0.869232696000668,0.869232696000668,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Sensitivity_mean_fold,LogisticRegression,classification,0.8450751879699249,0.8450751879699249,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Specificity_mean_fold,LogisticRegression,classification,0.9142857142857144,0.9142857142857144,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Precision_mean_fold,LogisticRegression,classification,0.9472081637786222,0.9472081637786222,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+F1_mean_fold,LogisticRegression,classification,0.8899430394167236,0.8899430394167236,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+ROC_AUC_mean_fold,LogisticRegression,classification,0.9578696741854636,0.9578696741854638,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+PR_AUC_mean_fold,LogisticRegression,classification,0.9702357596402924,0.9702357596402924,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Brier_mean_fold,LogisticRegression,classification,0.0968149610726995,0.09681496107269957,290,6.938893903907228e-17,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Accuracy_pooled_oof,LogisticRegression,classification,,0.8689655172413793,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+F1_pooled_oof,LogisticRegression,classification,,0.8920454545454546,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+ROC_AUC_pooled_oof,LogisticRegression,classification,,0.9522849462365591,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+Accuracy_mean_fold,RandomForestClassifier,classification,0.907046839776238,0.9070468397762379,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Sensitivity_mean_fold,RandomForestClassifier,classification,0.920563909774436,0.9205639097744361,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Specificity_mean_fold,RandomForestClassifier,classification,0.8842355889724309,0.8842355889724309,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Precision_mean_fold,RandomForestClassifier,classification,0.9385565456016892,0.9385565456016893,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+F1_mean_fold,RandomForestClassifier,classification,0.9272382039219524,0.9272382039219524,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+ROC_AUC_mean_fold,RandomForestClassifier,classification,0.9600375939849624,0.9600375939849624,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+PR_AUC_mean_fold,RandomForestClassifier,classification,0.9764938644238434,0.9764938644238434,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Brier_mean_fold,RandomForestClassifier,classification,0.0712213709870983,0.0712213709870984,290,9.71445146547012e-17,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Accuracy_pooled_oof,RandomForestClassifier,classification,,0.906896551724138,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+F1_pooled_oof,RandomForestClassifier,classification,,0.926829268292683,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+ROC_AUC_pooled_oof,RandomForestClassifier,classification,,0.9591087675765094,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+Accuracy_mean_fold,UV1,classification,0.7969817149536611,0.7969817149536611,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Sensitivity_mean_fold,UV1,classification,0.7071052631578948,0.7071052631578948,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Specificity_mean_fold,UV1,classification,0.9604761904761904,0.9604761904761905,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Precision_mean_fold,UV1,classification,0.9721198156682028,0.9721198156682028,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+F1_mean_fold,UV1,classification,0.8143139599969397,0.8143139599969397,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+ROC_AUC_mean_fold,UV1,classification,0.9160955961331902,0.91609559613319,290,2.220446049250313e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+PR_AUC_mean_fold,UV1,classification,0.9536835726197784,0.9536835726197783,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Brier_mean_fold,UV1,classification,0.1391976937916454,0.13919769379164548,290,8.326672684688674e-17,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Accuracy_pooled_oof,UV1,classification,,0.7965517241379311,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+F1_pooled_oof,UV1,classification,,0.8161993769470405,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+ROC_AUC_pooled_oof,UV1,classification,,0.9156844499586435,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+Accuracy_mean_fold,UV2,classification,0.7833576855639977,0.7833576855639977,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Sensitivity_mean_fold,UV2,classification,0.6847744360902256,0.6847744360902256,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Specificity_mean_fold,UV2,classification,0.9604761904761904,0.9604761904761905,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Precision_mean_fold,UV2,classification,0.971111111111111,0.971111111111111,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+F1_mean_fold,UV2,classification,0.8008072753371843,0.8008072753371843,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+ROC_AUC_mean_fold,UV2,classification,0.9321177944862156,0.9321177944862156,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+PR_AUC_mean_fold,UV2,classification,0.9577425580293892,0.9577425580293895,290,2.220446049250313e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Brier_mean_fold,UV2,classification,0.138195429050197,0.13819542905019702,290,2.7755575615628914e-17,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Accuracy_pooled_oof,UV2,classification,,0.7827586206896552,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+F1_pooled_oof,UV2,classification,,0.8012618296529969,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+ROC_AUC_pooled_oof,UV2,classification,,0.9270574855252275,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+Accuracy_mean_fold,XGBClassifier,classification,0.9069883944226436,0.9069883944226435,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Sensitivity_mean_fold,XGBClassifier,classification,0.920563909774436,0.920563909774436,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Specificity_mean_fold,XGBClassifier,classification,0.8847619047619046,0.8847619047619046,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Precision_mean_fold,XGBClassifier,classification,0.9365177228878808,0.9365177228878807,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+F1_mean_fold,XGBClassifier,classification,0.9271250667288092,0.9271250667288091,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+ROC_AUC_mean_fold,XGBClassifier,classification,0.9542946652345148,0.9542946652345148,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+PR_AUC_mean_fold,XGBClassifier,classification,0.9709758348572743,0.9709758348572743,290,0.0,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Brier_mean_fold,XGBClassifier,classification,0.0784945542795774,0.07849455427957751,290,1.1102230246251565e-16,MATCH,classification_metrics.csv; predictions/oof_prediction_records.csv,
+Accuracy_pooled_oof,XGBClassifier,classification,,0.906896551724138,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+F1_pooled_oof,XGBClassifier,classification,,0.926829268292683,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+ROC_AUC_pooled_oof,XGBClassifier,classification,,0.9473738626964433,290,,UNVERIFIED,classification_metrics.csv; predictions/oof_prediction_records.csv,Pooled OOF
+err_accuracy,LogisticRegression,classification,0.8689655172413793,0.8689655172413793,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_f1,LogisticRegression,classification,0.8920454545454546,0.8920454545454547,290,1.1102230246251565e-16,MATCH,diagnostics/prediction_error_analysis.csv,
+err_accuracy,RandomForestClassifier,classification,0.906896551724138,0.906896551724138,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_f1,RandomForestClassifier,classification,0.926829268292683,0.9268292682926829,290,1.1102230246251565e-16,MATCH,diagnostics/prediction_error_analysis.csv,
+err_accuracy,UV1,classification,0.7965517241379311,0.7965517241379311,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_f1,UV1,classification,0.8161993769470405,0.8161993769470405,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_accuracy,UV2,classification,0.7827586206896552,0.7827586206896552,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_f1,UV2,classification,0.8012618296529969,0.8012618296529969,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_accuracy,XGBClassifier,classification,0.906896551724138,0.906896551724138,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_f1,XGBClassifier,classification,0.926829268292683,0.9268292682926829,290,1.1102230246251565e-16,MATCH,diagnostics/prediction_error_analysis.csv,
+err_MAE,RandomForestRegressor,regression,0.9929263441196066,0.9929263441196066,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_RMSE,RandomForestRegressor,regression,1.9396728213803929,1.9396728213803929,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_MAE,Ridge,regression,0.9610057341374182,0.9610057341374182,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_RMSE,Ridge,regression,1.4492897959830295,1.4492897959830295,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_MAE,UV1,regression,0.8455886892345696,0.8455886892345696,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_RMSE,UV1,regression,1.3470627174229417,1.3470627174229415,290,2.220446049250313e-16,MATCH,diagnostics/prediction_error_analysis.csv,
+err_MAE,UV2,regression,0.8478587155516677,0.8478587155516677,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_RMSE,UV2,regression,1.5824664992480266,1.5824664992480266,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_MAE,XGBRegressor,regression,1.1041983414356245,1.1041983414356245,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,
+err_RMSE,XGBRegressor,regression,2.8789221787885046,2.8789221787885046,290,0.0,MATCH,diagnostics/prediction_error_analysis.csv,

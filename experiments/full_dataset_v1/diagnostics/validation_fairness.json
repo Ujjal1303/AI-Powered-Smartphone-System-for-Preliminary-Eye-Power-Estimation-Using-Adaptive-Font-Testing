@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-11-29T00:02:48",
+  "full_v1_regression": {
+    "n_records": 941,
+    "n_folds": 5,
+    "n_leakage_groups": 183,
+    "n_participant_ids": 429,
+    "n_measurement_groups": 349,
+    "fold_sizes": {
+      "0": 374,
+      "1": 142,
+      "2": 142,
+      "3": 142,
+      "4": 141
+    },
+    "largest_leakage_group_records": 374,
+    "largest_leakage_group_pids": 149,
+    "leakage_group_size_desc": {
+      "count": 187.0,
+      "mean": 5.122994652406417,
+      "std": 27.55563005944683,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 2.0,
+      "max": 374.0
+    }
+  },
+  "primary_phase3": {
+    "fold_distribution_file": "E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\results\\phase3_full_run1\\tables\\fold_distribution.csv",
+    "fold_distribution_rows": 5
+  }
+}

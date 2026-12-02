@@ -1,0 +1,45 @@
+index,checkpoint_style,working_style,checkpoint_text,working_text,status
+0,Heading 1,Heading 1,Chapter 1Introduction,Chapter 1Introduction,UNCHANGED
+1,Heading 2,Heading 2,1.1 Introduction,1.1 Introduction,UNCHANGED
+2,Normal,Normal,"Refractive error is an important and correctable contributor to visual impairment. Myopia, commonly described as short-sightedness, is characterised by distance vision being blurre","Refractive error is a major cause of avoidable visual impairment. Myopia, or short-sightedness, causes distant objects to appear blurred when uncorrected. VisionScreen is a browser",CHANGED
+3,Normal,Normal,"Vision screening can help identify people who may benefit from a professional eye examination. Conventional visual acuity charts are widely used to assess visual function, while re","Digital screening tools can improve accessibility for preliminary vision assessment, but browser-based acuity behaviour is not equivalent to comprehensive clinical refraction. This",CHANGED
+4,Normal,Normal,VisionScreen Myopia investigates a narrower question: whether response behaviour collected during a browser-based near- and far-distance task contains information that machine-lear,"The project evaluates whether structured behavioural responses, age, and eye-specific features can support spherical refractive power estimation and myopia screening under leakage-",CHANGED
+5,Normal,Normal,"The project is a research-stage screening prototype. It does not perform a comprehensive eye examination, measure cylinder power or axis, identify structural eye disease, or replac","Mandatory scientific disclosures are preserved throughout: 958 original raw files (not 958 independent participants), 941 regression-eligible records, 933 classification-eligible r",CHANGED
+6,Heading 2,Heading 2,1.2 Motivation,1.2 Motivation,UNCHANGED
+7,Normal,Normal,"A browser-based task has practical advantages: it can run on commonly available devices, collect structured behavioural measurements and export records for analysis. A machine-lear","Conventional refraction requires clinical equipment and trained personnel. A browser-based screening workflow may improve accessibility for preliminary screening, especially where ",CHANGED
+8,Normal,Normal,"The project was motivated by the need to design and evaluate an integrated pipeline rather than a standalone classifier. The work therefore includes data traceability, participant-","The motivation for this clean-restart phase was to use the complete eligible dataset with manifest-verified no-undersampling, leakage controls, and independent audit. The research ",CHANGED
+9,Heading 2,Heading 2,1.3 Objectives,1.3 Objectives,UNCHANGED
+10,List Bullet,List Bullet,Develop a browser-based monocular near/far visual-response collection workflow.,Prepare and audit the complete raw dataset (958 files) with traceable eligibility and quality rules.,CHANGED
+11,List Bullet,List Bullet,"Construct an eye-level dataset while preserving participant ID, OD/OS identity and eye-specific sphere labels.","Build leakage-safe supervised regression and classification populations (941 regression-eligible, 933 classification-eligible; 17 missing/unparseable supervised targets retained wi",CHANGED
+12,List Bullet,List Bullet,"Derive a compact set of near-, far-, temporal- and age-related predictors.","Evaluate UV1, UV2, and baseline models using PRIMARY-anchored five-fold common-test validation.",CHANGED
+13,List Bullet,List Bullet,Compare conventional regression and classification baselines with UV1 and UV2 hybrid models.,Report audited performance with mandatory limitations and no clinical-diagnosis claims.,CHANGED
+14,List Bullet,List Bullet,Use nested participant-grouped validation to reduce leakage between fellow eyes.,"Preserve reproducibility artifacts, manifests, OOF predictions, and audit trails.",CHANGED
+15,List Bullet,List Bullet,"Audit prediction alignment, duplicate records, fold metrics, statistical comparisons and figure provenance.",Compare expanded models against PRIMARY on identical common-test observations and avoid over-interpreting small or mixed differences.,CHANGED
+16,List Bullet,List Bullet,Investigate deployment feasibility while preserving the research-only status of the system.,"Maintain research-only status: no external clinical validation, no disease diagnosis, and no cylinder/astigmatism estimation.",CHANGED
+17,Table Caption,Table Caption,Table 1.1. Project objectives and measurable outputs.,Table 1.1. Project objectives and measurable outputs.,UNCHANGED
+18,Normal,Normal,Objective,Objective,UNCHANGED
+19,Normal,Normal,Measurable output,Measurable output,UNCHANGED
+20,Normal,Normal,,,UNCHANGED
+21,Normal,Normal,Data preparation,Data preparation,UNCHANGED
+22,Normal,Normal,291 eye records from 149 participants in the final Phase 3 cohort,291 eye records from 149 participants in the final Phase 3 cohort,UNCHANGED
+23,Normal,Normal,,,UNCHANGED
+24,Normal,Normal,Model evaluation,Model evaluation,UNCHANGED
+25,Normal,Normal,Five outer folds; seven model families; separate regression and classification tasks,Five outer folds; seven model families; separate regression and classification tasks,UNCHANGED
+26,Normal,Normal,,,UNCHANGED
+27,Normal,Normal,Leakage control,Leakage control,UNCHANGED
+28,Normal,Normal,Participant-level fold assignment; both eyes held within the same outer fold,Participant-level fold assignment; both eyes held within the same outer fold,UNCHANGED
+29,Normal,Normal,,,UNCHANGED
+30,Normal,Normal,Evidence audit,Evidence audit,UNCHANGED
+31,Normal,Normal,"4,074 OOF rows and Phase 4/4.1 integrity/statistical reports","4,074 OOF rows and Phase 4/4.1 integrity/statistical reports",UNCHANGED
+32,Normal,Normal,,,UNCHANGED
+33,Normal,Normal,Software feasibility,Software feasibility,UNCHANGED
+34,Normal,Normal,"HTTP, browser and local Waitress verification reported in Phases 6–8","HTTP, browser and local Waitress verification reported in Phases 6–8",UNCHANGED
+35,Normal,Normal,,,UNCHANGED
+36,Normal,Normal,,,UNCHANGED
+37,Heading 2,Heading 2,1.4 Methodology,1.4 Methodology,UNCHANGED
+38,Normal,Normal,"The research process consisted of raw-data acquisition, identity and eye-level reconciliation, duplicate-content analysis, feature construction, target definition, model training, ","The methodology follows a traceable raw-to-model pipeline: raw CSV inventory, parsing/eligibility checks, leakage-safe grouped validation, model training, OOF prediction generation",CHANGED
+39,Heading 2,Heading 2,1.5 Project Outcome,1.5 Project Outcome,UNCHANGED
+40,Normal,Normal,"The project produced an eye-level research dataset, a frozen nested-validation protocol, conventional baseline models, UV1 and UV2 hybrid architectures, out-of-fold predictions, au",The Phase D clean restart produced audited model comparisons under no-undersampling and leakage controls. Phase F independent audit verified frozen checkpoints and recalculated met,CHANGED
+41,Heading 2,Heading 2,1.6 Organization of the Report,1.6 Organization of the Report,UNCHANGED
+42,Normal,Normal,"Chapter 1 introduces the research problem and objectives. Chapter 2 reviews relevant ophthalmic screening and machine-learning literature. Chapter 3 describes the system design, da","Chapter 1 introduces the research problem, objectives, scope, and disclosures. Chapter 2 reviews relevant literature. Chapter 3 describes dataset, preprocessing, UV1/UV2, validatio",CHANGED
+43,Normal,Normal,,,UNCHANGED

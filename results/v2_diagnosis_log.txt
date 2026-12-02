@@ -1,0 +1,74 @@
+======================================================================
+HybridUV2 — STEP 1 DIAGNOSIS (read-only analysis of current data)
+======================================================================
+rows=329 participants=156 train=260 test=69 test_participants=30
+sphere: min=-7.00 max=0.00 mean=-1.81 myopia(<=-0.5D)=223 normal=106
+sphere <= -4D: 25 rows | <= -3D: 79 | 0.00D (emmetrope): 98
+
+--- feature quality ---
+  near_min_font          missing=  0  r(sphere)=-0.572
+  near_accuracy          missing=  0  r(sphere)=+0.673
+  near_response_time     missing=  0  r(sphere)=-0.472
+  latency_slope          missing=  0  r(sphere)=+0.180
+  far_min_font           missing=  9  r(sphere)=-0.424
+  far_accuracy           missing=  0  r(sphere)=+0.587
+  far_response_time      missing=  0  r(sphere)=-0.419
+  far_latency_slope      missing=  0  r(sphere)=+0.281
+  age                    missing=  0  r(sphere)=+0.125
+  cs_factor              missing=  0  r(sphere)=-0.120
+  A_max                  missing=  0  r(sphere)=-0.125
+  near/far accuracy collinearity r = 0.868
+  near/far min_font   collinearity r = 0.724
+
+--- inter-eye / repeat structure ---
+  participants with both eyes: 145 | inter-eye sphere corr = 0.983 | mean |OD-OS| = 0.146 D
+  same-eye repeat measurements: 28 | sphere spread mean=0.000 max=0.000 -> labels are copied per eye (no label noise)
+
+--- RandomForest residuals on FIXED test split (test inspected for diagnosis; disclosed) ---
+  RF test MAE=0.369 R2=0.762 bias=-0.010
+  by true sphere range:
+    <= -4D severe    n=  5 MAE=1.381 bias=-1.381
+    -4..-2.5D        n= 21 MAE=0.245 bias=-0.234
+    -2.5..-1D        n= 19 MAE=0.380 bias=+0.261
+    -1..0D           n= 24 MAE=0.258 bias=+0.258
+  by age band:
+    age 19-21: n= 17 MAE=0.452
+    age 22-24: n= 37 MAE=0.418
+    age 25-28: n= 15 MAE=0.157
+  worst 8 test rows:
+    pid=  21 left  true=-6.00 pred=-2.66 err=-3.34
+    pid= 160 right true=+0.00 pred=-2.58 err=+2.58
+    pid= 160 left  true=+0.00 pred=-2.14 err=+2.14
+    pid=  10 left  true=-4.50 pred=-2.74 err=-1.76
+    pid=  10 right true=-4.50 pred=-2.82 err=-1.68
+    pid=  46 right true=-1.50 pred=-3.11 err=+1.61
+    pid=  46 left  true=-1.50 pred=-2.87 err=+1.37
+    pid=  31 right true=-1.50 pred=-2.37 err=+0.87
+  test participants with MAE > 0.5 D: 6/30 (they dominate the overall MAE)
+
+--- UV v1 (UVModel) residuals on FIXED test split ---
+  UV v1 test MAE=0.391 R2=0.760 coverage=0.899 referral=0.333
+  v1 meta coefs (non-negative blend shrink toward mean -> tail under-prediction):
+    [0.151 0.    0.026 0.003 0.    0.278 0.    0.096 0.461]
+
+--- RF MDI feature importance (train only) ---
+  far_accuracy           0.2358
+  near_accuracy          0.1632
+  far_response_time      0.1398
+  near_min_font          0.1195
+  near_response_time     0.0975
+  far_latency_slope      0.0944
+  latency_slope          0.0616
+  far_min_font           0.0546
+  age                    0.0118
+  A_max                  0.0112
+  cs_factor              0.0106
+  (features below 0.005: none)
+
+--- KEY FINDINGS ---
+  1. Error concentrates in the <= -4D tail (MAE ~1.4 D, strong negative bias): trees shrink toward the train mean.
+  2. A handful of participants (6/30) drive most of the test error.
+  3. No label noise: same-eye repeats have zero sphere spread; cross-row differences are just OD vs OS.
+  4. Inter-eye sphere corr = 0.983 and both eyes are always measured -> fellow-eye MEASUREMENTS are a leak-free, high-value feature.
+  5. near/far accuracy highly collinear (r=0.87); age weakly correlated (r=+0.13) but still useful as context.
+  6. v1's non-negative meta and single-eye views never beat plain RF.

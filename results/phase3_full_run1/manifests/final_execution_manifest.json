@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-11-28T04:06:10.970411",
+  "run": "phase3_full_run1",
+  "status": "COMPLETED",
+  "seed": 42,
+  "myopia_cutoff": -0.5,
+  "dataset": {
+    "name": "MAX_VALID_INDEPENDENT",
+    "participants": 149,
+    "eyes": 291,
+    "myopia_m050": 190,
+    "normal_m050": 101
+  },
+  "protocol": {
+    "outer_cv": "StratifiedGroupKFold n_splits=5 shuffle=True random_state=42 group=participant_id stratify=participant_label_m050",
+    "inner_cv": "same within outer-train only",
+    "frozen_folds": "results/phase2/fold_assignment.csv"
+  },
+  "checks": {
+    "prediction_rows": 4074,
+    "expected_rows": 4074,
+    "duplicates": 0,
+    "fold_mismatch": 0,
+    "participant_overlap_folds": [],
+    "artifact_all_exist": true,
+    "artifact_all_fresh_ok": true,
+    "artifact_all_equiv_1e8": true
+  },
+  "artifacts": {
+    "verification_csv": "results/phase3_full_run1/manifests/artifact_verification.csv"
+  },
+  "outputs": {
+    "predictions": "results/phase3_full_run1/predictions/outer_test_predictions_all.csv",
+    "metrics": "results/phase3_full_run1/metrics/",
+    "tables": "results/phase3_full_run1/tables/",
+    "figures": "results/phase3_full_run1/figures/",
+    "reports": "results/phase3_full_run1/reports/"
+  }
+}

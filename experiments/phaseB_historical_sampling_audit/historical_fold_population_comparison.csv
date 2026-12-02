@@ -1,0 +1,86 @@
+experiment,task,arm,fold,n_train,n_test,train_pids,test_pids,notes
+Phase 3,both,PRIMARY,1,233,58,119,30,Participant-grouped outer fold
+Phase 3,both,PRIMARY,2,232,59,119,30,Participant-grouped outer fold
+Phase 3,both,PRIMARY,3,233,58,119,30,Participant-grouped outer fold
+Phase 3,both,PRIMARY,4,232,59,119,30,Participant-grouped outer fold
+Phase 3,both,PRIMARY,5,234,57,120,29,Participant-grouped outer fold
+Full Dataset V1,regression,full_eligible_leakage_group_CV,0,567,374,280,149,Unbalanced by giant leakage component
+Full Dataset V1,regression,full_eligible_leakage_group_CV,1,799,142,359,70,Unbalanced by giant leakage component
+Full Dataset V1,regression,full_eligible_leakage_group_CV,2,799,142,358,71,Unbalanced by giant leakage component
+Full Dataset V1,regression,full_eligible_leakage_group_CV,3,799,142,358,71,Unbalanced by giant leakage component
+Full Dataset V1,regression,full_eligible_leakage_group_CV,4,800,141,361,68,Unbalanced by giant leakage component
+Full Dataset V1,classification,full_eligible_leakage_group_CV,0,559,374,276,149,Unbalanced by giant leakage component
+Full Dataset V1,classification,full_eligible_leakage_group_CV,1,793,140,355,70,Unbalanced by giant leakage component
+Full Dataset V1,classification,full_eligible_leakage_group_CV,2,793,140,357,68,Unbalanced by giant leakage component
+Full Dataset V1,classification,full_eligible_leakage_group_CV,3,793,140,355,70,Unbalanced by giant leakage component
+Full Dataset V1,classification,full_eligible_leakage_group_CV,4,794,139,357,68,Unbalanced by giant leakage component
+Full Dataset V1.2,regression,A_PRIMARY:none,1,239,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,A_PRIMARY:none,1,239,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,B_EXPANDED:none,1,882,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,B_EXPANDED:none,1,874,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,C_CONFLICT_CONTROLLED:none,1,645,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,C_CONFLICT_CONTROLLED:none,1,659,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:none,1,882,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:none,1,874,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:same_id_dup,1,882,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:same_id_dup,1,874,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:inv_group,1,882,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:inv_group,1,874,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:combined,1,882,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:combined,1,874,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,A_PRIMARY:none,2,238,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,A_PRIMARY:none,2,238,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,B_EXPANDED:none,2,881,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,B_EXPANDED:none,2,873,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,C_CONFLICT_CONTROLLED:none,2,646,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,C_CONFLICT_CONTROLLED:none,2,658,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:none,2,881,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:none,2,873,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:same_id_dup,2,881,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:same_id_dup,2,873,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:inv_group,2,881,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:inv_group,2,873,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:combined,2,881,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:combined,2,873,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,A_PRIMARY:none,3,238,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,A_PRIMARY:none,3,238,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,B_EXPANDED:none,3,881,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,B_EXPANDED:none,3,873,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,C_CONFLICT_CONTROLLED:none,3,644,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,C_CONFLICT_CONTROLLED:none,3,658,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:none,3,881,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:none,3,873,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:same_id_dup,3,881,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:same_id_dup,3,873,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:inv_group,3,881,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:inv_group,3,873,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:combined,3,881,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:combined,3,873,58,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,A_PRIMARY:none,4,236,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,A_PRIMARY:none,4,236,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,B_EXPANDED:none,4,879,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,B_EXPANDED:none,4,871,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,C_CONFLICT_CONTROLLED:none,4,642,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,C_CONFLICT_CONTROLLED:none,4,656,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:none,4,879,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:none,4,871,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:same_id_dup,4,879,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:same_id_dup,4,871,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:inv_group,4,879,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:inv_group,4,871,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:combined,4,879,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:combined,4,871,59,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,A_PRIMARY:none,5,241,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,A_PRIMARY:none,5,241,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,B_EXPANDED:none,5,884,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,B_EXPANDED:none,5,876,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,C_CONFLICT_CONTROLLED:none,5,649,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,C_CONFLICT_CONTROLLED:none,5,661,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:none,5,884,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:none,5,876,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:same_id_dup,5,884,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:same_id_dup,5,876,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:inv_group,5,884,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:inv_group,5,876,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,regression,D_WEIGHTED:combined,5,884,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored
+Full Dataset V1.2,classification,D_WEIGHTED:combined,5,876,56,NOT_RECORDED_IN_METRICS,NOT_RECORDED_IN_METRICS,Common-test PRIMARY-anchored

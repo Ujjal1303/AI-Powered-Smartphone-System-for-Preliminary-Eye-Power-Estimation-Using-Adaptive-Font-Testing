@@ -1,0 +1,97 @@
+{
+  "synthetic_fixture": true,
+  "note": "SYNTHETIC ONLY - NOT CLINICAL",
+  "output": {
+    "participant_id": "SYN001",
+    "cutoff_d": -0.5,
+    "n_eyes": 2,
+    "warnings": [
+      "CI/std not emitted for Phase D UV2 single-artifact ensemble in H4 staging; no fabrication.",
+      "CI/std not emitted for Phase D UV2 single-artifact ensemble in H4 staging; no fabrication."
+    ],
+    "disclaimer": "Research screening estimate only. Not a clinical diagnosis. Requires professional eye examination. Staging backend - not promoted.",
+    "results": [
+      {
+        "eye": "right",
+        "eye_label": "OD (Right)",
+        "sphere_d_mean": 0.6926170433912904,
+        "sphere_d_std": null,
+        "confidence_interval_d": null,
+        "classification": {
+          "primary_model": "PhaseD_UV2_5fold_H3.2",
+          "p_myopia_mean": 0.12146381553646357,
+          "p_myopia_std": null,
+          "label_by_probability": "Normal",
+          "label_by_sphere_cutoff": "Normal",
+          "cutoff_d": -0.5,
+          "threshold": 0.5
+        },
+        "secondary_classification": null,
+        "regression": {
+          "primary_model": "PhaseD_UV2_5fold_H3.2",
+          "sphere_d_mean": 0.6926170433912904,
+          "sphere_d_std": null,
+          "config_heterogeneity_disclosed": false
+        },
+        "model_details": {
+          "reg_models": [
+            "fold1_reg_UV2",
+            "fold2_reg_UV2",
+            "fold3_reg_UV2",
+            "fold4_reg_UV2",
+            "fold5_reg_UV2"
+          ],
+          "cls_models": [
+            "fold1_cls_UV2",
+            "fold2_cls_UV2",
+            "fold3_cls_UV2",
+            "fold4_cls_UV2",
+            "fold5_cls_UV2"
+          ]
+        }
+      },
+      {
+        "eye": "left",
+        "eye_label": "OS (Left)",
+        "sphere_d_mean": 0.5879224318069939,
+        "sphere_d_std": null,
+        "confidence_interval_d": null,
+        "classification": {
+          "primary_model": "PhaseD_UV2_5fold_H3.2",
+          "p_myopia_mean": 0.14106601848157024,
+          "p_myopia_std": null,
+          "label_by_probability": "Normal",
+          "label_by_sphere_cutoff": "Normal",
+          "cutoff_d": -0.5,
+          "threshold": 0.5
+        },
+        "secondary_classification": null,
+        "regression": {
+          "primary_model": "PhaseD_UV2_5fold_H3.2",
+          "sphere_d_mean": 0.5879224318069939,
+          "sphere_d_std": null,
+          "config_heterogeneity_disclosed": false
+        },
+        "model_details": {
+          "reg_models": [
+            "fold1_reg_UV2",
+            "fold2_reg_UV2",
+            "fold3_reg_UV2",
+            "fold4_reg_UV2",
+            "fold5_reg_UV2"
+          ],
+          "cls_models": [
+            "fold1_cls_UV2",
+            "fold2_cls_UV2",
+            "fold3_cls_UV2",
+            "fold4_cls_UV2",
+            "fold5_cls_UV2"
+          ]
+        }
+      }
+    ],
+    "model_backend": "phaseD_uv2_h32",
+    "staging": true,
+    "model_version": "phaseD_uv2_h32_5fold"
+  }
+}

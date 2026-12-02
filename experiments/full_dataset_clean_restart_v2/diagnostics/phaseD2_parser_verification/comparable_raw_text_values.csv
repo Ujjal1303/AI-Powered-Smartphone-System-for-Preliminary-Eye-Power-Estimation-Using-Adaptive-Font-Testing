@@ -1,0 +1,6 @@
+tok,sphere_parsed,sphere_parse_action,diagnosis_mapped,source_folder,count
+- o.75,75.0,parsed_extract,myopia,myopia,1
+Normal,0.0,zero_text,normal,Normal,356
+Normal,0.0,zero_text,normal,myopia,46
+normal,0.0,zero_text,normal,Normal,15
+normal,0.0,zero_text,normal,myopia,2

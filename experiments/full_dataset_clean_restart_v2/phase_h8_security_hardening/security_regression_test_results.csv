@@ -1,0 +1,14 @@
+test,status,detail
+unauthorized_predict_rejected,PASS,401
+login_success,PASS,200
+csrf_protection_rejects_missing,PASS,403
+authenticated_predict_phase3,PASS,"{'status': 200, 'backend': 'phase3_existing'}"
+authenticated_predict_uv2_bilateral,PASS,"{'status': 200, 'backend': 'phaseD_uv2_h32'}"
+phase3_fallback_unilateral,PASS,phase3_existing_fallback
+invalid_nonfinite_rejected,PASS,400
+cors_origin_rejected,PASS,403
+rate_limit_enforced,PASS,"[200, 200, 429]"
+frozen_cutoff_minus_0_50,PASS,-0.5
+repeated_prediction_reproducibility,PASS,
+logout_success,PASS,
+post_logout_rejected,PASS,401

@@ -1,0 +1,6 @@
+case,status,detail
+valid_OD,PASS,-1.2160410927487277
+valid_OS,PASS,-1.2160410927487277
+missing_fellow_eye,PASS,MAPPING_NOT_VERIFIED
+missing_pid,PASS,SCHEMA_MISSING_COLUMN
+non_finite_base,PASS,SCHEMA_DTYPE_INVALID

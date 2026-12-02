@@ -1,0 +1,158 @@
+{
+  "protocol_version": "clean_restart_v2",
+  "random_seed": 42,
+  "primary_full_data_policy": {
+    "no_random_undersampling": true,
+    "no_majority_class_downsampling": true,
+    "no_row_deletion_for_balance": true,
+    "no_hidden_sample_limits": true,
+    "include_all_941_regression_eligible": true,
+    "include_all_933_classification_eligible": true,
+    "retain_17_missing_target_in_inventory": true,
+    "no_label_fabrication": true
+  },
+  "sampling_policy": {
+    "XGBoost": {
+      "subsample": 1.0,
+      "colsample_bytree": "documented_per_model (feature subsampling allowed; row subsampling disabled in primary)"
+    },
+    "RandomForest": {
+      "bootstrap": false,
+      "note": "primary no-row-subsampling config; sensitivity may compare bootstrap=True separately"
+    },
+    "Ridge/LogReg": "no row sampling",
+    "UV1/UV2": "preserve original architecture; document any internal sampling; primary uses no unauthorized row undersampling"
+  },
+  "models": {
+    "regression": [
+      {
+        "name": "Ridge",
+        "features": "feat__* 36 cols",
+        "params": {
+          "alpha": 1.0
+        },
+        "preprocess": [
+          "SimpleImputer(median)",
+          "StandardScaler"
+        ]
+      },
+      {
+        "name": "RandomForestRegressor",
+        "features": "feat__*",
+        "params": {
+          "n_estimators": 300,
+          "min_samples_leaf": 2,
+          "bootstrap": false,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      },
+      {
+        "name": "XGBRegressor",
+        "features": "feat__*",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "learning_rate": 0.05,
+          "subsample": 1.0,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0,
+          "random_state": 42
+        }
+      },
+      {
+        "name": "UV1",
+        "features": "UV base 11 + UV gaps",
+        "params": {
+          "random_state": 42,
+          "use_gate": false
+        },
+        "note": "preserve architecture; train-only imputation for NaNs"
+      },
+      {
+        "name": "UV2",
+        "features": "UV2 feature builder",
+        "params": {
+          "random_state": 42
+        },
+        "note": "preserve architecture"
+      }
+    ],
+    "classification": [
+      {
+        "name": "LogisticRegression",
+        "params": {
+          "max_iter": 2000,
+          "class_weight": "balanced",
+          "random_state": 42
+        }
+      },
+      {
+        "name": "RandomForestClassifier",
+        "params": {
+          "n_estimators": 400,
+          "min_samples_leaf": 2,
+          "bootstrap": false,
+          "class_weight": "balanced_subsample",
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      },
+      {
+        "name": "XGBClassifier",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "learning_rate": 0.05,
+          "subsample": 1.0,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0,
+          "random_state": 42,
+          "eval_metric": "logloss"
+        }
+      },
+      {
+        "name": "UV1",
+        "params": {
+          "random_state": 42
+        },
+        "note": "regression-trained, p_myopia head"
+      },
+      {
+        "name": "UV2",
+        "params": {
+          "random_state": 42
+        },
+        "note": "regression-trained, p_myopia head"
+      }
+    ]
+  },
+  "validation": {
+    "primary": "PRIMARY-anchored common-test on original Phase 3 outer folds (preserved); expanded training uses all eligible records not touching test leakage groups; giant component kept intact",
+    "secondary": "leakage-group/component-aware reporting; feasible GroupKFold only if balanced (not forced)",
+    "leakage_groups": "union of parsed_pid and measurement_group_id / measurement_hash connected components",
+    "no_split_connected_components": true
+  },
+  "metrics": {
+    "regression": [
+      "MAE",
+      "RMSE",
+      "R2",
+      "MedianAE",
+      "within_0.25D",
+      "within_0.50D",
+      "within_1.00D"
+    ],
+    "classification": [
+      "Accuracy",
+      "Sensitivity",
+      "Specificity",
+      "Precision",
+      "F1",
+      "ROC_AUC",
+      "PR_AUC",
+      "Brier",
+      "ConfusionMatrix"
+    ]
+  }
+}

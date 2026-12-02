@@ -1,0 +1,72 @@
+{
+  "audit": "Raw-to-Model Data Utilization Audit",
+  "generated_at": "2026-11-28T23:42:09",
+  "raw_source": {
+    "myopia_csv": 566,
+    "normal_csv": 392,
+    "total_raw_csv": 958
+  },
+  "inventory_rows": 958,
+  "disposition_counts": {
+    "AMBIGUOUS_DUPLICATE_QUARANTINE": 514,
+    "INCLUDED_IN_PRIMARY": 291,
+    "MISSING_OR_CONFLICTING_DIAGNOSIS": 60,
+    "EYE_ASSIGNMENT_CONFLICT": 48,
+    "OTHER_DOCUMENTED_REASON": 24,
+    "OUT_OF_SCOPE_REFRACTION": 8,
+    "CONFIRMED_DUPLICATE": 8,
+    "MISSING_REFERENCE_SPHERE": 4,
+    "MISSING_OR_INVALID_PARTICIPANT_ID": 1
+  },
+  "inventory_status_counts": {
+    "quarantined": 562,
+    "included_primary": 291,
+    "sensB_only": 60,
+    "excluded": 45
+  },
+  "processed_match_counts": {
+    "MATCHED": 809,
+    "NOT_MATCHED_TO_PROCESSED_DATASETS": 149
+  },
+  "final_modelling_status_counts": {
+    "SENSITIVITY": 454,
+    "PRIMARY+SENSITIVITY+SENSITIVITY_B": 291,
+    "EXCLUDED_FROM_MODEL_DATASETS": 149,
+    "SENSITIVITY_B": 64
+  },
+  "dataset_counts": {
+    "PRIMARY": {
+      "files_in_primary": 291,
+      "eye_rows": 291,
+      "participants": 149
+    },
+    "SENSITIVITY": {
+      "files_in_sensitivity": 745,
+      "eye_rows": 745,
+      "participants": 377
+    },
+    "SENSITIVITY_B": {
+      "files_in_sensitivity_b": 355,
+      "eye_rows": 355,
+      "participants": 181
+    },
+    "MAX_VALID_INDEPENDENT_recommended": {
+      "eye_rows": 291,
+      "participants": 149,
+      "basis": "Conservative: PRIMARY rows with can_safely_include_in_primary=yes per existing reconciliation; equals PRIMARY in this audit"
+    }
+  },
+  "recoverable_candidate_count": 113,
+  "constraints": {
+    "read_only": true,
+    "no_retraining": true,
+    "no_threshold_change": true,
+    "no_dataset_change": true,
+    "no_records_added_to_modelling": true,
+    "frozen_myopia_cutoff_D": -0.5
+  },
+  "evidence_gaps": [
+    "Genuine prospective clinical sessions NOT FOUND; clinical validation NOT COMPLETED",
+    "Exact -1.69 D / 97.5% case NOT FOUND"
+  ]
+}

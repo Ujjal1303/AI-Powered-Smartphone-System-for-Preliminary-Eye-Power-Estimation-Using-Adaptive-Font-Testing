@@ -1,0 +1,33 @@
+{
+  "rows": 4074,
+  "expected_rows": 4074,
+  "tasks_models": {
+    "cls": 7,
+    "reg": 7
+  },
+  "per_task_model_counts": {
+    "count": 14.0,
+    "mean": 291.0,
+    "std": 0.0,
+    "min": 291.0,
+    "25%": 291.0,
+    "50%": 291.0,
+    "75%": 291.0,
+    "max": 291.0
+  },
+  "duplicates": 0,
+  "fold_mismatch": 0,
+  "participant_overlap_by_fold": [],
+  "exists_metrics/metrics_by_fold_and_pooled.csv": true,
+  "exists_metrics/metrics_fold_mean_std.csv": true,
+  "exists_tables/participant_bootstrap_ci.csv": true,
+  "exists_tables/paired_uv1_vs_uv2.csv": true,
+  "exists_tables/final_regression_comparison.xlsx": true,
+  "exists_tables/final_classification_comparison.xlsx": true,
+  "exists_tables/statistical_comparison.xlsx": true,
+  "exists_tables/participant_error_analysis.xlsx": true,
+  "artifact_all_exist": true,
+  "artifact_all_fresh_ok": true,
+  "artifact_all_equiv": false,
+  "artifact_rows": 70
+}

@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-11-29T04:36:48",
+  "phase": "H3.1",
+  "promotion_decision": "NO_PROMOTION",
+  "uv2_repaired": true,
+  "summary": {
+    "total_rows": 2910,
+    "ok": 2782,
+    "rejected": 118,
+    "error": 0,
+    "skipped": 10
+  },
+  "notes": [
+    "UV2 runtime KeyError fixed in staging adapter by supplying participant_id/eye per uv_model_v2 contract; no model retraining.",
+    "PID320 OD remains unresolved and skipped.",
+    "No fabricated CI/std/fellow-eye features."
+  ]
+}

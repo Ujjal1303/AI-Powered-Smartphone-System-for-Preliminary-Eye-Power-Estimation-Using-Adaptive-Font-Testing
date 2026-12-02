@@ -1,0 +1,27 @@
+{
+  "phase": "H1",
+  "generated_at": "2026-11-29T02:56:54",
+  "audit_dir": "experiments\\full_dataset_clean_restart_v2\\phase_h1_readiness_audit",
+  "protected_roots": [
+    "integrated_app",
+    "experiments\\full_dataset_clean_restart_v2\\models",
+    "experiments\\full_dataset_clean_restart_v2\\predictions",
+    "experiments\\full_dataset_clean_restart_v2\\protocol"
+  ],
+  "baseline_files": 6619,
+  "after_files": 6619,
+  "changed_files": [],
+  "removed_files": [],
+  "unexpected_changes": [],
+  "no_protected_files_changed": true,
+  "deliverables": [
+    "PHASE_H1_HTML_INTEGRATION_READINESS_REPORT.md",
+    "PHASE_H1_INTEGRITY_REPORT.json",
+    "deployment_dependency_audit.csv",
+    "html_to_model_feature_mapping.csv",
+    "html_v3_architecture_inventory.csv",
+    "model_compatibility_matrix.csv",
+    "prediction_pipeline_gap_analysis.md",
+    "recommended_integration_strategy.json"
+  ]
+}

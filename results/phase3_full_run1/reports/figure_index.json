@@ -1,0 +1,135 @@
+[
+  {
+    "figure": "01_fold_participant_eye_distribution",
+    "png": "results\\phase3_full_run1\\figures\\01_fold_participant_eye_distribution.png",
+    "pdf": "results\\phase3_full_run1\\figures\\01_fold_participant_eye_distribution.pdf",
+    "caption": "Participant and eye counts per outer fold (MAX_VALID_INDEPENDENT).",
+    "n": "participants=149, eyes=291"
+  },
+  {
+    "figure": "02_myopia_normal_distribution",
+    "png": "results\\phase3_full_run1\\figures\\02_myopia_normal_distribution.png",
+    "pdf": "results\\phase3_full_run1\\figures\\02_myopia_normal_distribution.pdf",
+    "caption": "Myopia (sphere <= -0.50 D) vs normal eye counts by outer fold.",
+    "n": "eyes=291, myopia=190, normal=101"
+  },
+  {
+    "figure": "03_sphere_histogram",
+    "png": "results\\phase3_full_run1\\figures\\03_sphere_histogram.png",
+    "pdf": "results\\phase3_full_run1\\figures\\03_sphere_histogram.pdf",
+    "caption": "Histogram of eye-level sphere power with -0.50 D cutoff.",
+    "n": "eyes=291"
+  },
+  {
+    "figure": "04_age_histogram",
+    "png": "results\\phase3_full_run1\\figures\\04_age_histogram.png",
+    "pdf": "results\\phase3_full_run1\\figures\\04_age_histogram.pdf",
+    "caption": "Participant-level age distribution.",
+    "n": "participants=149"
+  },
+  {
+    "figure": "05_feature_correlation_heatmap",
+    "png": "results\\phase3_full_run1\\figures\\05_feature_correlation_heatmap.png",
+    "pdf": "results\\phase3_full_run1\\figures\\05_feature_correlation_heatmap.pdf",
+    "caption": "Correlation heatmap for baseline features and sphere.",
+    "n": "eyes=291"
+  },
+  {
+    "figure": "06_pred_vs_actual_regression",
+    "png": "results\\phase3_full_run1\\figures\\06_pred_vs_actual_regression.png",
+    "pdf": "results\\phase3_full_run1\\figures\\06_pred_vs_actual_regression.pdf",
+    "caption": "Out-of-fold predicted vs actual sphere for each regression model.",
+    "n": "eyes=291, models=7"
+  },
+  {
+    "figure": "07_residual_distributions",
+    "png": "results\\phase3_full_run1\\figures\\07_residual_distributions.png",
+    "pdf": "results\\phase3_full_run1\\figures\\07_residual_distributions.pdf",
+    "caption": "Residual distributions for regression models.",
+    "n": "eyes=291"
+  },
+  {
+    "figure": "08_absolute_error_distributions",
+    "png": "results\\phase3_full_run1\\figures\\08_absolute_error_distributions.png",
+    "pdf": "results\\phase3_full_run1\\figures\\08_absolute_error_distributions.pdf",
+    "caption": "Absolute error distributions for regression models.",
+    "n": "eyes=291"
+  },
+  {
+    "figure": "09_regression_mae_comparison",
+    "png": "results\\phase3_full_run1\\figures\\09_regression_mae_comparison.png",
+    "pdf": "results\\phase3_full_run1\\figures\\09_regression_mae_comparison.pdf",
+    "caption": "Outer-fold MAE mean and standard deviation by regression model.",
+    "n": "folds=5, eyes=291"
+  },
+  {
+    "figure": "10_regression_r2_comparison",
+    "png": "results\\phase3_full_run1\\figures\\10_regression_r2_comparison.png",
+    "pdf": "results\\phase3_full_run1\\figures\\10_regression_r2_comparison.pdf",
+    "caption": "Outer-fold R\u00b2 mean and standard deviation by regression model.",
+    "n": "folds=5, eyes=291"
+  },
+  {
+    "figure": "11_roc_curves",
+    "png": "results\\phase3_full_run1\\figures\\11_roc_curves.png",
+    "pdf": "results\\phase3_full_run1\\figures\\11_roc_curves.pdf",
+    "caption": "Out-of-fold ROC curves for classification models.",
+    "n": "eyes=291"
+  },
+  {
+    "figure": "12_pr_curves",
+    "png": "results\\phase3_full_run1\\figures\\12_pr_curves.png",
+    "pdf": "results\\phase3_full_run1\\figures\\12_pr_curves.pdf",
+    "caption": "Out-of-fold precision-recall curves for classification models.",
+    "n": "eyes=291"
+  },
+  {
+    "figure": "13_confusion_matrices",
+    "png": "results\\phase3_full_run1\\figures\\13_confusion_matrices.png",
+    "pdf": "results\\phase3_full_run1\\figures\\13_confusion_matrices.pdf",
+    "caption": "Out-of-fold confusion matrices by classification model.",
+    "n": "eyes=291"
+  },
+  {
+    "figure": "14_calibration_curves",
+    "png": "results\\phase3_full_run1\\figures\\14_calibration_curves.png",
+    "pdf": "results\\phase3_full_run1\\figures\\14_calibration_curves.pdf",
+    "caption": "Calibration curves for classification models.",
+    "n": "eyes=291"
+  },
+  {
+    "figure": "15_uv1_vs_uv2_comparison",
+    "png": "results\\phase3_full_run1\\figures\\15_uv1_vs_uv2_comparison.png",
+    "pdf": "results\\phase3_full_run1\\figures\\15_uv1_vs_uv2_comparison.pdf",
+    "caption": "UV1 vs UV2 comparison on key regression/classification metrics.",
+    "n": "folds=5, paired participant-level tests in statistical_comparison.xlsx"
+  },
+  {
+    "figure": "16_foldwise_performance",
+    "png": "results\\phase3_full_run1\\figures\\16_foldwise_performance.png",
+    "pdf": "results\\phase3_full_run1\\figures\\16_foldwise_performance.pdf",
+    "caption": "Fold-wise performance by model for regression MAE and classification Accuracy.",
+    "n": "folds=5"
+  },
+  {
+    "figure": "17_feature_importance_reg",
+    "png": "results\\phase3_full_run1\\figures\\17_feature_importance_reg.png",
+    "pdf": "results\\phase3_full_run1\\figures\\17_feature_importance_reg.pdf",
+    "caption": "Mean feature importance over outer folds for supported tree models; based on saved fold artifacts only.",
+    "n": "models=['Random_Forest', 'XGBoost'], folds=saved"
+  },
+  {
+    "figure": "17_feature_importance_cls",
+    "png": "results\\phase3_full_run1\\figures\\17_feature_importance_cls.png",
+    "pdf": "results\\phase3_full_run1\\figures\\17_feature_importance_cls.pdf",
+    "caption": "Mean feature importance over outer folds for supported tree models; based on saved fold artifacts only.",
+    "n": "models=['Random_Forest', 'XGBoost'], folds=saved"
+  },
+  {
+    "figure": "18_bootstrap_ci_plots",
+    "png": "results\\phase3_full_run1\\figures\\18_bootstrap_ci_plots.png",
+    "pdf": "results\\phase3_full_run1\\figures\\18_bootstrap_ci_plots.pdf",
+    "caption": "Participant-level bootstrap 95% confidence intervals for key metrics.",
+    "n": "bootstrap=2000, participant-level"
+  }
+]

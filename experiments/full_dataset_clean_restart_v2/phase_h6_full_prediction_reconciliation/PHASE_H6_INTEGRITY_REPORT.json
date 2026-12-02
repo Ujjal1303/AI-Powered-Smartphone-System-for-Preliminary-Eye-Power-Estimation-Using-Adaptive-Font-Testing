@@ -1,0 +1,26 @@
+{
+  "phase": "H6",
+  "generated_at": "2026-11-29T05:08:14",
+  "baseline_file_count": 21645,
+  "changed_protected": [],
+  "missing_protected": [],
+  "no_protected_files_changed": true,
+  "canonical_records": 291,
+  "prediction_rows": 2910,
+  "ok": 2782,
+  "rejected": 118,
+  "error": 0,
+  "skipped": 10,
+  "pid320_od_unresolved": true,
+  "deliverables": [
+    "_baseline_integrity.json",
+    "classification_metrics_comparison.csv",
+    "eye_wise_prediction_audit.csv",
+    "final_model_selection.json",
+    "full_prediction_reconciliation.csv",
+    "phase3_vs_phaseD_comparison.csv",
+    "prediction_error_analysis.csv",
+    "regression_metrics_comparison.csv",
+    "statistical_comparison.csv"
+  ]
+}

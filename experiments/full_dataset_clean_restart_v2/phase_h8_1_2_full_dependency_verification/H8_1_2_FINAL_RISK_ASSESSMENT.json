@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-11-29T05:29:36",
+  "phase": "H8.1.2",
+  "audit_type": "READ_ONLY",
+  "total_packages_scanned": 87,
+  "total_advisories_found": 90,
+  "confirmed_affected_packages_by_osv_metadata": [
+    "filelock",
+    "keras",
+    "pillow",
+    "protobuf",
+    "scikit-learn"
+  ],
+  "severity_counts_reported_by_osv": {
+    "MODERATE": 28,
+    "HIGH": 28,
+    "UNKNOWN": 25,
+    "CRITICAL": 5,
+    "LOW": 4
+  },
+  "unverified_findings": 90,
+  "scan_coverage": "OSV querybatch for all 87 installed packages + OSV /v1/vulns details for 90 advisory IDs",
+  "limitations": [
+    "No pip-audit/safety installed; no second scanner cross-check",
+    "Direct vs transitive dependency graph not fully resolved (no lockfile graph analysis)",
+    "Runtime codepath/exploitability not validated",
+    "Severity labels are as reported by OSV/database_specific; UNKNOWN where missing",
+    "No package changes or installs performed"
+  ],
+  "recommended_remediation_order": [
+    "1. Review HIGH/CRITICAL OSV advisories for keras/protobuf/scikit-learn/pillow/filelock and confirm affected code paths",
+    "2. In isolated env (separate approval), test candidate fixed versions against H8 regression + UV2/Phase3 model load/predict parity",
+    "3. Pin dependencies/lockfile after compatibility verification",
+    "4. Re-scan with approved second scanner and full transitive graph"
+  ],
+  "runtime_compatibility_risks": [
+    "ML/model stack upgrades (tensorflow/keras/sklearn/joblib/xgboost/catboost/numpy/scipy/protobuf) may break serialization or prediction parity",
+    "Web stack upgrades may affect auth/CSRF/CORS behavior"
+  ],
+  "production_security_recommendation": "NO_GO - do not deploy production; remediate/verify in isolated staging with explicit approval"
+}

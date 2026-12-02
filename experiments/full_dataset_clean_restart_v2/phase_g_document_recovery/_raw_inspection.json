@@ -1,0 +1,1434 @@
+[
+  {
+    "path": "C:\\Users\\User\\Downloads\\Telegram Desktop\\Sample FYDP Report for Research_Project.docx",
+    "name": "Sample FYDP Report for Research_Project.docx",
+    "exists": true,
+    "size": 2542465,
+    "mtime": "2026-11-28T06:12:29",
+    "sha256": "02ca301fcf0700ca399edf3581db41789066146c232cfeced1c479cf3ce658de",
+    "zip_entries": 54,
+    "pages_app_xml": 74,
+    "style_count": 29,
+    "has_heading1": true,
+    "has_heading2": true,
+    "margins": {
+      "top": "1440",
+      "right": "1440",
+      "bottom": "1440",
+      "left": "1440",
+      "header": "0",
+      "footer": "1107",
+      "gutter": "0"
+    },
+    "default_fonts": {
+      "sz_halfpoints": "22"
+    },
+    "header_count": 0,
+    "footer_count": 2,
+    "fld_simple": 37,
+    "fld_complex": 96,
+    "bookmark_count": 95,
+    "toc_field_mentions": 96,
+    "page_field_mentions": 93,
+    "ref_field_mentions": 93,
+    "heading_count": 54,
+    "headings": [
+      {
+        "style": "Heading2",
+        "text": "Approval"
+      },
+      {
+        "style": "Heading2",
+        "text": "Declaration"
+      },
+      {
+        "style": "Heading2",
+        "text": "Acknowledgements"
+      },
+      {
+        "style": "Heading2",
+        "text": "Abstract"
+      },
+      {
+        "style": "TOCHeading",
+        "text": "Table of Contents"
+      },
+      {
+        "style": "Heading1",
+        "text": "Introduction"
+      },
+      {
+        "style": "Heading3",
+        "text": "Introduction"
+      },
+      {
+        "style": "Heading3",
+        "text": "Motivation"
+      },
+      {
+        "style": "Heading3",
+        "text": "Objectives"
+      },
+      {
+        "style": "Heading3",
+        "text": "Methodology"
+      },
+      {
+        "style": "Heading3",
+        "text": "Project Outcome"
+      },
+      {
+        "style": "Heading3",
+        "text": "Organization of the Report"
+      },
+      {
+        "style": "Heading1",
+        "text": "Background"
+      },
+      {
+        "style": "Heading3",
+        "text": "Introduction"
+      },
+      {
+        "style": "Heading3",
+        "text": "Literature Review"
+      },
+      {
+        "style": "Heading4",
+        "text": "Existing Solutions"
+      },
+      {
+        "style": "Heading3",
+        "text": "Gap Analysis"
+      },
+      {
+        "style": "Heading3",
+        "text": "Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Design and Methodology"
+      },
+      {
+        "style": "Heading3",
+        "text": "Methodology"
+      },
+      {
+        "style": "Heading4",
+        "text": "Overview"
+      },
+      {
+        "style": "Heading4",
+        "text": "Proposed Methodology"
+      },
+      {
+        "style": "Heading4",
+        "text": "Requirements Analysis and Design Specification"
+      },
+      {
+        "style": "Heading3",
+        "text": "Experimental Design"
+      },
+      {
+        "style": "Heading3",
+        "text": "Project Plan"
+      },
+      {
+        "style": "Heading3",
+        "text": "Task Allocation"
+      },
+      {
+        "style": "Heading3",
+        "text": "Risk, Challenges and Mitigation"
+      },
+      {
+        "style": "Heading3",
+        "text": "Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Implementation and Results"
+      },
+      {
+        "style": "Heading3",
+        "text": "Experimental Setup"
+      },
+      {
+        "style": "Heading3",
+        "text": "Comparative Analysis"
+      },
+      {
+        "style": "Heading3",
+        "text": "Results and Discussion"
+      },
+      {
+        "style": "Heading3",
+        "text": "Research Findings"
+      },
+      {
+        "style": "Heading3",
+        "text": "Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Engineering Standards and Design Challenges"
+      },
+      {
+        "style": "Heading3",
+        "text": "Compliance with the Standards"
+      },
+      {
+        "style": "Heading4",
+        "text": "Software Standards"
+      },
+      {
+        "style": "Heading4",
+        "text": "Hardware Standards"
+      },
+      {
+        "style": "Heading4",
+        "text": "Communication Standards"
+      },
+      {
+        "style": "Heading3",
+        "text": "Impact on Society, Environment and Sustainability"
+      },
+      {
+        "style": "Heading4",
+        "text": "Impact on Life"
+      },
+      {
+        "style": "Heading4",
+        "text": "Impact on Society & Environment"
+      },
+      {
+        "style": "Heading4",
+        "text": "Ethical Aspects"
+      },
+      {
+        "style": "Heading4",
+        "text": "Sustainability Plan"
+      },
+      {
+        "style": "Heading3",
+        "text": "Project Management and Financial Analysis"
+      },
+      {
+        "style": "Heading3",
+        "text": "Complex Engineering Problem"
+      },
+      {
+        "style": "Heading4",
+        "text": "Complex Problem Solving"
+      },
+      {
+        "style": "Heading4",
+        "text": "Engineering Activities"
+      },
+      {
+        "style": "Heading3",
+        "text": "PO-Wise Evidence Traceability Matrix"
+      },
+      {
+        "style": "Heading3",
+        "text": "Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Conclusion"
+      },
+      {
+        "style": "Heading3",
+        "text": "Summary"
+      },
+      {
+        "style": "Heading3",
+        "text": "Limitation"
+      },
+      {
+        "style": "Heading3",
+        "text": "Future Work"
+      }
+    ],
+    "chapter_titles": [
+      "Introduction",
+      "Background",
+      "Design and Methodology",
+      "Implementation and Results",
+      "Engineering Standards and Design Challenges",
+      "Conclusion"
+    ],
+    "has_title_page": true,
+    "has_declaration": true,
+    "has_approval": true,
+    "has_acknowledgements": true,
+    "has_abstract": true,
+    "has_toc": true,
+    "has_lof": true,
+    "has_lot": true,
+    "has_references": true,
+    "table_count": 13,
+    "drawing_count": 38,
+    "image_rel_count": 26,
+    "num_pr": 171,
+    "sectPr_count": 15,
+    "caption_count": 93,
+    "sample_captions": [
+      "Figure 3.1: Research Workflow for Lychee Disease Detection1",
+      "Figure 3.2: General Architecture of a Convolutional Neural Network1",
+      "Figure 3.3: Sample Images After Augmentation1",
+      "Figure 3.4: Architecture Diagram of MobileNetV21",
+      "Figure 3.5: Architecture Diagram of EfficientNet-B01",
+      "Figure 3.6: Architecture Diagram of ResNet501",
+      "Figure 3.7: Architecture Diagram of SqueezeNet 1.11",
+      "Figure 3.8: Architecture Diagram of LycheeCare-Net Showing Weighted Ensemble Fusion and TTA Pipeline1",
+      "Figure 3.9: Flowchart of LycheeCare-Net Showing Weighted Ensemble Fusion and TTA Pipeline1",
+      "Figure 4.1: Validation Curves of LycheeCare-Net1",
+      "Figure 4.2: Normalized Confusion Matrix of LycheeCare-Net (Weights 0.80/0.20)1",
+      "Figure 4.3: Multi-Class ROC Curves of LycheeCare-Net1",
+      "Figure 4.4: Grad-CAM Visualization Comparison1",
+      "Figure 4.5: Training and Validation Curves of EfficientNet-B01",
+      "Figure 4.6: Normalized Confusion Matrix of EfficientNet-B01"
+    ]
+  },
+  {
+    "path": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_DIU_Template_Final.docx",
+    "name": "VisionScreen_Myopia_FYDP_Defence_Report_DIU_Template_Final.docx",
+    "exists": true,
+    "size": 2724729,
+    "mtime": "2026-11-28T22:53:10",
+    "sha256": "7a7fed1e48e86fbc832a1b633b14fe4beb8586f1da7d408653e89b584d15eab8",
+    "zip_entries": 50,
+    "pages_app_xml": 51,
+    "style_count": 175,
+    "has_heading1": true,
+    "has_heading2": true,
+    "margins": {
+      "top": "1584",
+      "right": "1195",
+      "bottom": "1296",
+      "left": "1598",
+      "header": "0",
+      "footer": "1109",
+      "gutter": "0"
+    },
+    "default_fonts": {
+      "ascii": "Cambria",
+      "hAnsi": "Cambria",
+      "sz_halfpoints": "22"
+    },
+    "header_count": 9,
+    "footer_count": 9,
+    "fld_simple": 0,
+    "fld_complex": 3,
+    "bookmark_count": 91,
+    "toc_field_mentions": 3,
+    "page_field_mentions": 0,
+    "ref_field_mentions": 0,
+    "heading_count": 59,
+    "headings": [
+      {
+        "style": "Heading1",
+        "text": "APPROVAL"
+      },
+      {
+        "style": "Heading1",
+        "text": "DECLARATION"
+      },
+      {
+        "style": "Heading1",
+        "text": "ACKNOWLEDGEMENTS"
+      },
+      {
+        "style": "Heading1",
+        "text": "ABSTRACT"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF FIGURES"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF TABLES"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 1Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.2 Motivation"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.3 Objectives"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.4 Methodology"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.5 Project Outcome"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.6 Organization of the Report"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 2Background"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.2 Literature Review"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.1 Existing Solutions"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.3 Gap Analysis"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.4 Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 3Design and Methodology"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.1 Methodology"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.1.1 Overview"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.1.2 Proposed Methodology"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.1.3 Requirements Analysis and Design Specification"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.2 Experimental Design"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.3 Project Plan"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.4 Task Allocation"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.5 Risk, Challenges and Mitigation"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.6 Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 4Implementation and Results"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.1 Experimental Setup"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.2 Comparative Analysis"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.3 Results and Discussion"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.4 Research Findings"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.5 Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 5Engineering Standards and Design Challenges"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.1 Compliance with the Standards"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.1.1 Software standards"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.1.2 Hardware Standards"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.1.3 Communication Standards"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.2 Impact on Society, Environment and Sustainability"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.2.1 Impact on Life"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.2.2 Impact on Society & Environment"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.2.3 Ethical Aspects"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.2.4 Sustainability Plan"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.3 Project Management and Financial Analysis"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.4 Complex Engineering Problem"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.4.1 Complex Problem Solving"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.4.2 Engineering Activities"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.5 PO-Wise Evidence Traceability Matrix"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.6 Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 6Conclusion"
+      },
+      {
+        "style": "Heading2",
+        "text": "6.1 Summary"
+      },
+      {
+        "style": "Heading2",
+        "text": "6.2 Limitation"
+      },
+      {
+        "style": "Heading2",
+        "text": "6.3 Future Work"
+      },
+      {
+        "style": "Heading1",
+        "text": "REFERENCES"
+      },
+      {
+        "style": "Heading1",
+        "text": "APPENDIX A: EXPERIMENTAL EVIDENCE REGISTER"
+      },
+      {
+        "style": "Heading1",
+        "text": "APPENDIX B: FIGURE PROVENANCE AND SELECTION"
+      },
+      {
+        "style": "Heading1",
+        "text": "APPENDIX C: REPORT COMPLETION AND ORIGINALITY CHECK"
+      }
+    ],
+    "chapter_titles": [
+      "APPROVAL",
+      "DECLARATION",
+      "ACKNOWLEDGEMENTS",
+      "ABSTRACT",
+      "LIST OF FIGURES",
+      "LIST OF TABLES",
+      "Chapter 1Introduction",
+      "Chapter 2Background",
+      "Chapter 3Design and Methodology",
+      "Chapter 4Implementation and Results",
+      "Chapter 5Engineering Standards and Design Challenges",
+      "Chapter 6Conclusion",
+      "REFERENCES",
+      "APPENDIX A: EXPERIMENTAL EVIDENCE REGISTER",
+      "APPENDIX B: FIGURE PROVENANCE AND SELECTION",
+      "APPENDIX C: REPORT COMPLETION AND ORIGINALITY CHECK"
+    ],
+    "has_title_page": true,
+    "has_declaration": true,
+    "has_approval": true,
+    "has_acknowledgements": true,
+    "has_abstract": true,
+    "has_toc": true,
+    "has_lof": true,
+    "has_lot": true,
+    "has_references": true,
+    "table_count": 20,
+    "drawing_count": 17,
+    "image_rel_count": 17,
+    "num_pr": 28,
+    "sectPr_count": 4,
+    "caption_count": 73,
+    "sample_captions": [
+      "Figure 3.1. Participant and eye distribution across the five outer folds.8",
+      "Figure 4.1. Myopia and normal eye-record distribution at the locked −0.50 D threshold.14",
+      "Figure 4.2. Distribution of eye-specific spherical refractive targets in the Phase 3 cohort.15",
+      "Figure 4.3. Correlation structure among the eleven canonical predictors.16",
+      "Figure 4.4. Predicted versus actual sphere values from archived outer-test OOF predictions.17",
+      "Figure 4.5. Residual distributions across regression models.18",
+      "Figure 4.6. Fold-mean regression MAE comparison (lower is better).19",
+      "Figure 4.7. Receiver operating characteristic curves from Phase 3 outer-test OOF probabilities.20",
+      "Figure 4.8. Precision–recall curves from Phase 3 outer-test OOF probabilities.21",
+      "Figure 4.9. Confusion matrices at the locked −0.50 D cutoff.22",
+      "Figure 4.10. Calibration curves for the evaluated classification models.22",
+      "Figure 4.11. Archived UV1 versus UV2 comparison across the Phase 3 evaluation metrics.23",
+      "Figure 4.12. Fold-wise regression MAE and classification accuracy.23",
+      "Figure 4.13. Archived classification feature-importance comparison for Random Forest and XGBoost.24",
+      "Figure 4.14. Archived regression feature-importance comparison for Random Forest and XGBoost.25"
+    ]
+  },
+  {
+    "path": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_Final_25_References.docx",
+    "name": "VisionScreen_Myopia_FYDP_Defence_Report_Final_25_References.docx",
+    "exists": true,
+    "size": 2727800,
+    "mtime": "2026-11-28T23:27:27",
+    "sha256": "d9b8ea5eef9a7c579721850b56b995e788edddeba37930ccb171d3c66a81c81f",
+    "zip_entries": 50,
+    "pages_app_xml": 51,
+    "style_count": 175,
+    "has_heading1": true,
+    "has_heading2": true,
+    "margins": {
+      "top": "1584",
+      "right": "1195",
+      "bottom": "1296",
+      "left": "1598",
+      "header": "0",
+      "footer": "1109",
+      "gutter": "0"
+    },
+    "default_fonts": {
+      "ascii": "Cambria",
+      "hAnsi": "Cambria",
+      "sz_halfpoints": "22"
+    },
+    "header_count": 9,
+    "footer_count": 9,
+    "fld_simple": 0,
+    "fld_complex": 5,
+    "bookmark_count": 90,
+    "toc_field_mentions": 5,
+    "page_field_mentions": 0,
+    "ref_field_mentions": 0,
+    "heading_count": 59,
+    "headings": [
+      {
+        "style": "Heading1",
+        "text": "APPROVAL"
+      },
+      {
+        "style": "Heading1",
+        "text": "DECLARATION"
+      },
+      {
+        "style": "Heading1",
+        "text": "ACKNOWLEDGEMENTS"
+      },
+      {
+        "style": "Heading1",
+        "text": "ABSTRACT"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF FIGURES"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF TABLES"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 1Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.2 Motivation"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.3 Objectives"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.4 Methodology"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.5 Project Outcome"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.6 Organization of the Report"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 2Background"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.2 Literature Review"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.1 Existing Solutions"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.3 Gap Analysis"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.4 Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 3Design and Methodology"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.1 Methodology"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.1.1 Overview"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.1.2 Proposed Methodology"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.1.3 Requirements Analysis and Design Specification"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.2 Experimental Design"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.3 Project Plan"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.4 Task Allocation"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.5 Risk, Challenges and Mitigation"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.6 Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 4Implementation and Results"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.1 Experimental Setup"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.2 Comparative Analysis"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.3 Results and Discussion"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.4 Research Findings"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.5 Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 5Engineering Standards and Design Challenges"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.1 Compliance with the Standards"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.1.1 Software standards"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.1.2 Hardware Standards"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.1.3 Communication Standards"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.2 Impact on Society, Environment and Sustainability"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.2.1 Impact on Life"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.2.2 Impact on Society & Environment"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.2.3 Ethical Aspects"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.2.4 Sustainability Plan"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.3 Project Management and Financial Analysis"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.4 Complex Engineering Problem"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.4.1 Complex Problem Solving"
+      },
+      {
+        "style": "Heading3",
+        "text": "5.4.2 Engineering Activities"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.5 PO-Wise Evidence Traceability Matrix"
+      },
+      {
+        "style": "Heading2",
+        "text": "5.6 Summary"
+      },
+      {
+        "style": "Heading1",
+        "text": "Chapter 6Conclusion"
+      },
+      {
+        "style": "Heading2",
+        "text": "6.1 Summary"
+      },
+      {
+        "style": "Heading2",
+        "text": "6.2 Limitation"
+      },
+      {
+        "style": "Heading2",
+        "text": "6.3 Future Work"
+      },
+      {
+        "style": "Heading1",
+        "text": "REFERENCES"
+      },
+      {
+        "style": "Heading1",
+        "text": "APPENDIX A: EXPERIMENTAL EVIDENCE REGISTER"
+      },
+      {
+        "style": "Heading1",
+        "text": "APPENDIX B: FIGURE PROVENANCE AND SELECTION"
+      },
+      {
+        "style": "Heading1",
+        "text": "APPENDIX C: REPORT COMPLETION AND ORIGINALITY CHECK"
+      }
+    ],
+    "chapter_titles": [
+      "APPROVAL",
+      "DECLARATION",
+      "ACKNOWLEDGEMENTS",
+      "ABSTRACT",
+      "LIST OF FIGURES",
+      "LIST OF TABLES",
+      "Chapter 1Introduction",
+      "Chapter 2Background",
+      "Chapter 3Design and Methodology",
+      "Chapter 4Implementation and Results",
+      "Chapter 5Engineering Standards and Design Challenges",
+      "Chapter 6Conclusion",
+      "REFERENCES",
+      "APPENDIX A: EXPERIMENTAL EVIDENCE REGISTER",
+      "APPENDIX B: FIGURE PROVENANCE AND SELECTION",
+      "APPENDIX C: REPORT COMPLETION AND ORIGINALITY CHECK"
+    ],
+    "has_title_page": true,
+    "has_declaration": true,
+    "has_approval": true,
+    "has_acknowledgements": true,
+    "has_abstract": true,
+    "has_toc": true,
+    "has_lof": true,
+    "has_lot": true,
+    "has_references": true,
+    "table_count": 20,
+    "drawing_count": 17,
+    "image_rel_count": 17,
+    "num_pr": 28,
+    "sectPr_count": 4,
+    "caption_count": 73,
+    "sample_captions": [
+      "Figure 3.1. Participant and eye distribution across the five outer folds.8",
+      "Figure 4.1. Myopia and normal eye-record distribution at the locked −0.50 D threshold.14",
+      "Figure 4.2. Distribution of eye-specific spherical refractive targets in the Phase 3 cohort.15",
+      "Figure 4.3. Correlation structure among the eleven canonical predictors.16",
+      "Figure 4.4. Predicted versus actual sphere values from archived outer-test OOF predictions.17",
+      "Figure 4.5. Residual distributions across regression models.18",
+      "Figure 4.6. Fold-mean regression MAE comparison (lower is better).19",
+      "Figure 4.7. Receiver operating characteristic curves from Phase 3 outer-test OOF probabilities.20",
+      "Figure 4.8. Precision–recall curves from Phase 3 outer-test OOF probabilities.21",
+      "Figure 4.9. Confusion matrices at the locked −0.50 D cutoff.22",
+      "Figure 4.10. Calibration curves for the evaluated classification models.22",
+      "Figure 4.11. Archived UV1 versus UV2 comparison across the Phase 3 evaluation metrics.23",
+      "Figure 4.12. Fold-wise regression MAE and classification accuracy.23",
+      "Figure 4.13. Archived classification feature-importance comparison for Random Forest and XGBoost.24",
+      "Figure 4.14. Archived regression feature-importance comparison for Random Forest and XGBoost.25"
+    ]
+  },
+  {
+    "path": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_Corrected.docx",
+    "name": "VisionScreen_Myopia_FYDP_Defence_Report_Corrected.docx",
+    "exists": true,
+    "size": 2691292,
+    "mtime": "2026-11-28T22:02:09",
+    "sha256": "05cc08d60f8c848d2b6991272b8a60ffae8ebe8af18a647475cc5059570c1715",
+    "zip_entries": 37,
+    "pages_app_xml": 48,
+    "style_count": 175,
+    "has_heading1": true,
+    "has_heading2": true,
+    "margins": {
+      "top": "1440",
+      "right": "1440",
+      "bottom": "1440",
+      "left": "1440",
+      "header": "720",
+      "footer": "720",
+      "gutter": "0"
+    },
+    "default_fonts": {
+      "ascii": "Cambria",
+      "hAnsi": "Cambria",
+      "eastAsia": "ＭＳ 明朝",
+      "sz_halfpoints": "22"
+    },
+    "header_count": 3,
+    "footer_count": 3,
+    "fld_simple": 0,
+    "fld_complex": 3,
+    "bookmark_count": 115,
+    "toc_field_mentions": 3,
+    "page_field_mentions": 0,
+    "ref_field_mentions": 0,
+    "heading_count": 86,
+    "headings": [
+      {
+        "style": "Heading1",
+        "text": "APPROVAL"
+      },
+      {
+        "style": "Heading1",
+        "text": "DECLARATION"
+      },
+      {
+        "style": "Heading1",
+        "text": "ACKNOWLEDGEMENTS"
+      },
+      {
+        "style": "Heading1",
+        "text": "ABSTRACT"
+      },
+      {
+        "style": "Heading1",
+        "text": "TABLE OF CONTENTS"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF FIGURES"
+      },
+      {
+        "style": "Heading1",
+        "text": "LIST OF TABLES"
+      },
+      {
+        "style": "Title",
+        "text": "CHAPTER 1INTRODUCTION"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.2 Motivation"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.3 Objectives"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.4 Methodology"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.5 Project Outcome"
+      },
+      {
+        "style": "Heading2",
+        "text": "1.6 Organization of the Report"
+      },
+      {
+        "style": "Title",
+        "text": "CHAPTER 2BACKGROUND AND LITERATURE REVIEW"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.1 Introduction"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.2 Literature Review"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.1 Myopia and refractive-error screening"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.2 Conventional and digital visual-acuity testing"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.3 Machine learning for refractive estimation and screening"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.4 Validation, grouping and calibration"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.5 Model interpretability"
+      },
+      {
+        "style": "Heading3",
+        "text": "2.2.6 Existing Solutions"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.3 Gap Analysis"
+      },
+      {
+        "style": "Heading2",
+        "text": "2.4 Summary"
+      },
+      {
+        "style": "Title",
+        "text": "CHAPTER 3DESIGN AND METHODOLOGY"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.1 Methodology"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.1.1 Overview"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.1.2 Proposed Methodology"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.1.3 Requirements Analysis and Design Specification"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.2 Experimental Design"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.2.1 Dataset construction and audit"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.2.2 Feature engineering"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.2.3 Target definition"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.2.4 UV1 architecture"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.2.5 UV2 architecture"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.2.6 Baseline models"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.2.7 Nested participant-grouped cross-validation"
+      },
+      {
+        "style": "Heading3",
+        "text": "3.2.8 Evaluation metrics"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.3 Project Plan"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.4 Task Allocation"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.5 Risk, Challenges and Mitigation"
+      },
+      {
+        "style": "Heading2",
+        "text": "3.6 Summary"
+      },
+      {
+        "style": "Title",
+        "text": "CHAPTER 4IMPLEMENTATION AND RESULTS"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.1 Experimental Setup"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.2 Comparative Analysis"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.2.1 Regression performance"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.2.2 Classification performance"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.2.3 Pooled OOF metrics as supplementary results"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.2.4 UV1 and UV2 comparison"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.2.5 Feature importance"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.2.6 Bootstrap uncertainty"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.3 Results and Discussion"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.4 Research Findings and Audit"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.4.1 Phase 4 prediction integrity and metric audit"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.4.2 Phase 4.1 duplicate investigation"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.4.3 NumPy artifact investigation"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.4.4 Figure provenance boundary"
+      },
+      {
+        "style": "Heading3",
+        "text": "4.4.5 Source-code and artifact reproducibility caveats"
+      },
+      {
+        "style": "Heading2",
+        "text": "4.5 Summary"
+      }
+    ],
+    "chapter_titles": [
+      "APPROVAL",
+      "DECLARATION",
+      "ACKNOWLEDGEMENTS",
+      "ABSTRACT",
+      "TABLE OF CONTENTS",
+      "LIST OF FIGURES",
+      "LIST OF TABLES",
+      "REFERENCES",
+      "APPENDIX A: EXPERIMENTAL EVIDENCE REGISTER",
+      "APPENDIX B: FIGURE PROVENANCE AND SELECTION",
+      "APPENDIX C: REPORT COMPLETION AND ORIGINALITY CHECK"
+    ],
+    "has_title_page": true,
+    "has_declaration": true,
+    "has_approval": true,
+    "has_acknowledgements": true,
+    "has_abstract": true,
+    "has_toc": true,
+    "has_lof": true,
+    "has_lot": true,
+    "has_references": true,
+    "table_count": 20,
+    "drawing_count": 16,
+    "image_rel_count": 16,
+    "num_pr": 28,
+    "sectPr_count": 1,
+    "caption_count": 73,
+    "sample_captions": [
+      "Figure 3.1. Participant and eye distribution across the five outer folds.16",
+      "Figure 4.1. Myopia and normal eye-record distribution at the locked −0.50 D threshold.22",
+      "Figure 4.2. Distribution of eye-specific spherical refractive targets in the Phase 3 cohort.23",
+      "Figure 4.3. Correlation structure among the eleven canonical predictors.24",
+      "Figure 4.4. Predicted versus actual sphere values from archived outer-test OOF predictions.25",
+      "Figure 4.5. Residual distributions across regression models.26",
+      "Figure 4.6. Fold-mean regression MAE comparison (lower is better).27",
+      "Figure 4.7. Receiver operating characteristic curves from Phase 3 outer-test OOF probabilities.28",
+      "Figure 4.8. Precision–recall curves from Phase 3 outer-test OOF probabilities.29",
+      "Figure 4.9. Confusion matrices at the locked −0.50 D cutoff.29",
+      "Figure 4.10. Calibration curves for the evaluated classification models.30",
+      "Figure 4.11. Archived UV1 versus UV2 comparison across the Phase 3 evaluation metrics.31",
+      "Figure 4.12. Fold-wise regression MAE and classification accuracy.31",
+      "Figure 4.13. Archived classification feature-importance comparison for Random Forest and XGBoost.32",
+      "Figure 4.14. Archived regression feature-importance comparison for Random Forest and XGBoost.33"
+    ]
+  },
+  {
+    "path": "C:\\Users\\User\\Downloads\\VisionScreen_DIU_Template_Formatting_Comparison_Final.docx",
+    "name": "VisionScreen_DIU_Template_Formatting_Comparison_Final.docx",
+    "exists": true,
+    "size": 37987,
+    "mtime": "2026-11-28T23:27:22",
+    "sha256": "7d6fdfa69cdee765fc6bf16eac35d16cdc0efc25ffd9a65c2d96746077fd1583",
+    "zip_entries": 17,
+    "pages_app_xml": 1,
+    "style_count": 164,
+    "has_heading1": true,
+    "has_heading2": true,
+    "margins": {
+      "top": "1440",
+      "right": "1800",
+      "bottom": "1440",
+      "left": "1800",
+      "header": "720",
+      "footer": "720",
+      "gutter": "0"
+    },
+    "default_fonts": {
+      "sz_halfpoints": "22"
+    },
+    "header_count": 0,
+    "footer_count": 0,
+    "fld_simple": 0,
+    "fld_complex": 0,
+    "bookmark_count": 0,
+    "toc_field_mentions": 0,
+    "page_field_mentions": 0,
+    "ref_field_mentions": 0,
+    "heading_count": 4,
+    "headings": [
+      {
+        "style": "Heading1",
+        "text": "1. Elements reproduced from the sample"
+      },
+      {
+        "style": "Heading1",
+        "text": "2. Content-specific differences"
+      },
+      {
+        "style": "Heading1",
+        "text": "3. Visual inspection boundary"
+      },
+      {
+        "style": "Heading1",
+        "text": "4. Remaining institutional checks"
+      }
+    ],
+    "chapter_titles": [
+      "1. Elements reproduced from the sample",
+      "2. Content-specific differences",
+      "3. Visual inspection boundary",
+      "4. Remaining institutional checks"
+    ],
+    "has_title_page": false,
+    "has_declaration": true,
+    "has_approval": true,
+    "has_acknowledgements": true,
+    "has_abstract": true,
+    "has_toc": true,
+    "has_lof": true,
+    "has_lot": true,
+    "has_references": true,
+    "table_count": 0,
+    "drawing_count": 0,
+    "image_rel_count": 0,
+    "num_pr": 0,
+    "sectPr_count": 1,
+    "caption_count": 0,
+    "sample_captions": []
+  },
+  {
+    "path": "C:\\Users\\User\\Downloads\\VisionScreen_Final_Scientific_QC_Report.docx",
+    "name": "VisionScreen_Final_Scientific_QC_Report.docx",
+    "exists": true,
+    "size": 39074,
+    "mtime": "2026-11-28T23:27:11",
+    "sha256": "9bb721ac604b911bc4e592ff3dc9a88c59add99652da66fc71ec14be88873d5c",
+    "zip_entries": 17,
+    "pages_app_xml": 1,
+    "style_count": 164,
+    "has_heading1": true,
+    "has_heading2": true,
+    "margins": {
+      "top": "1440",
+      "right": "1800",
+      "bottom": "1440",
+      "left": "1800",
+      "header": "720",
+      "footer": "720",
+      "gutter": "0"
+    },
+    "default_fonts": {
+      "sz_halfpoints": "22"
+    },
+    "header_count": 0,
+    "footer_count": 0,
+    "fld_simple": 0,
+    "fld_complex": 0,
+    "bookmark_count": 0,
+    "toc_field_mentions": 0,
+    "page_field_mentions": 0,
+    "ref_field_mentions": 0,
+    "heading_count": 8,
+    "headings": [
+      {
+        "style": "Heading1",
+        "text": "1. Evidence sources inspected"
+      },
+      {
+        "style": "Heading1",
+        "text": "2. Confirmed Phase 3 results"
+      },
+      {
+        "style": "Heading1",
+        "text": "3. Integrity and statistical findings"
+      },
+      {
+        "style": "Heading1",
+        "text": "4. Deployment evidence boundary"
+      },
+      {
+        "style": "Heading1",
+        "text": "5. Literature and references"
+      },
+      {
+        "style": "Heading1",
+        "text": "6. Figure provenance"
+      },
+      {
+        "style": "Heading1",
+        "text": "7. Remaining issues and owners"
+      },
+      {
+        "style": "Heading1",
+        "text": "8. Similarity and AI-detection status"
+      }
+    ],
+    "chapter_titles": [
+      "1. Evidence sources inspected",
+      "2. Confirmed Phase 3 results",
+      "3. Integrity and statistical findings",
+      "4. Deployment evidence boundary",
+      "5. Literature and references",
+      "6. Figure provenance",
+      "7. Remaining issues and owners",
+      "8. Similarity and AI-detection status"
+    ],
+    "has_title_page": false,
+    "has_declaration": false,
+    "has_approval": true,
+    "has_acknowledgements": false,
+    "has_abstract": false,
+    "has_toc": false,
+    "has_lof": true,
+    "has_lot": true,
+    "has_references": true,
+    "table_count": 0,
+    "drawing_count": 0,
+    "image_rel_count": 0,
+    "num_pr": 0,
+    "sectPr_count": 1,
+    "caption_count": 0,
+    "sample_captions": []
+  }
+]

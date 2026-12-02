@@ -1,0 +1,80 @@
+{
+  "generated": "2026-11-28T02:32:47.041465",
+  "run": "confirmation_reg_fold1_v2",
+  "exit_code": "1",
+  "checks": {
+    "fold1_predictions.csv": {
+      "exists": true,
+      "size": 45695
+    },
+    "fold1_metrics.json": {
+      "exists": true,
+      "size": 2328
+    },
+    "selected_uv2_config.json": {
+      "exists": true,
+      "size": 250
+    },
+    "stdout.log": {
+      "exists": true,
+      "size": 60720
+    },
+    "stderr.log": {
+      "exists": true,
+      "size": 6654
+    },
+    "logs/execution_trace.log": {
+      "exists": true,
+      "size": 30313
+    },
+    "predictions/outer_test_predictions_all.csv": {
+      "exists": true,
+      "size": 45695
+    },
+    "tables/metrics_by_fold_and_pooled.csv": {
+      "exists": true,
+      "size": 2067
+    },
+    "tables/uv2_inner_selection_log.csv": {
+      "exists": true,
+      "size": 217
+    }
+  },
+  "reopen": {
+    "fold1_predictions.csv": {
+      "ok": true,
+      "rows": 406,
+      "cols": [
+        "task",
+        "model",
+        "split",
+        "outer_fold",
+        "participant_id",
+        "eye",
+        "sphere_true",
+        "y_true_cls",
+        "y_true",
+        "y_pred",
+        "y_prob",
+        "threshold",
+        "duration_sec_model",
+        "gpu_used",
+        "fallback",
+        "selected_uv2"
+      ]
+    },
+    "fold1_metrics.json": {
+      "ok": true,
+      "n": 7
+    },
+    "selected_uv2_config.json": {
+      "ok": true,
+      "keys": [
+        "task",
+        "outer_fold",
+        "selected",
+        "candidates"
+      ]
+    }
+  }
+}

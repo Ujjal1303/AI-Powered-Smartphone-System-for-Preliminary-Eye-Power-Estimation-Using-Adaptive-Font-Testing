@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-11-29T02:56:50",
+  "phase": "H1_read_only_audit",
+  "recommendation": "DO_NOT_DROP_IN_REPLACE",
+  "current_deployed": {
+    "source": "integrated_app/models Phase 3 nested-CV fold ensembles",
+    "reg_primary": "UV2",
+    "cls_primary": "Random_Forest",
+    "cls_secondary": "UV2",
+    "cutoff_D": -0.5
+  },
+  "phase_d_candidates_observed": {
+    "best_regression_by_phase_d_selection": "UV1 (MAE 0.8454, RMSE 1.3372, R2 0.5436)",
+    "best_classification_by_phase_d_selection": "RandomForestClassifier (Acc 0.9070, F1 0.9272, AUC 0.9600, Brier 0.0712)",
+    "caveats": [
+      "Phase F PASS WITH LIMITATIONS",
+      "PID320 OD unresolved",
+      "no external/prospective clinical validation",
+      "no promotion approved"
+    ]
+  },
+  "recommended_integration_path": [
+    {
+      "step": 1,
+      "action": "Obtain explicit approval for which Phase D model(s) may be promoted (if any). Do not promote by default.",
+      "blocking": true
+    },
+    {
+      "step": 2,
+      "action": "Create a new deployment package format for Phase D (manifest, schema, preprocessing spec, model cards, version, cutoff, limitations).",
+      "blocking": true
+    },
+    {
+      "step": 3,
+      "action": "Implement a model-adapter layer in integrated_app that supports both Phase 3 and Phase D artifact contracts behind a config switch.",
+      "blocking": true
+    },
+    {
+      "step": 4,
+      "action": "Build feature adapters: UV1/UV2 base+gap features; RF 36 feat__ schema; enforce exact train-time preprocessing and column ordering.",
+      "blocking": true
+    },
+    {
+      "step": 5,
+      "action": "Add smoke tests: artifact load, schema validation, deterministic inference on fixtures, single-eye/fellow-eye behavior, API contract tests.",
+      "blocking": true
+    },
+    {
+      "step": 6,
+      "action": "Run in isolated staging only after tests pass; keep Phase 3 fallback. No public exposure.",
+      "blocking": true
+    }
+  ],
+  "do_not_do_now": [
+    "No model replacement",
+    "No retraining",
+    "No threshold/cutoff change",
+    "No HTML redesign",
+    "No public deployment",
+    "No overwrite of Phase 3 artifacts"
+  ]
+}

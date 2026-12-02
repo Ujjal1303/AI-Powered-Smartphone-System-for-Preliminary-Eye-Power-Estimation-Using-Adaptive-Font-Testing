@@ -1,0 +1,500 @@
+--- 
++++ 
+@@ -1,15 +1,12 @@
+-<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+-<w:document xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" mc:Ignorable="w14 wp14 w15">
++<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
++<w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh wp14">
+ <w:body>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="160" w:after="60"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="62D03C5A" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:before="160" w:after="60" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="41"/>
+@@ -18,14 +15,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="160"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="69A82AA0" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="160" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="28"/>
+@@ -34,14 +28,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="73782579" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="24"/>
+@@ -50,14 +41,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="63427BA1" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="24"/>
+@@ -66,14 +54,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="088DC641" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="24"/>
+@@ -82,14 +67,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="41FB5B45" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="24"/>
+@@ -98,14 +80,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="62E92D9F" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="24"/>
+@@ -114,14 +93,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="100" w:after="80"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="26881883" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:before="100" w:after="80" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="28"/>
+@@ -130,30 +106,29 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="160"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
+-<w:b w:val="false"/>
++<w:p w14:paraId="4E2114B5" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="160" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:sz w:val="24"/>
+ </w:rPr>
+-<w:t>This Report is Presented in Partial Fulfillment of the Requirements for the Degree of Bachelor of Science in Computer Science and Engineering</w:t>
+-</w:r>
+-</w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="80" w:after="60"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:t xml:space="preserve">This </w:t>
++</w:r>
++<w:r>
++<w:rPr>
++<w:sz w:val="24"/>
++</w:rPr>
++<w:t>Report is Presented in Partial Fulfillment of the Requirements for the Degree of Bachelor of Science in Computer Science and Engineering</w:t>
++</w:r>
++</w:p>
++<w:p w14:paraId="662449A8" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:before="80" w:after="60" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="28"/>
+@@ -162,14 +137,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="192A8D12" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="24"/>
+@@ -178,15 +150,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
+-<w:b w:val="false"/>
++<w:p w14:paraId="1072B99E" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:sz w:val="24"/>
+ </w:rPr>
+@@ -194,18 +162,18 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr/>
++<w:p w14:paraId="1C47A037" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
++<w:noProof/>
++</w:rPr>
+ <w:drawing>
+-<wp:inline distT="0" distB="0" distL="0" distR="0">
++<wp:inline distT="0" distB="0" distL="0" distR="0" wp14:anchorId="2320130F" wp14:editId="2087EDC8">
+ <wp:extent cx="658495" cy="658495"/>
+ <wp:effectExtent l="0" t="0" r="0" b="0"/>
+-<wp:docPr id="1" name="Picture 17" descr="" title=""/>
++<wp:docPr id="1" name="Picture 17"/>
+ <wp:cNvGraphicFramePr>
+ <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+@@ -215,5 +183,5 @@
+ <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+ <pic:nvPicPr>
+-<pic:cNvPr id="1" name="Picture 17" descr="" title=""/>
++<pic:cNvPr id="1" name="Picture 17"/>
+ <pic:cNvPicPr>
+ <a:picLocks noChangeAspect="1" noChangeArrowheads="1"/>
+@@ -221,5 +189,5 @@
+ </pic:nvPicPr>
+ <pic:blipFill>
+-<a:blip r:embed="rId2"/>
++<a:blip r:embed="rId8"/>
+ <a:stretch>
+ <a:fillRect/>
+@@ -243,14 +211,11 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
++<w:p w14:paraId="02DA3234" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="28"/>
+@@ -259,31 +224,29 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="20"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
+-<w:b w:val="false"/>
++<w:p w14:paraId="07C4AEAA" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="20" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:sz w:val="24"/>
+ </w:rPr>
+-<w:t>Dhaka, Bangladesh</w:t>
+-</w:r>
+-<w:r/>
+-</w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:spacing w:lineRule="auto" w:line="240" w:before="0" w:after="0"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century" w:ascii="Century" w:hAnsi="Century"/>
++<w:t>Dhaka</w:t>
++</w:r>
++<w:r>
++<w:rPr>
++<w:sz w:val="24"/>
++</w:rPr>
++<w:t>, Bangladesh</w:t>
++</w:r>
++</w:p>
++<w:p w14:paraId="1F6D64F6" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
++<w:jc w:val="center"/>
++</w:pPr>
++<w:r>
++<w:rPr>
+ <w:b/>
+ <w:sz w:val="24"/>
+@@ -292,20 +255,19 @@
+ </w:r>
+ </w:p>
+-<w:p>
+-<w:pPr>
+-<w:sectPr>
+-<w:headerReference w:type="even" r:id="rId31"/>
+-<w:headerReference w:type="default" r:id="rId32"/>
+-<w:headerReference w:type="first" r:id="rId33"/>
+-<w:footerReference w:type="even" r:id="rId34"/>
+-<w:footerReference w:type="default" r:id="rId35"/>
+-<w:footerReference w:type="first" r:id="rId36"/>
+-<w:type w:val="nextPage"/>
++<w:p w14:paraId="42C6FA7D" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
++<w:pPr>
++<w:sectPr w:rsidR="00FA21CD">
++<w:headerReference w:type="even" r:id="rId9"/>
++<w:headerReference w:type="default" r:id="rId10"/>
++<w:footerReference w:type="even" r:id="rId11"/>
++<w:footerReference w:type="default" r:id="rId12"/>
++<w:headerReference w:type="first" r:id="rId13"/>
++<w:footerReference w:type="first" r:id="rId14"/>
+ <w:pgSz w:w="11909" w:h="16834"/>
+-<w:pgMar w:left="1440" w:right="1440" w:gutter="0" w:header="0" w:top="1152" w:footer="1109" w:bottom="1152"/>
+-<w:formProt w:val="false"/>
++<w:pgMar w:top="1152" w:right="1440" w:bottom="1152" w:left="1440" w:header="0" w:footer="1109" w:gutter="0"/>
++<w:cols w:space="720"/>
++<w:formProt w:val="0"/>
+ <w:titlePg/>
+-<w:textDirection w:val="lrTb"/>
+-<w:docGrid w:type="default" w:linePitch="360" w:charSpace="0"/>
++<w:docGrid w:linePitch="360"/>
+ </w:sectPr>
+ </w:pPr>
+@@ -314,471 +276,464 @@
+ </w:r>
+ </w:p>
+-<w:p>
++<w:p w14:paraId="668462CA" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">
+ <w:pPr>
+ <w:pStyle w:val="Heading1"/>
+-<w:keepNext w:val="true"/>
+ <w:pBdr>
+ <w:bottom w:val="single" w:sz="6" w:space="8" w:color="000000"/>
+ </w:pBdr>
+-<w:spacing w:before="0" w:after="200"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:bookmarkStart w:id="0" w:name="__RefHeading___Toc29992_606347239"/>
++<w:spacing w:after="200"/>
++</w:pPr>
++<w:bookmarkStart w:id="0" w:name="_Toc246810763"/>
++<w:r>
++<w:rPr>
++<w:rFonts w:ascii="Century" w:eastAsia="Century" w:hAnsi="Century" w:cs="Century"/>
++<w:sz w:val="40"/>
++</w:rPr>
++<w:lastRenderedPageBreak/>
++<w:t>APPROVAL</w:t>
++</w:r>
+ <w:bookmarkEnd w:id="0"/>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century" w:ascii="Century" w:hAnsi="Century"/>
+-<w:b/>
+-<w:sz w:val="40"/>
+-</w:rPr>
+-<w:t>APPROVAL</w:t>
+-</w:r>
+-</w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
+-<w:i w:val="false"/>
+-<w:sz w:val="22"/>
+-</w:rPr>
+-<w:t>This project titled “VisionScreen Myopia: A Browser-Based Machine Learning System for Myopia Screening and Eye-Specific Spherical Refractive Power Estimation”, submitted by Ujjal Vowmick (ID: 0242310005101303) and Prokrity Banarjee (ID: 0242310005101926) to the Department of Computer Science and Engineering, Daffodil International University, is submitted for consideration toward partial fulfillment of the requirements for the degree of Bachelor of Science in Computer Science and Engineering.</w:t>
+-</w:r>
+-</w:p>
+-<w:p>
+-<w:pPr>
+-<w:pStyle w:val="Normal"/>
+-<w:jc w:val="center"/>
+-<w:rPr/>
+-</w:pPr>
+-<w:r>
+-<w:rPr>
+-<w:rFonts w:eastAsia="Century" w:cs="Century"/>
+-<w:i w:val="false"/>
+-<w:sz w:val="22"/>
+-</w:rPr>
++</w:p>
++<w:p w14:paraId="7FCECB93" w14:textId="77777777" w:rsidR="00FA21CD" w:rsidRDefault="00D9695F">

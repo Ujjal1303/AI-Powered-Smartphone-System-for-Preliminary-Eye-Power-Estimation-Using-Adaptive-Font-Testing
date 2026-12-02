@@ -1,0 +1,59 @@
+{
+  "adapter_id": "phaseD_uv2_h3_2",
+  "model_family": "uv2_hybrid",
+  "cutoff_d": -0.5,
+  "required_runtime_fields": [
+    "participant_id",
+    "eye"
+  ],
+  "feature_schema": {
+    "n_features": 31,
+    "feature_names": [
+      "near_min_font",
+      "near_accuracy",
+      "near_response_time",
+      "latency_slope",
+      "far_min_font",
+      "far_accuracy",
+      "far_response_time",
+      "far_latency_slope",
+      "age",
+      "cs_factor",
+      "A_max",
+      "uv_acc_gap",
+      "uv_font_gap",
+      "uv_rt_gap",
+      "uv_slope_gap",
+      "ff_near_min_font",
+      "ff_near_accuracy",
+      "ff_near_response_time",
+      "ff_latency_slope",
+      "ff_far_min_font",
+      "ff_far_accuracy",
+      "ff_far_response_time",
+      "ff_far_latency_slope",
+      "own_minus_ff_near_min_font",
+      "own_minus_ff_near_accuracy",
+      "own_minus_ff_near_response_time",
+      "own_minus_ff_latency_slope",
+      "own_minus_ff_far_min_font",
+      "own_minus_ff_far_accuracy",
+      "own_minus_ff_far_response_time",
+      "own_minus_ff_far_latency_slope"
+    ],
+    "order_strict": true,
+    "extra_features_rejected": true
+  },
+  "fellow_eye_policy": "required_numeric_finite_no_fabrication",
+  "uncertainty": "no_fabricated_ci_or_std",
+  "response_contract": [
+    "ok",
+    "adapter_id",
+    "model_version",
+    "cutoff_d",
+    "n_eyes",
+    "warnings",
+    "disclaimer",
+    "results"
+  ]
+}

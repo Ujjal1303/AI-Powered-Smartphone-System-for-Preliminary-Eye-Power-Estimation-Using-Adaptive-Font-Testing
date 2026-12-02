@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-11-29T02:03:18",
+  "mode": "READ_ONLY_INSPECTION",
+  "authoritative_template_v4_verified": false,
+  "exact_preserved_master_found": false,
+  "candidates": [
+    {
+      "rank": 1,
+      "file": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_DIU_Template_Final.docx",
+      "label": "VisionScreen_Myopia_FYDP_Defence_Report_DIU_Template_Final.docx",
+      "type": "Previously formatted VisionScreen report (DIU template applied)",
+      "pros": [
+        "Has 6 numbered chapters, DIU front matter, TOC/LOF/LOT, references, appendices, bookmarks/fields",
+        "Contains VisionScreen content and figures/tables/captions",
+        "Closest to required preserved-format working base among found files"
+      ],
+      "cons": [
+        "Not verified as exact requested preserved master filename",
+        "Content may be stale relative to Phase D/E/F audited results; must be carefully updated",
+        "No version (4) equivalence proof"
+      ]
+    },
+    {
+      "rank": 2,
+      "file": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_Final_25_References.docx",
+      "label": "VisionScreen_Myopia_FYDP_Defence_Report_Final_25_References.docx",
+      "type": "Previously formatted VisionScreen report (DIU template + 25 refs)",
+      "pros": [
+        "Same DIU structure as DIU Template Final; newer mtime and 25-reference variant",
+        "Complete front matter/6 chapters/appendices"
+      ],
+      "cons": [
+        "Not verified as preserved master; may diverge in content from DIU Template Final",
+        "Needs content audit before selection"
+      ]
+    },
+    {
+      "rank": 3,
+      "file": "C:\\Users\\User\\Downloads\\VisionScreen_Myopia_FYDP_Defence_Report_Corrected.docx",
+      "label": "VisionScreen_Myopia_FYDP_Defence_Report_Corrected.docx",
+      "type": "Previously formatted VisionScreen report (corrected)",
+      "pros": [
+        "DIU front matter, figures/tables present"
+      ],
+      "cons": [
+        "Chapter heading structure differs in detected heading1 titles; older/less complete than Final variants",
+        "Risk of missing chapter numbering/style consistency"
+      ]
+    },
+    {
+      "rank": 4,
+      "file": "C:\\Users\\User\\Downloads\\Telegram Desktop\\Sample FYDP Report for Research_Project.docx",
+      "label": "Sample FYDP Report for Research_Project.docx (unversioned)",
+      "type": "Original institutional/sample template-like document",
+      "pros": [
+        "Strong DIU/sample structure, TOC/LOF/LOT, automatic fields, 6 chapter headings",
+        "Useful formatting reference"
+      ],
+      "cons": [
+        "Unversioned; NOT version (4); no proof equivalent to (1)/(3)/(4)",
+        "Contains no VisionScreen research content; using it as master would require full content transplant, high formatting/field risk"
+      ]
+    }
+  ],
+  "recommendation": "A_WITH_CAUTION",
+  "recommendation_text": "Use an existing VisionScreen DIU-formatted document as the working master (prefer DIU_Template_Final or Final_25_References after content diff), with explicit caveat that exact requested preserved master filename and template v(4) are NOT verified. Do not claim template v(4) equivalence.",
+  "options": {
+    "A": {
+      "title": "Use existing VisionScreen DIU-formatted document as working master",
+      "advantages": [
+        "Preserves most existing VisionScreen structure/content/fields",
+        "Lower risk than full transplant",
+        "Has 6 chapters and DIU front matter"
+      ],
+      "risks": [
+        "Not the exact requested preserved master filename; may contain stale/unsupported numbers requiring careful Phase F-aligned rewrite",
+        "Template v(4) unverified"
+      ]
+    },
+    "B": {
+      "title": "Use unversioned Sample FYDP as formatting reference and VisionScreen report as content source",
+      "advantages": [
+        "Can compare formatting against institutional sample",
+        "May catch style drift"
+      ],
+      "risks": [
+        "Unversioned sample is not verified as v(4); full transplant/high risk to fields/bookmarks/pagination; time consuming; may introduce formatting regressions"
+      ]
+    },
+    "C": {
+      "title": "Stop and request exact authoritative template / preserved master",
+      "advantages": [
+        "Highest formatting fidelity confidence; avoids wrong-template risk"
+      ],
+      "risks": [
+        "Blocks Phase G until files provided"
+      ]
+    }
+  }
+}

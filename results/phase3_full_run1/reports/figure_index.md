@@ -1,0 +1,22 @@
+# Figure Index
+
+figure,png,pdf,caption,n
+01_fold_participant_eye_distribution,results\phase3_full_run1\figures\01_fold_participant_eye_distribution.png,results\phase3_full_run1\figures\01_fold_participant_eye_distribution.pdf,Participant and eye counts per outer fold (MAX_VALID_INDEPENDENT).,"participants=149, eyes=291"
+02_myopia_normal_distribution,results\phase3_full_run1\figures\02_myopia_normal_distribution.png,results\phase3_full_run1\figures\02_myopia_normal_distribution.pdf,Myopia (sphere <= -0.50 D) vs normal eye counts by outer fold.,"eyes=291, myopia=190, normal=101"
+03_sphere_histogram,results\phase3_full_run1\figures\03_sphere_histogram.png,results\phase3_full_run1\figures\03_sphere_histogram.pdf,Histogram of eye-level sphere power with -0.50 D cutoff.,eyes=291
+04_age_histogram,results\phase3_full_run1\figures\04_age_histogram.png,results\phase3_full_run1\figures\04_age_histogram.pdf,Participant-level age distribution.,participants=149
+05_feature_correlation_heatmap,results\phase3_full_run1\figures\05_feature_correlation_heatmap.png,results\phase3_full_run1\figures\05_feature_correlation_heatmap.pdf,Correlation heatmap for baseline features and sphere.,eyes=291
+06_pred_vs_actual_regression,results\phase3_full_run1\figures\06_pred_vs_actual_regression.png,results\phase3_full_run1\figures\06_pred_vs_actual_regression.pdf,Out-of-fold predicted vs actual sphere for each regression model.,"eyes=291, models=7"
+07_residual_distributions,results\phase3_full_run1\figures\07_residual_distributions.png,results\phase3_full_run1\figures\07_residual_distributions.pdf,Residual distributions for regression models.,eyes=291
+08_absolute_error_distributions,results\phase3_full_run1\figures\08_absolute_error_distributions.png,results\phase3_full_run1\figures\08_absolute_error_distributions.pdf,Absolute error distributions for regression models.,eyes=291
+09_regression_mae_comparison,results\phase3_full_run1\figures\09_regression_mae_comparison.png,results\phase3_full_run1\figures\09_regression_mae_comparison.pdf,Outer-fold MAE mean and standard deviation by regression model.,"folds=5, eyes=291"
+10_regression_r2_comparison,results\phase3_full_run1\figures\10_regression_r2_comparison.png,results\phase3_full_run1\figures\10_regression_r2_comparison.pdf,Outer-fold R² mean and standard deviation by regression model.,"folds=5, eyes=291"
+11_roc_curves,results\phase3_full_run1\figures\11_roc_curves.png,results\phase3_full_run1\figures\11_roc_curves.pdf,Out-of-fold ROC curves for classification models.,eyes=291
+12_pr_curves,results\phase3_full_run1\figures\12_pr_curves.png,results\phase3_full_run1\figures\12_pr_curves.pdf,Out-of-fold precision-recall curves for classification models.,eyes=291
+13_confusion_matrices,results\phase3_full_run1\figures\13_confusion_matrices.png,results\phase3_full_run1\figures\13_confusion_matrices.pdf,Out-of-fold confusion matrices by classification model.,eyes=291
+14_calibration_curves,results\phase3_full_run1\figures\14_calibration_curves.png,results\phase3_full_run1\figures\14_calibration_curves.pdf,Calibration curves for classification models.,eyes=291
+15_uv1_vs_uv2_comparison,results\phase3_full_run1\figures\15_uv1_vs_uv2_comparison.png,results\phase3_full_run1\figures\15_uv1_vs_uv2_comparison.pdf,UV1 vs UV2 comparison on key regression/classification metrics.,"folds=5, paired participant-level tests in statistical_comparison.xlsx"
+16_foldwise_performance,results\phase3_full_run1\figures\16_foldwise_performance.png,results\phase3_full_run1\figures\16_foldwise_performance.pdf,Fold-wise performance by model for regression MAE and classification Accuracy.,folds=5
+17_feature_importance_reg,results\phase3_full_run1\figures\17_feature_importance_reg.png,results\phase3_full_run1\figures\17_feature_importance_reg.pdf,Mean feature importance over outer folds for supported tree models; based on saved fold artifacts only.,"models=['Random_Forest', 'XGBoost'], folds=saved"
+17_feature_importance_cls,results\phase3_full_run1\figures\17_feature_importance_cls.png,results\phase3_full_run1\figures\17_feature_importance_cls.pdf,Mean feature importance over outer folds for supported tree models; based on saved fold artifacts only.,"models=['Random_Forest', 'XGBoost'], folds=saved"
+18_bootstrap_ci_plots,results\phase3_full_run1\figures\18_bootstrap_ci_plots.png,results\phase3_full_run1\figures\18_bootstrap_ci_plots.pdf,Participant-level bootstrap 95% confidence intervals for key metrics.,"bootstrap=2000, participant-level"

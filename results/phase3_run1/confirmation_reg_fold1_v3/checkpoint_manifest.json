@@ -1,0 +1,137 @@
+{
+  "generated": "2026-11-28T02:44:45.710809",
+  "exit_code": "0",
+  "stages": {
+    "Baseline_mean": {
+      "start": false,
+      "done": false
+    },
+    "Linear_Regression": {
+      "start": false,
+      "done": false
+    },
+    "Random_Forest": {
+      "start": false,
+      "done": false
+    },
+    "XGBoost": {
+      "start": false,
+      "done": false
+    },
+    "MLP": {
+      "start": false,
+      "done": false
+    },
+    "UV1": {
+      "start": false,
+      "done": false
+    },
+    "UV2": {
+      "start": false,
+      "done": false
+    }
+  },
+  "all_7_done": false,
+  "uv1_after_mlp": false,
+  "uv2_after_uv1": false,
+  "n_predictions": 406,
+  "reopen": {
+    "fold1_predictions.csv": {
+      "ok": true,
+      "rows": 406
+    },
+    "fold1_metrics.json": {
+      "ok": true,
+      "type": "list"
+    },
+    "selected_uv2_config.json": {
+      "ok": true,
+      "type": "dict"
+    }
+  },
+  "artifacts": {
+    "Baseline_mean": {
+      "joblib_exists": true,
+      "joblib_size": 1496,
+      "joblib_load": "EOFError: "
+    },
+    "Linear_Regression": {
+      "joblib_exists": true,
+      "joblib_size": 1800,
+      "joblib_load": "EOFError: "
+    },
+    "Random_Forest": {
+      "joblib_exists": true,
+      "joblib_size": 2698056,
+      "joblib_load": "EOFError: "
+    },
+    "XGBoost": {
+      "joblib_exists": true,
+      "joblib_size": 553000,
+      "joblib_load": "EOFError: "
+    },
+    "MLP": {
+      "joblib_exists": true,
+      "joblib_size": 1336,
+      "joblib_load": "EOFError: ",
+      "keras_exists": true,
+      "keras_load": "ok"
+    },
+    "UV1": {
+      "joblib_exists": true,
+      "joblib_size": 21304000,
+      "joblib_load": "ok",
+      "type": "UVModel"
+    },
+    "UV2": {
+      "joblib_exists": true,
+      "joblib_size": 8075669,
+      "joblib_load": "ok",
+      "type": "HybridUV2"
+    }
+  },
+  "files": {
+    "checkpoint_manifest.json": 3744,
+    "confirmation_report.md": 1482,
+    "execution_manifest.json": 1221,
+    "exit_code.txt": 3,
+    "fold1_metrics.json": 2329,
+    "fold1_predictions.csv": 45812,
+    "logs/execution_trace.log": 40565,
+    "logs/failures.json": 2,
+    "logs/failures_checkpoint.json": 2,
+    "logs/faulthandler.log": 52056,
+    "logs/gpu_events.json": 55587,
+    "logs/gpu_events_checkpoint.json": 55117,
+    "logs/gpu_events_live.json": 57333,
+    "logs/run.log": 38161,
+    "logs/run_checkpoint.log": 37912,
+    "logs/run_live.log": 40609,
+    "logs/thread_dump_live.txt": 3786,
+    "models/fold1/reg/Baseline_mean.joblib": 1496,
+    "models/fold1/reg/Linear_Regression.joblib": 1800,
+    "models/fold1/reg/MLP.joblib": 1336,
+    "models/fold1/reg/MLP.keras": 64693,
+    "models/fold1/reg/Random_Forest.joblib": 2698056,
+    "models/fold1/reg/UV1.joblib": 21304000,
+    "models/fold1/reg/UV2.joblib": 8075669,
+    "models/fold1/reg/XGBoost.joblib": 553000,
+    "predictions/outer_test_predictions_all.csv": 45812,
+    "predictions/outer_test_predictions_checkpoint.csv": 45812,
+    "run.ps1": 893,
+    "run_wrapper.log": 88,
+    "selected_uv2_config.json": 250,
+    "stderr.log": 3294,
+    "stdout.log": 81224,
+    "tables/metrics_by_fold_and_pooled.csv": 2067,
+    "tables/metrics_fold_mean_std.csv": 1140,
+    "tables/model_comparison_cls.csv": 220,
+    "tables/model_comparison_reg.csv": 1140,
+    "tables/paired_uv1_vs_uv2.csv": 246,
+    "tables/participant_bootstrap_ci.csv": 3325,
+    "tables/participant_level_cls.csv": 2,
+    "tables/participant_level_reg.csv": 25041,
+    "tables/uv2_inner_selection_log.csv": 217,
+    "tables/uv2_inner_selection_log_checkpoint.csv": 217
+  }
+}

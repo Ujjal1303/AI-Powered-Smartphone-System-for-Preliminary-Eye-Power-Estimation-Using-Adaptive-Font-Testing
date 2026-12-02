@@ -1,0 +1,63 @@
+[
+  {
+    "model": "Baseline_mean",
+    "save": "ok",
+    "same_process_max_abs": 0.0,
+    "fresh_exit": 0,
+    "fresh_process_max_abs": 0.0,
+    "fresh_n": 58,
+    "status": "PASS"
+  },
+  {
+    "model": "Linear_Regression",
+    "save": "ok",
+    "same_process_max_abs": 0.0,
+    "fresh_exit": 0,
+    "fresh_process_max_abs": 0.0,
+    "fresh_n": 58,
+    "status": "PASS"
+  },
+  {
+    "model": "Random_Forest",
+    "save": "ok",
+    "same_process_max_abs": 0.0,
+    "fresh_exit": 0,
+    "fresh_process_max_abs": 0.0,
+    "fresh_n": 58,
+    "status": "PASS"
+  },
+  {
+    "model": "XGBoost",
+    "save": "ok",
+    "same_process_max_abs": 0.0,
+    "fresh_exit": 0,
+    "fresh_process_max_abs": 0.0,
+    "fresh_n": 58,
+    "status": "PASS"
+  },
+  {
+    "model": "MLP",
+    "save": "ok",
+    "status": "FAIL",
+    "error": "'dict' object is not callable",
+    "trace": "Traceback (most recent call last):\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\results\\phase3_run1\\serialization_tests\\run_serialization_tests.py\", line 118, in main\n    pred2 = artifact_predict(str(art), df_te, task='reg')\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\results\\phase3_run1\\serialization_tests\\run_serialization_tests.py\", line 51, in artifact_predict\n    X = tfm(Xraw)[1]\nTypeError: 'dict' object is not callable\n"
+  },
+  {
+    "model": "UV1",
+    "save": "ok",
+    "same_process_max_abs": 0.0,
+    "fresh_exit": 0,
+    "fresh_process_max_abs": 0.0,
+    "fresh_n": 58,
+    "status": "PASS"
+  },
+  {
+    "model": "UV2",
+    "save": "ok",
+    "same_process_max_abs": 0.0,
+    "fresh_exit": 0,
+    "fresh_process_max_abs": 0.0,
+    "fresh_n": 58,
+    "status": "PASS"
+  }
+]

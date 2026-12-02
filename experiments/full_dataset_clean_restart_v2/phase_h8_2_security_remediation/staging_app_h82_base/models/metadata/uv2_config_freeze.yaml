@@ -1,0 +1,110 @@
+phase: phase2_1_uv2_config_freeze
+status: frozen_for_review_not_executed
+preserve_original_architecture: true
+base_model: HybridUV2 (src/uv_model_v2.py)
+cutoff_D: -0.5
+selection_strategy:
+  type: nested_cv_inner_selection
+  outer: 5-fold StratifiedGroupKFold participant-level, seed 42
+  inner: 5-fold StratifiedGroupKFold within outer-train only, seed 42
+  rule: select config by inner-CV primary metric only; never use outer-test fold
+  tie_breaker: prefer simpler config (fewer learners/features, lower complexity),
+    then higher ROC-AUC for cls / lower MAE for reg
+  final_refit: refit selected config on full outer-train, evaluate once on outer-test
+base_learners:
+  available:
+  - ridge
+  - et
+  - xgb
+  - rf
+  - cat
+  - hgb
+  - xgbh
+  default_v3:
+  - ridge
+  - et
+  - xgb
+  - rf
+  - cat
+  run_uv2_selected:
+  - et
+  - rf
+  - xgb
+  pre_registered_policy: Evaluate both v3-default and run_uv2-selected as fixed candidates
+    in inner CV; allow inner-CV to choose among pre-registered candidate set only.
+    No post-hoc outer-test selection.
+hyperparameter_search_space_pre_registered:
+  meta_alpha:
+  - 0.1
+  - 1.0
+  - 5.0
+  - 25.0
+  meta_kind:
+  - ridge
+  - ols
+  learners:
+  - - ridge
+    - et
+    - xgb
+    - rf
+    - cat
+  - - et
+    - rf
+    - xgb
+  - - ridge
+    - et
+    - xgb
+    - rf
+  use_fellow:
+  - true
+  use_deltas:
+  - true
+  - false
+  extra_ff:
+  - false
+  - true
+  extra_cols:
+  - none
+  - raw_rt_correct_blur_v2_selected
+  tail_weight:
+  - false
+  interval:
+  - 0.92
+  band:
+  - 0.15
+  referral_width:
+  - 1.5
+  disagree_quantile:
+  - 0.9
+fellow_eye_policy:
+  enabled: true
+  construction: lookup by (participant_id, opposite eye) within current split-permitted
+    dataframe only
+  no_raw_file_lookup: true
+  no_fellow_labels_or_sphere: true
+  missing_fellow: NaN then train-partition median imputation
+  deployment_note: lone-eye performance may degrade; document separately
+feature_selection:
+  default: none beyond pre-registered feature sets
+  if_used: fit inside inner-train only; validate in inner-val; never on outer-test
+imputation:
+  method: median
+  fit_scope: train partition only
+  clip: +/-3 sigma for latency_slope and far_latency_slope, fit on train only
+  scaling: StandardScaler fit on train only for baseline models; HybridUV2 uses internal
+    train-median prep as designed
+conformal_prediction:
+  enabled: true
+  interval: 0.92
+  method: split-conformal absolute residual quantile with finite-sample correction
+    on OOF/calibration within training scope
+  no_outer_test_tuning: true
+classification_threshold_selection:
+  cutoff_D: -0.5
+  probability_threshold: selected by max macro-F1 over linspace(0.2,0.8,61) on OOF/inner
+    validation only
+  no_outer_test_selection: true
+notes:
+- UV1/UV2 original architectures preserved.
+- v3 historical -0.25 monkeypatch must not be used in Phase 2 execution.
+- run_uv_v2 selected config is candidate, not automatic winner.

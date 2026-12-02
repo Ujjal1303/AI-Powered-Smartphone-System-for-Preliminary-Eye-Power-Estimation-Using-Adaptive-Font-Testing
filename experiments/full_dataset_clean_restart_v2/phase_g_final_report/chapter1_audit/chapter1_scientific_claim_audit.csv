@@ -1,0 +1,11 @@
+claim_id,paragraph_ref,statement,verdict,evidence,notes
+S1,1.1/1.3,958 original raw files (not 958 independent participants),VERIFIED,full_958_file_inventory.csv + Phase F,Qualified in Chapter 1 body
+S2,1.1/1.3,"941 regression-eligible, 933 classification-eligible, 17 missing/unparseable",VERIFIED,Phase D/F manifests,Present
+S3,1.1/1.4,290/291 canonical OOF coverage; PID 320 OD unresolved and excluded without fabrication,VERIFIED,Phase D.1/D.2/F,Present
+S4,1.2/1.3/1.4,Five outer folds / PRIMARY-anchored five-fold common-test validation,VERIFIED,Phase C/D/F,Present
+S5,1.1/1.3/1.5,No external/prospective clinical validation,VERIFIED,Phase F summary,Present
+S6,1.1/1.3,No physical eye-disease diagnosis; no cylinder/astigmatism estimation,VERIFIED,Project scope/F disclosures,Present
+S7,1.1/1.3/1.5,No demonstrated robust superiority of expanded models over PRIMARY,VERIFIED,primary_vs_new_model_comparison.csv / Phase F,Present
+S8,1.5,Phase F PASS WITH LIMITATIONS / no checked metric mismatches,VERIFIED_WITH_QUALIFICATION,PHASE_F_FINAL_AUDIT_SUMMARY.md,Qualification retained
+S9,Table 1.1,Table 1.1 measurable outputs reflect current Phase D clean-restart results,REQUIRES_MAJOR_REVISION,Phase D/F authoritative outputs,"Table 1.1 still contains historical Phase 3 values: 291 eyes/149 participants, 4,074 OOF rows, Phase 4/4.1, Phases 6-8 HTTP/Waitress. Conflicts with body text (958/941/933/17, 290/291, 2900 OOF rows, no external clinical validation)."
+S10,1.3,Objective 7 deployment feasibility wording,MINOR_ISSUE,Phase F/implementation scope,Should be explicitly bounded to prototype-level evidence and no external clinical deployment.

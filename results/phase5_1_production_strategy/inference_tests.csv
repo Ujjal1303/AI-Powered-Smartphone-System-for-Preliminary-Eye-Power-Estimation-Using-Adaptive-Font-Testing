@@ -1,0 +1,24 @@
+test,ok,detail
+reg/UV2/both_eyes,True,"{'n': 2, 'preds': [-2.8861595862418468, -3.1650878462172676]}"
+reg/UV2/single_eye,True,{'pred': -2.3296934305029438}
+cls/Random_Forest/both_eyes,True,"{'n': 2, 'preds': [1.0, 1.0]}"
+cls/Random_Forest/single_eye,True,{'pred': 1.0}
+cls/UV2/both_eyes,True,"{'n': 2, 'preds': [0.9998688662445337, 0.9997992910162135]}"
+cls/UV2/single_eye,True,{'pred': 0.9999329670016031}
+reg/UV2/missing_age_nan,True,"{'pred': [-2.3296934305029438], 'note': 'numeric output; backend should validate'}"
+cls/Random_Forest/missing_age_nan,True,"{'pred': [1.0], 'note': 'numeric output; backend should validate'}"
+cls/UV2/missing_age_nan,True,"{'pred': [0.9999329670016031], 'note': 'numeric output; backend should validate'}"
+reg/UV2/invalid_age_negative,True,"{'pred': [-2.3316631539621935], 'note': 'numeric output; backend must reject invalid range'}"
+cls/Random_Forest/invalid_age_negative,True,"{'pred': [1.0], 'note': 'numeric output; backend must reject invalid range'}"
+cls/UV2/invalid_age_negative,True,"{'pred': [0.9991199616599427], 'note': 'numeric output; backend must reject invalid range'}"
+reg/UV2/repeat_deterministic,True,{'maxdiff': 0.0}
+reg/UV2/reload_consistency,True,{'maxdiff': 0.0}
+cls/Random_Forest/repeat_deterministic,True,{'maxdiff': 0.0}
+cls/Random_Forest/reload_consistency,True,{'maxdiff': 0.0}
+cls/UV2/repeat_deterministic,True,{'maxdiff': 0.0}
+cls/UV2/reload_consistency,True,{'maxdiff': 0.0}
+cls/Random_Forest/cutoff_boundary_report,True,"{'probs': [1.0, 1.0], 'labels': [1, 1], 'note': 'classification cutoff is -0.50D at label definition; prob threshold is model-specific for cls prob'}"
+cls/UV2/cutoff_boundary_report,True,"{'probs': [0.9998688662445337, 0.9997992910162135], 'labels': [1, 1], 'note': 'classification cutoff is -0.50D at label definition; prob threshold is model-specific for cls prob'}"
+reg/UV2/fold_ensemble_mean,True,"{'mean': [-4.371798141823627, -4.623102748038251], 'std': [0.9759512393478744, 1.014373097075189], 'note': 'mean of fold predictions; only valid because fold configs compatible'}"
+cls/Random_Forest/fold_ensemble_mean,True,"{'mean': [0.9970000000000001, 1.0], 'std': [0.0040000000000000036, 0.0], 'note': 'mean of fold predictions; only valid because fold configs compatible'}"
+cls/UV2/fold_ensemble_mean,True,"{'mean': [0.9999678254196347, 0.9999543894413965], 'std': [5.0559114119815365e-05, 7.81464962966182e-05], 'note': 'mean of fold predictions; only valid because fold configs compatible'}"

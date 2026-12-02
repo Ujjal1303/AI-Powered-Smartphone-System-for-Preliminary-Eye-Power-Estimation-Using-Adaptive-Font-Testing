@@ -1,0 +1,1769 @@
+[
+  {
+    "time": "2026-11-28T02:36:41",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 02:36:41.805, NVIDIA GeForce RTX 4060, 22, 991, 8188, 41, [N/A]",
+    "mem_mb": 365.3
+  },
+  {
+    "time": "2026-11-28T02:36:41",
+    "event": "run_start",
+    "seed": 42,
+    "cutoff": -0.5,
+    "debug": true,
+    "tasks": "reg",
+    "outer_folds": "1",
+    "gpu": "2026/11/28 02:36:41.805, NVIDIA GeForce RTX 4060, 22, 991, 8188, 41, [N/A]",
+    "mem_mb": 365.3
+  },
+  {
+    "time": "2026-11-28T02:36:42",
+    "event": "data_loaded",
+    "n_rows": 291,
+    "n_participants": 149,
+    "myopia_m050": 190,
+    "normal_m050": 101,
+    "gpu": "2026/11/28 02:36:42.119, NVIDIA GeForce RTX 4060, 20, 990, 8188, 41, [N/A]",
+    "mem_mb": 371.3
+  },
+  {
+    "time": "2026-11-28T02:36:42",
+    "event": "outer_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "n_tr": 233,
+    "n_te": 58,
+    "debug_mode": true,
+    "gpu": "2026/11/28 02:36:42.352, NVIDIA GeForce RTX 4060, 20, 991, 8188, 41, [N/A]",
+    "mem_mb": 371.3
+  },
+  {
+    "time": "2026-11-28T02:36:42",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 1,
+    "n_tr": 192,
+    "n_va": 41,
+    "gpu": "2026/11/28 02:36:42.587, NVIDIA GeForce RTX 4060, 24, 991, 8188, 41, [N/A]",
+    "mem_mb": 371.3
+  },
+  {
+    "time": "2026-11-28T02:36:43",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 371.3,
+    "gpu": "2026/11/28 02:36:43.021, NVIDIA GeForce RTX 4060, 7, 991, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:43",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 371.3,
+    "gpu": "2026/11/28 02:36:43.503, NVIDIA GeForce RTX 4060, 6, 991, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:43",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      192,
+      13
+    ],
+    "Xte": [
+      41,
+      13
+    ],
+    "mem_mb": 371.4,
+    "gpu": "2026/11/28 02:36:43.971, NVIDIA GeForce RTX 4060, 6, 992, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:44",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 371.3,
+    "gpu": "2026/11/28 02:36:44.451, NVIDIA GeForce RTX 4060, 7, 992, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:44",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 371.3,
+    "gpu": "2026/11/28 02:36:44.934, NVIDIA GeForce RTX 4060, 7, 991, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:53",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 655.6,
+    "gpu": "2026/11/28 02:36:53.469, NVIDIA GeForce RTX 4060, 8, 970, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:53",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 655.6,
+    "gpu": "2026/11/28 02:36:53.951, NVIDIA GeForce RTX 4060, 8, 970, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:54",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 41,
+    "mem_mb": 655.6,
+    "gpu": "2026/11/28 02:36:54.510, NVIDIA GeForce RTX 4060, 8, 978, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:54",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 1,
+    "sec": 11.99,
+    "metric": 0.45757745050561305,
+    "gpu": "2026/11/28 02:36:54.805, NVIDIA GeForce RTX 4060, 8, 978, 8188, 43, [N/A]",
+    "mem_mb": 655.6
+  },
+  {
+    "time": "2026-11-28T02:36:55",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 2,
+    "n_tr": 191,
+    "n_va": 42,
+    "gpu": "2026/11/28 02:36:55.039, NVIDIA GeForce RTX 4060, 9, 978, 8188, 42, [N/A]",
+    "mem_mb": 655.7
+  },
+  {
+    "time": "2026-11-28T02:36:55",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 655.7,
+    "gpu": "2026/11/28 02:36:55.489, NVIDIA GeForce RTX 4060, 9, 978, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:55",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 655.7,
+    "gpu": "2026/11/28 02:36:55.989, NVIDIA GeForce RTX 4060, 11, 977, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:56",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      191,
+      13
+    ],
+    "Xte": [
+      42,
+      13
+    ],
+    "mem_mb": 655.7,
+    "gpu": "2026/11/28 02:36:56.471, NVIDIA GeForce RTX 4060, 25, 978, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:56",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 655.7,
+    "gpu": "2026/11/28 02:36:56.956, NVIDIA GeForce RTX 4060, 25, 978, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:36:57",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 02:36:57.251, NVIDIA GeForce RTX 4060, 25, 978, 8188, 42, [N/A]",
+    "mem_mb": 655.7
+  },
+  {
+    "time": "2026-11-28T02:36:57",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 655.7,
+    "gpu": "2026/11/28 02:36:57.455, NVIDIA GeForce RTX 4060, 23, 978, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:05",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 687.5,
+    "gpu": "2026/11/28 02:37:05.940, NVIDIA GeForce RTX 4060, 6, 993, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:06",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 687.5,
+    "gpu": "2026/11/28 02:37:06.440, NVIDIA GeForce RTX 4060, 6, 997, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:07",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 42,
+    "mem_mb": 687.5,
+    "gpu": "2026/11/28 02:37:07.080, NVIDIA GeForce RTX 4060, 6, 1001, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:07",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 2,
+    "sec": 12.09,
+    "metric": 0.7165624617809272,
+    "gpu": "2026/11/28 02:37:07.363, NVIDIA GeForce RTX 4060, 6, 1002, 8188, 44, [N/A]",
+    "mem_mb": 675.8
+  },
+  {
+    "time": "2026-11-28T02:37:07",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 3,
+    "n_tr": 193,
+    "n_va": 40,
+    "gpu": "2026/11/28 02:37:07.611, NVIDIA GeForce RTX 4060, 6, 1001, 8188, 43, [N/A]",
+    "mem_mb": 676.0
+  },
+  {
+    "time": "2026-11-28T02:37:08",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 676.0,
+    "gpu": "2026/11/28 02:37:08.059, NVIDIA GeForce RTX 4060, 5, 999, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:08",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 676.0,
+    "gpu": "2026/11/28 02:37:08.557, NVIDIA GeForce RTX 4060, 8, 999, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:09",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      193,
+      13
+    ],
+    "Xte": [
+      40,
+      13
+    ],
+    "mem_mb": 648.0,
+    "gpu": "2026/11/28 02:37:09.054, NVIDIA GeForce RTX 4060, 15, 999, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:09",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 648.0,
+    "gpu": "2026/11/28 02:37:09.534, NVIDIA GeForce RTX 4060, 21, 999, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:10",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 648.0,
+    "gpu": "2026/11/28 02:37:10.015, NVIDIA GeForce RTX 4060, 21, 957, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:12",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 02:37:12.649, NVIDIA GeForce RTX 4060, 41, 1009, 8188, 44, [N/A]",
+    "mem_mb": 660.6
+  },
+  {
+    "time": "2026-11-28T02:37:18",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 662.0,
+    "gpu": "2026/11/28 02:37:18.544, NVIDIA GeForce RTX 4060, 11, 1084, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:19",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 662.0,
+    "gpu": "2026/11/28 02:37:19.044, NVIDIA GeForce RTX 4060, 11, 1084, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:19",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 40,
+    "mem_mb": 662.0,
+    "gpu": "2026/11/28 02:37:19.651, NVIDIA GeForce RTX 4060, 8, 1086, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:19",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 3,
+    "sec": 12.09,
+    "metric": 0.40322690289404656,
+    "gpu": "2026/11/28 02:37:19.979, NVIDIA GeForce RTX 4060, 10, 1086, 8188, 43, [N/A]",
+    "mem_mb": 660.9
+  },
+  {
+    "time": "2026-11-28T02:37:20",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 4,
+    "n_tr": 172,
+    "n_va": 61,
+    "gpu": "2026/11/28 02:37:20.222, NVIDIA GeForce RTX 4060, 10, 1086, 8188, 43, [N/A]",
+    "mem_mb": 660.9
+  },
+  {
+    "time": "2026-11-28T02:37:20",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 660.9,
+    "gpu": "2026/11/28 02:37:20.660, NVIDIA GeForce RTX 4060, 8, 1088, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:21",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 660.9,
+    "gpu": "2026/11/28 02:37:21.157, NVIDIA GeForce RTX 4060, 8, 1087, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:21",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      172,
+      13
+    ],
+    "Xte": [
+      61,
+      13
+    ],
+    "mem_mb": 660.9,
+    "gpu": "2026/11/28 02:37:21.654, NVIDIA GeForce RTX 4060, 27, 1087, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:22",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 660.9,
+    "gpu": "2026/11/28 02:37:22.136, NVIDIA GeForce RTX 4060, 16, 1074, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:22",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 660.9,
+    "gpu": "2026/11/28 02:37:22.634, NVIDIA GeForce RTX 4060, 25, 1050, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:28",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 02:37:28.203, NVIDIA GeForce RTX 4060, 25, 7823, 8188, 45, [N/A]",
+    "mem_mb": 764.9
+  },
+  {
+    "time": "2026-11-28T02:37:31",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 728.9,
+    "gpu": "2026/11/28 02:37:31.275, NVIDIA GeForce RTX 4060, 17, 1106, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:31",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 728.9,
+    "gpu": "2026/11/28 02:37:31.811, NVIDIA GeForce RTX 4060, 5, 1097, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:32",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 61,
+    "mem_mb": 729.0,
+    "gpu": "2026/11/28 02:37:32.495, NVIDIA GeForce RTX 4060, 1, 1105, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:32",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 4,
+    "sec": 12.36,
+    "metric": 0.7818379422365249,
+    "gpu": "2026/11/28 02:37:32.808, NVIDIA GeForce RTX 4060, 1, 1105, 8188, 43, [N/A]",
+    "mem_mb": 729.0
+  },
+  {
+    "time": "2026-11-28T02:37:33",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 5,
+    "n_tr": 184,
+    "n_va": 49,
+    "gpu": "2026/11/28 02:37:33.076, NVIDIA GeForce RTX 4060, 2, 1105, 8188, 43, [N/A]",
+    "mem_mb": 729.0
+  },
+  {
+    "time": "2026-11-28T02:37:33",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_v3default",
+    "mem_mb": 729.0,
+    "gpu": "2026/11/28 02:37:33.556, NVIDIA GeForce RTX 4060, 22, 1097, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:34",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 0,
+    "extra_ff": false,
+    "mem_mb": 729.0,
+    "gpu": "2026/11/28 02:37:34.058, NVIDIA GeForce RTX 4060, 10, 1082, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:34",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      184,
+      13
+    ],
+    "Xte": [
+      49,
+      13
+    ],
+    "mem_mb": 729.0,
+    "gpu": "2026/11/28 02:37:34.600, NVIDIA GeForce RTX 4060, 10, 1040, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:35",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "ridge",
+      "et",
+      "xgb",
+      "rf",
+      "cat"
+    ],
+    "mem_mb": 729.0,
+    "gpu": "2026/11/28 02:37:35.128, NVIDIA GeForce RTX 4060, 5, 1040, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:35",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_v3default",
+    "mem_mb": 729.0,
+    "gpu": "2026/11/28 02:37:35.630, NVIDIA GeForce RTX 4060, 5, 1040, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:43",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 02:37:43.724, NVIDIA GeForce RTX 4060, 23, 7785, 8188, 45, [N/A]",
+    "mem_mb": 798.8
+  },
+  {
+    "time": "2026-11-28T02:37:48",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_v3default",
+    "mem_mb": 696.2,
+    "gpu": "2026/11/28 02:37:48.980, NVIDIA GeForce RTX 4060, 7, 1064, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:49",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_v3default",
+    "mem_mb": 696.2,
+    "gpu": "2026/11/28 02:37:49.513, NVIDIA GeForce RTX 4060, 8, 1056, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:50",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_v3default",
+    "n": 49,
+    "mem_mb": 696.2,
+    "gpu": "2026/11/28 02:37:50.232, NVIDIA GeForce RTX 4060, 8, 1054, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:50",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "inner_fold": 5,
+    "sec": 17.21,
+    "metric": 0.8880022819251853,
+    "gpu": "2026/11/28 02:37:50.558, NVIDIA GeForce RTX 4060, 4, 1054, 8188, 43, [N/A]",
+    "mem_mb": 696.2
+  },
+  {
+    "time": "2026-11-28T02:37:50",
+    "event": "uv2_candidate_done",
+    "task": "reg",
+    "candidate": "uv2_v3default",
+    "score": 0.6494414078684594,
+    "gpu": "2026/11/28 02:37:50.822, NVIDIA GeForce RTX 4060, 4, 1053, 8188, 43, [N/A]",
+    "mem_mb": 696.2
+  },
+  {
+    "time": "2026-11-28T02:37:51",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 1,
+    "n_tr": 192,
+    "n_va": 41,
+    "gpu": "2026/11/28 02:37:51.089, NVIDIA GeForce RTX 4060, 3, 1053, 8188, 44, [N/A]",
+    "mem_mb": 696.2
+  },
+  {
+    "time": "2026-11-28T02:37:51",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 696.2,
+    "gpu": "2026/11/28 02:37:51.573, NVIDIA GeForce RTX 4060, 4, 1058, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:52",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 668.2,
+    "gpu": "2026/11/28 02:37:52.115, NVIDIA GeForce RTX 4060, 2, 1056, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:52",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      192,
+      43
+    ],
+    "Xte": [
+      41,
+      43
+    ],
+    "mem_mb": 668.2,
+    "gpu": "2026/11/28 02:37:52.642, NVIDIA GeForce RTX 4060, 10, 1052, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:53",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 668.2,
+    "gpu": "2026/11/28 02:37:53.139, NVIDIA GeForce RTX 4060, 0, 1052, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:53",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 668.2,
+    "gpu": "2026/11/28 02:37:53.670, NVIDIA GeForce RTX 4060, 0, 1052, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:37:59",
+    "event": "monitor",
+    "threads": 29,
+    "gpu": "2026/11/28 02:37:59.189, NVIDIA GeForce RTX 4060, 37, 979, 8188, 44, [N/A]",
+    "mem_mb": 669.5
+  },
+  {
+    "time": "2026-11-28T02:38:00",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 669.1,
+    "gpu": "2026/11/28 02:38:00.229, NVIDIA GeForce RTX 4060, 40, 979, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:00",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 669.1,
+    "gpu": "2026/11/28 02:38:00.757, NVIDIA GeForce RTX 4060, 3, 996, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:01",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 41,
+    "mem_mb": 669.1,
+    "gpu": "2026/11/28 02:38:01.520, NVIDIA GeForce RTX 4060, 3, 996, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:01",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 1,
+    "sec": 10.48,
+    "metric": 0.4964836384934252,
+    "gpu": "2026/11/28 02:38:01.832, NVIDIA GeForce RTX 4060, 3, 996, 8188, 43, [N/A]",
+    "mem_mb": 669.1
+  },
+  {
+    "time": "2026-11-28T02:38:02",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 2,
+    "n_tr": 191,
+    "n_va": 42,
+    "gpu": "2026/11/28 02:38:02.081, NVIDIA GeForce RTX 4060, 1, 996, 8188, 43, [N/A]",
+    "mem_mb": 669.1
+  },
+  {
+    "time": "2026-11-28T02:38:02",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 669.1,
+    "gpu": "2026/11/28 02:38:02.552, NVIDIA GeForce RTX 4060, 2, 996, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:03",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 669.1,
+    "gpu": "2026/11/28 02:38:03.082, NVIDIA GeForce RTX 4060, 15, 972, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:03",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      191,
+      43
+    ],
+    "Xte": [
+      42,
+      43
+    ],
+    "mem_mb": 669.1,
+    "gpu": "2026/11/28 02:38:03.597, NVIDIA GeForce RTX 4060, 7, 972, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:04",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 669.1,
+    "gpu": "2026/11/28 02:38:04.139, NVIDIA GeForce RTX 4060, 31, 981, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:04",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 669.1,
+    "gpu": "2026/11/28 02:38:04.666, NVIDIA GeForce RTX 4060, 35, 981, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:11",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 621.5,
+    "gpu": "2026/11/28 02:38:11.324, NVIDIA GeForce RTX 4060, 39, 1000, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:11",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 621.5,
+    "gpu": "2026/11/28 02:38:11.837, NVIDIA GeForce RTX 4060, 3, 1000, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:12",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 42,
+    "mem_mb": 621.5,
+    "gpu": "2026/11/28 02:38:12.626, NVIDIA GeForce RTX 4060, 5, 1001, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:12",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 2,
+    "sec": 10.59,
+    "metric": 0.7478060957052338,
+    "gpu": "2026/11/28 02:38:12.919, NVIDIA GeForce RTX 4060, 2, 1001, 8188, 43, [N/A]",
+    "mem_mb": 621.5
+  },
+  {
+    "time": "2026-11-28T02:38:13",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 3,
+    "n_tr": 193,
+    "n_va": 40,
+    "gpu": "2026/11/28 02:38:13.166, NVIDIA GeForce RTX 4060, 2, 1001, 8188, 43, [N/A]",
+    "mem_mb": 621.5
+  },
+  {
+    "time": "2026-11-28T02:38:13",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 621.5,
+    "gpu": "2026/11/28 02:38:13.634, NVIDIA GeForce RTX 4060, 2, 1000, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:14",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 621.5,
+    "gpu": "2026/11/28 02:38:14.147, NVIDIA GeForce RTX 4060, 2, 1000, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:14",
+    "event": "monitor",
+    "threads": 4,
+    "gpu": "2026/11/28 02:38:14.644, NVIDIA GeForce RTX 4060, 3, 1000, 8188, 43, [N/A]",
+    "mem_mb": 621.5
+  },
+  {
+    "time": "2026-11-28T02:38:14",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      193,
+      43
+    ],
+    "Xte": [
+      40,
+      43
+    ],
+    "mem_mb": 621.5,
+    "gpu": "2026/11/28 02:38:14.675, NVIDIA GeForce RTX 4060, 3, 1000, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:15",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 621.5,
+    "gpu": "2026/11/28 02:38:15.206, NVIDIA GeForce RTX 4060, 5, 980, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:15",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 621.5,
+    "gpu": "2026/11/28 02:38:15.720, NVIDIA GeForce RTX 4060, 12, 948, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:22",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 623.9,
+    "gpu": "2026/11/28 02:38:22.653, NVIDIA GeForce RTX 4060, 31, 972, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:23",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 623.9,
+    "gpu": "2026/11/28 02:38:23.167, NVIDIA GeForce RTX 4060, 1, 972, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:23",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 40,
+    "mem_mb": 623.9,
+    "gpu": "2026/11/28 02:38:23.930, NVIDIA GeForce RTX 4060, 2, 970, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:24",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 3,
+    "sec": 10.83,
+    "metric": 0.32112173362478175,
+    "gpu": "2026/11/28 02:38:24.240, NVIDIA GeForce RTX 4060, 2, 970, 8188, 43, [N/A]",
+    "mem_mb": 623.9
+  },
+  {
+    "time": "2026-11-28T02:38:24",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 4,
+    "n_tr": 172,
+    "n_va": 61,
+    "gpu": "2026/11/28 02:38:24.504, NVIDIA GeForce RTX 4060, 4, 971, 8188, 43, [N/A]",
+    "mem_mb": 623.9
+  },
+  {
+    "time": "2026-11-28T02:38:24",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 623.9,
+    "gpu": "2026/11/28 02:38:24.972, NVIDIA GeForce RTX 4060, 5, 973, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:25",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 623.9,
+    "gpu": "2026/11/28 02:38:25.500, NVIDIA GeForce RTX 4060, 26, 973, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:26",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      172,
+      43
+    ],
+    "Xte": [
+      61,
+      43
+    ],
+    "mem_mb": 623.9,
+    "gpu": "2026/11/28 02:38:26.015, NVIDIA GeForce RTX 4060, 22, 975, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:26",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 623.9,
+    "gpu": "2026/11/28 02:38:26.544, NVIDIA GeForce RTX 4060, 7, 976, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:27",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 623.9,
+    "gpu": "2026/11/28 02:38:27.083, NVIDIA GeForce RTX 4060, 42, 1067, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:30",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 02:38:30.090, NVIDIA GeForce RTX 4060, 4, 988, 8188, 42, [N/A]",
+    "mem_mb": 626.3
+  },
+  {
+    "time": "2026-11-28T02:38:32",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 624.3,
+    "gpu": "2026/11/28 02:38:32.813, NVIDIA GeForce RTX 4060, 49, 1073, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:33",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 624.3,
+    "gpu": "2026/11/28 02:38:33.313, NVIDIA GeForce RTX 4060, 13, 1118, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:33",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 61,
+    "mem_mb": 624.3,
+    "gpu": "2026/11/28 02:38:33.957, NVIDIA GeForce RTX 4060, 7, 1118, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:34",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 4,
+    "sec": 9.5,
+    "metric": 0.6999186093097429,
+    "gpu": "2026/11/28 02:38:34.252, NVIDIA GeForce RTX 4060, 7, 1118, 8188, 45, [N/A]",
+    "mem_mb": 624.3
+  },
+  {
+    "time": "2026-11-28T02:38:34",
+    "event": "inner_fold_start",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 5,
+    "n_tr": 184,
+    "n_va": 49,
+    "gpu": "2026/11/28 02:38:34.502, NVIDIA GeForce RTX 4060, 29, 1093, 8188, 44, [N/A]",
+    "mem_mb": 624.3
+  },
+  {
+    "time": "2026-11-28T02:38:34",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 624.3,
+    "gpu": "2026/11/28 02:38:34.956, NVIDIA GeForce RTX 4060, 22, 1041, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:35",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 624.3,
+    "gpu": "2026/11/28 02:38:35.457, NVIDIA GeForce RTX 4060, 19, 1043, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:35",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      184,
+      43
+    ],
+    "Xte": [
+      49,
+      43
+    ],
+    "mem_mb": 624.3,
+    "gpu": "2026/11/28 02:38:35.969, NVIDIA GeForce RTX 4060, 25, 1034, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:36",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 624.3,
+    "gpu": "2026/11/28 02:38:36.471, NVIDIA GeForce RTX 4060, 17, 1034, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:36",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 624.3,
+    "gpu": "2026/11/28 02:38:36.971, NVIDIA GeForce RTX 4060, 29, 1034, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:41",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 624.7,
+    "gpu": "2026/11/28 02:38:41.339, NVIDIA GeForce RTX 4060, 50, 1186, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:41",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "uv2_run_uv2_selected",
+    "mem_mb": 624.7,
+    "gpu": "2026/11/28 02:38:41.842, NVIDIA GeForce RTX 4060, 8, 1163, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:42",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "uv2_run_uv2_selected",
+    "n": 49,
+    "mem_mb": 624.7,
+    "gpu": "2026/11/28 02:38:42.495, NVIDIA GeForce RTX 4060, 6, 1144, 8188, 45, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:42",
+    "event": "inner_fold_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "inner_fold": 5,
+    "sec": 8.04,
+    "metric": 0.8373221459502834,
+    "gpu": "2026/11/28 02:38:42.789, NVIDIA GeForce RTX 4060, 6, 1150, 8188, 45, [N/A]",
+    "mem_mb": 624.7
+  },
+  {
+    "time": "2026-11-28T02:38:43",
+    "event": "uv2_candidate_done",
+    "task": "reg",
+    "candidate": "uv2_run_uv2_selected",
+    "score": 0.6205304446166935,
+    "gpu": "2026/11/28 02:38:43.041, NVIDIA GeForce RTX 4060, 7, 1195, 8188, 45, [N/A]",
+    "mem_mb": 624.7
+  },
+  {
+    "time": "2026-11-28T02:38:43",
+    "event": "uv2_selected",
+    "task": "reg",
+    "outer_fold": 1,
+    "selected": "uv2_run_uv2_selected",
+    "gpu": "2026/11/28 02:38:43.302, NVIDIA GeForce RTX 4060, 7, 1207, 8188, 45, [N/A]",
+    "mem_mb": 624.7
+  },
+  {
+    "time": "2026-11-28T02:38:43",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "kind": "baseline_reg",
+    "gpu": "2026/11/28 02:38:43.548, NVIDIA GeForce RTX 4060, 16, 1126, 8188, 43, [N/A]",
+    "mem_mb": 624.7
+  },
+  {
+    "time": "2026-11-28T02:38:44",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "mem_mb": 624.7,
+    "gpu": "2026/11/28 02:38:44.030, NVIDIA GeForce RTX 4060, 23, 1173, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:44",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "sec": 0.79,
+    "gpu": false,
+    "mem_mb": 624.7
+  },
+  {
+    "time": "2026-11-28T02:38:44",
+    "event": "artifact_save_failed",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "error": "Can't pickle <function fit_transforms.<locals>.transform at 0x000002570AA57C70>: it's not found as preprocess.fit_transforms.<locals>.transform",
+    "trace": "und method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 1071, in save_global\n    raise PicklingError(\n_pickle.PicklingError: Can't pickle <function fit_transforms.<locals>.transform at 0x000002570AA57C70>: it's not found as preprocess.fit_transforms.<locals>.transform\n",
+    "gpu": "2026/11/28 02:38:44.618, NVIDIA GeForce RTX 4060, 10, 1257, 8188, 44, [N/A]",
+    "mem_mb": 624.7
+  },
+  {
+    "time": "2026-11-28T02:38:45",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Baseline_mean",
+    "sec": 0.79,
+    "mem_mb": 624.7,
+    "gpu": "2026/11/28 02:38:45.109, NVIDIA GeForce RTX 4060, 10, 1273, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:45",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "kind": "sk_reg",
+    "gpu": "2026/11/28 02:38:45.420, NVIDIA GeForce RTX 4060, 9, 1272, 8188, 44, [N/A]",
+    "mem_mb": 624.7
+  },
+  {
+    "time": "2026-11-28T02:38:45",
+    "event": "monitor",
+    "threads": 4,
+    "gpu": "2026/11/28 02:38:45.589, NVIDIA GeForce RTX 4060, 9, 1272, 8188, 44, [N/A]",
+    "mem_mb": 624.8
+  },
+  {
+    "time": "2026-11-28T02:38:45",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "mem_mb": 624.7,
+    "gpu": "2026/11/28 02:38:45.911, NVIDIA GeForce RTX 4060, 8, 1275, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:46",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "sec": 0.8,
+    "gpu": false,
+    "mem_mb": 624.9
+  },
+  {
+    "time": "2026-11-28T02:38:46",
+    "event": "artifact_save_failed",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "error": "Can't pickle <function fit_transforms.<locals>.transform at 0x000002570AA85B40>: it's not found as preprocess.fit_transforms.<locals>.transform",
+    "trace": "und method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 1071, in save_global\n    raise PicklingError(\n_pickle.PicklingError: Can't pickle <function fit_transforms.<locals>.transform at 0x000002570AA85B40>: it's not found as preprocess.fit_transforms.<locals>.transform\n",
+    "gpu": "2026/11/28 02:38:46.497, NVIDIA GeForce RTX 4060, 15, 1279, 8188, 44, [N/A]",
+    "mem_mb": 624.9
+  },
+  {
+    "time": "2026-11-28T02:38:47",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Linear_Regression",
+    "sec": 0.8,
+    "mem_mb": 624.9,
+    "gpu": "2026/11/28 02:38:46.996, NVIDIA GeForce RTX 4060, 41, 1279, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:47",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "kind": "sk_reg",
+    "gpu": "2026/11/28 02:38:47.306, NVIDIA GeForce RTX 4060, 41, 1290, 8188, 43, [N/A]",
+    "mem_mb": 624.9
+  },
+  {
+    "time": "2026-11-28T02:38:47",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "mem_mb": 624.9,
+    "gpu": "2026/11/28 02:38:47.759, NVIDIA GeForce RTX 4060, 11, 1292, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:48",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "sec": 0.89,
+    "gpu": false,
+    "mem_mb": 625.0
+  },
+  {
+    "time": "2026-11-28T02:38:48",
+    "event": "artifact_save_failed",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "error": "Can't pickle <function fit_transforms.<locals>.transform at 0x00000256E68EF520>: it's not found as preprocess.fit_transforms.<locals>.transform",
+    "trace": "und method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 1071, in save_global\n    raise PicklingError(\n_pickle.PicklingError: Can't pickle <function fit_transforms.<locals>.transform at 0x00000256E68EF520>: it's not found as preprocess.fit_transforms.<locals>.transform\n",
+    "gpu": "2026/11/28 02:38:48.473, NVIDIA GeForce RTX 4060, 4, 1302, 8188, 43, [N/A]",
+    "mem_mb": 625.2
+  },
+  {
+    "time": "2026-11-28T02:38:48",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "Random_Forest",
+    "sec": 0.89,
+    "mem_mb": 625.4,
+    "gpu": "2026/11/28 02:38:48.951, NVIDIA GeForce RTX 4060, 36, 1302, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:49",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "kind": "sk_reg",
+    "gpu": "2026/11/28 02:38:49.244, NVIDIA GeForce RTX 4060, 36, 1302, 8188, 43, [N/A]",
+    "mem_mb": 625.4
+  },
+  {
+    "time": "2026-11-28T02:38:49",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "mem_mb": 625.4,
+    "gpu": "2026/11/28 02:38:49.693, NVIDIA GeForce RTX 4060, 21, 1302, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:50",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "sec": 1.22,
+    "gpu": true,
+    "mem_mb": 625.7
+  },
+  {
+    "time": "2026-11-28T02:38:50",
+    "event": "artifact_save_failed",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "error": "Can't pickle <function fit_transforms.<locals>.transform at 0x000002570AA57AC0>: it's not found as preprocess.fit_transforms.<locals>.transform",
+    "trace": "und method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 1071, in save_global\n    raise PicklingError(\n_pickle.PicklingError: Can't pickle <function fit_transforms.<locals>.transform at 0x000002570AA57AC0>: it's not found as preprocess.fit_transforms.<locals>.transform\n",
+    "gpu": "2026/11/28 02:38:50.728, NVIDIA GeForce RTX 4060, 58, 1308, 8188, 43, [N/A]",
+    "mem_mb": 625.8
+  },
+  {
+    "time": "2026-11-28T02:38:51",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "XGBoost",
+    "sec": 1.22,
+    "mem_mb": 625.8,
+    "gpu": "2026/11/28 02:38:51.180, NVIDIA GeForce RTX 4060, 6, 1308, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:51",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "kind": "keras_reg",
+    "gpu": "2026/11/28 02:38:51.460, NVIDIA GeForce RTX 4060, 7, 1306, 8188, 43, [N/A]",
+    "mem_mb": 625.8
+  },
+  {
+    "time": "2026-11-28T02:38:51",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "mem_mb": 625.8,
+    "gpu": "2026/11/28 02:38:51.912, NVIDIA GeForce RTX 4060, 5, 1302, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:52",
+    "event": "stage",
+    "stage": "mlp_tf_device_set",
+    "model": "MLP",
+    "mem_mb": 625.8,
+    "gpu": "2026/11/28 02:38:52.411, NVIDIA GeForce RTX 4060, 24, 1300, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:57",
+    "event": "stage",
+    "stage": "mlp_tf_cleanup_start",
+    "model": "MLP",
+    "mem_mb": 691.0,
+    "gpu": "2026/11/28 02:38:57.177, NVIDIA GeForce RTX 4060, 33, 1292, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:58",
+    "event": "stage",
+    "stage": "mlp_tf_cleanup_done",
+    "model": "MLP",
+    "mem_mb": 693.4,
+    "gpu": "2026/11/28 02:38:58.152, NVIDIA GeForce RTX 4060, 26, 1343, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:58",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "sec": 7.01,
+    "gpu": false,
+    "mem_mb": 693.4
+  },
+  {
+    "time": "2026-11-28T02:38:58",
+    "event": "artifact_save_failed",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "error": "Can't pickle <function fit_transforms.<locals>.transform at 0x000002570AA86320>: it's not found as preprocess.fit_transforms.<locals>.transform",
+    "trace": "und method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 972, in save_dict\n    self._batch_setitems(obj.items())\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 998, in _batch_setitems\n    save(v)\n  File \"E:\\vision-screen-main-20260802T162853Z-1-001\\vision-screen-main\\.venv\\lib\\site-packages\\joblib\\numpy_pickle.py\", line 355, in save\n    return Pickler.save(self, obj)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 560, in save\n    f(self, obj)  # Call unbound method with explicit self\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python310\\lib\\pickle.py\", line 1071, in save_global\n    raise PicklingError(\n_pickle.PicklingError: Can't pickle <function fit_transforms.<locals>.transform at 0x000002570AA86320>: it's not found as preprocess.fit_transforms.<locals>.transform\n",
+    "gpu": "2026/11/28 02:38:58.805, NVIDIA GeForce RTX 4060, 52, 1340, 8188, 43, [N/A]",
+    "mem_mb": 694.5
+  },
+  {
+    "time": "2026-11-28T02:38:59",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "MLP",
+    "sec": 7.01,
+    "mem_mb": 694.5,
+    "gpu": "2026/11/28 02:38:59.285, NVIDIA GeForce RTX 4060, 24, 1340, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:38:59",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "kind": "uv1_reg",
+    "gpu": "2026/11/28 02:38:59.594, NVIDIA GeForce RTX 4060, 26, 1355, 8188, 42, [N/A]",
+    "mem_mb": 694.6
+  },
+  {
+    "time": "2026-11-28T02:39:00",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "mem_mb": 694.6,
+    "gpu": "2026/11/28 02:39:00.078, NVIDIA GeForce RTX 4060, 7, 1324, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:00",
+    "event": "stage",
+    "stage": "transition_mlp_to_uv1",
+    "task": "reg",
+    "outer_fold": 1,
+    "mem_mb": 694.6,
+    "gpu": "2026/11/28 02:39:00.604, NVIDIA GeForce RTX 4060, 7, 1270, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:00",
+    "event": "monitor",
+    "threads": 4,
+    "gpu": "2026/11/28 02:39:00.975, NVIDIA GeForce RTX 4060, 7, 1270, 8188, 43, [N/A]",
+    "mem_mb": 694.6
+  },
+  {
+    "time": "2026-11-28T02:39:01",
+    "event": "stage",
+    "stage": "uv1_init_start",
+    "task": "reg",
+    "model": "UV1",
+    "mem_mb": 694.6,
+    "gpu": "2026/11/28 02:39:01.129, NVIDIA GeForce RTX 4060, 7, 1270, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:01",
+    "event": "stage",
+    "stage": "uv1_features_ready",
+    "Xtr": [
+      233,
+      13
+    ],
+    "Xte": [
+      58,
+      13
+    ],
+    "mem_mb": 694.6,
+    "gpu": "2026/11/28 02:39:01.656, NVIDIA GeForce RTX 4060, 5, 1284, 8188, 44, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:02",
+    "event": "stage",
+    "stage": "uv1_model_created",
+    "model": "UV1",
+    "mem_mb": 694.6,
+    "gpu": "2026/11/28 02:39:02.182, NVIDIA GeForce RTX 4060, 4, 1284, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:02",
+    "event": "stage",
+    "stage": "uv1_fit_start",
+    "model": "UV1",
+    "mem_mb": 694.6,
+    "gpu": "2026/11/28 02:39:02.695, NVIDIA GeForce RTX 4060, 2, 1288, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:14",
+    "event": "stage",
+    "stage": "uv1_fit_done",
+    "model": "UV1",
+    "mem_mb": 705.5,
+    "gpu": "2026/11/28 02:39:14.418, NVIDIA GeForce RTX 4060, 4, 1320, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:14",
+    "event": "stage",
+    "stage": "uv1_predict_start",
+    "model": "UV1",
+    "mem_mb": 705.5,
+    "gpu": "2026/11/28 02:39:14.946, NVIDIA GeForce RTX 4060, 1, 1320, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:15",
+    "event": "stage",
+    "stage": "uv1_predict_done",
+    "model": "UV1",
+    "n": 58,
+    "mem_mb": 705.9,
+    "gpu": "2026/11/28 02:39:15.658, NVIDIA GeForce RTX 4060, 3, 1321, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:15",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "sec": 16.37,
+    "gpu": false,
+    "mem_mb": 705.9
+  },
+  {
+    "time": "2026-11-28T02:39:16",
+    "event": "monitor",
+    "threads": 2,
+    "gpu": "2026/11/28 02:39:16.424, NVIDIA GeForce RTX 4060, 13, 1321, 8188, 42, [N/A]",
+    "mem_mb": 711.3
+  },
+  {
+    "time": "2026-11-28T02:39:16",
+    "event": "stage",
+    "stage": "artifact_saved",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "path": "results\\phase3_run1\\confirmation_reg_fold1_v3\\models\\fold1\\reg\\UV1.joblib",
+    "mem_mb": 711.3,
+    "gpu": "2026/11/28 02:39:16.744, NVIDIA GeForce RTX 4060, 13, 1321, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:17",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV1",
+    "sec": 16.37,
+    "mem_mb": 711.3,
+    "gpu": "2026/11/28 02:39:17.259, NVIDIA GeForce RTX 4060, 3, 1321, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:17",
+    "event": "model_start",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "kind": "uv2_reg",
+    "gpu": "2026/11/28 02:39:17.547, NVIDIA GeForce RTX 4060, 9, 1321, 8188, 42, [N/A]",
+    "mem_mb": 711.3
+  },
+  {
+    "time": "2026-11-28T02:39:18",
+    "event": "stage",
+    "stage": "before_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "mem_mb": 711.3,
+    "gpu": "2026/11/28 02:39:18.021, NVIDIA GeForce RTX 4060, 11, 1321, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:18",
+    "event": "stage",
+    "stage": "transition_uv1_to_uv2",
+    "task": "reg",
+    "outer_fold": 1,
+    "mem_mb": 711.3,
+    "gpu": "2026/11/28 02:39:18.543, NVIDIA GeForce RTX 4060, 14, 1357, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:19",
+    "event": "stage",
+    "stage": "uv2_init_start",
+    "task": "reg",
+    "model": "UV2",
+    "mem_mb": 711.3,
+    "gpu": "2026/11/28 02:39:19.060, NVIDIA GeForce RTX 4060, 8, 1357, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:19",
+    "event": "stage",
+    "stage": "uv2_extra_resolved",
+    "extra_n": 30,
+    "extra_ff": true,
+    "mem_mb": 711.3,
+    "gpu": "2026/11/28 02:39:19.576, NVIDIA GeForce RTX 4060, 0, 1347, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:20",
+    "event": "stage",
+    "stage": "uv2_features_ready",
+    "Xtr": [
+      233,
+      43
+    ],
+    "Xte": [
+      58,
+      43
+    ],
+    "mem_mb": 711.3,
+    "gpu": "2026/11/28 02:39:20.079, NVIDIA GeForce RTX 4060, 3, 1337, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:20",
+    "event": "stage",
+    "stage": "uv2_model_created",
+    "learners": [
+      "et",
+      "rf",
+      "xgb"
+    ],
+    "mem_mb": 711.3,
+    "gpu": "2026/11/28 02:39:20.600, NVIDIA GeForce RTX 4060, 4, 1337, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:21",
+    "event": "stage",
+    "stage": "uv2_fit_start",
+    "model": "UV2",
+    "mem_mb": 711.3,
+    "gpu": "2026/11/28 02:39:21.127, NVIDIA GeForce RTX 4060, 8, 1336, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:27",
+    "event": "stage",
+    "stage": "uv2_fit_done",
+    "model": "UV2",
+    "mem_mb": 716.9,
+    "gpu": "2026/11/28 02:39:27.985, NVIDIA GeForce RTX 4060, 1, 1271, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:28",
+    "event": "stage",
+    "stage": "uv2_predict_start",
+    "model": "UV2",
+    "mem_mb": 716.9,
+    "gpu": "2026/11/28 02:39:28.496, NVIDIA GeForce RTX 4060, 8, 1275, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:29",
+    "event": "stage",
+    "stage": "uv2_predict_done",
+    "model": "UV2",
+    "n": 58,
+    "mem_mb": 716.9,
+    "gpu": "2026/11/28 02:39:29.341, NVIDIA GeForce RTX 4060, 10, 1253, 8188, 43, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:29",
+    "event": "model_done",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "sec": 12.11,
+    "gpu": true,
+    "mem_mb": 694.2
+  },
+  {
+    "time": "2026-11-28T02:39:30",
+    "event": "stage",
+    "stage": "artifact_saved",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "path": "results\\phase3_run1\\confirmation_reg_fold1_v3\\models\\fold1\\reg\\UV2.joblib",
+    "mem_mb": 696.8,
+    "gpu": "2026/11/28 02:39:30.321, NVIDIA GeForce RTX 4060, 25, 1259, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:30",
+    "event": "stage",
+    "stage": "after_model",
+    "task": "reg",
+    "outer_fold": 1,
+    "model": "UV2",
+    "sec": 12.11,
+    "mem_mb": 696.8,
+    "gpu": "2026/11/28 02:39:30.851, NVIDIA GeForce RTX 4060, 23, 1259, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:31",
+    "event": "run_end",
+    "seconds": 169.09,
+    "n_rows": 406,
+    "n_failures": 0,
+    "gpu": "2026/11/28 02:39:31.166, NVIDIA GeForce RTX 4060, 26, 1286, 8188, 42, [N/A]",
+    "mem_mb": 692.8
+  },
+  {
+    "time": "2026-11-28T02:39:31",
+    "event": "stage",
+    "stage": "save_artifacts_start",
+    "mem_mb": 692.8,
+    "gpu": "2026/11/28 02:39:31.636, NVIDIA GeForce RTX 4060, 20, 1286, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:31",
+    "event": "monitor",
+    "threads": 4,
+    "gpu": "2026/11/28 02:39:31.807, NVIDIA GeForce RTX 4060, 20, 1286, 8188, 42, [N/A]",
+    "mem_mb": 692.9
+  },
+  {
+    "time": "2026-11-28T02:39:32",
+    "event": "stage",
+    "stage": "save_predictions_csv",
+    "mem_mb": 692.8,
+    "gpu": "2026/11/28 02:39:32.184, NVIDIA GeForce RTX 4060, 20, 1286, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:32",
+    "event": "stage",
+    "stage": "save_metrics_by_fold",
+    "mem_mb": 692.9,
+    "gpu": "2026/11/28 02:39:32.727, NVIDIA GeForce RTX 4060, 17, 1266, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:33",
+    "event": "stage",
+    "stage": "save_metrics_fold_mean_std",
+    "mem_mb": 692.9,
+    "gpu": "2026/11/28 02:39:33.272, NVIDIA GeForce RTX 4060, 10, 1266, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:36",
+    "event": "stage",
+    "stage": "save_paired_uv1_uv2",
+    "mem_mb": 693.7,
+    "gpu": "2026/11/28 02:39:36.782, NVIDIA GeForce RTX 4060, 29, 1281, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:37",
+    "event": "stage",
+    "stage": "save_artifacts_done",
+    "mem_mb": 693.7,
+    "gpu": "2026/11/28 02:39:37.310, NVIDIA GeForce RTX 4060, 36, 1284, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:37",
+    "event": "stage",
+    "stage": "write_manifest_start",
+    "mem_mb": 693.7,
+    "gpu": "2026/11/28 02:39:37.838, NVIDIA GeForce RTX 4060, 28, 1347, 8188, 42, [N/A]"
+  },
+  {
+    "time": "2026-11-28T02:39:38",
+    "event": "stage",
+    "stage": "write_manifest_done",
+    "mem_mb": 693.7,
+    "gpu": "2026/11/28 02:39:38.380, NVIDIA GeForce RTX 4060, 25, 1368, 8188, 42, [N/A]"
+  }
+]

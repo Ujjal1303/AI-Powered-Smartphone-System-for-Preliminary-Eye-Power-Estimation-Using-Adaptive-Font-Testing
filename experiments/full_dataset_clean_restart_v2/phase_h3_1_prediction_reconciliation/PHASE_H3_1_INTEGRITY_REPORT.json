@@ -1,0 +1,25 @@
+{
+  "phase": "H3.1",
+  "generated_at": "2026-11-29T04:36:49",
+  "baseline_file_count": 151,
+  "missing_protected": [],
+  "changed_protected": [
+    "experiments/full_dataset_clean_restart_v2/phase_h2_staging/model_adapters/phaseD_uv2_adapter.py"
+  ],
+  "no_protected_files_changed": false,
+  "deliverables": [
+    "PHASE_H3_1_RECONCILIATION_REPORT.md",
+    "_baseline_integrity.json",
+    "eye_wise_reconciliation.csv",
+    "h3_failure_root_cause_inventory.csv",
+    "html_response_readiness_report.md",
+    "model_selection_recommendation.json",
+    "phase3_phaseD_paired_prediction_comparison.csv",
+    "reconciled_classification_metrics.csv",
+    "reconciled_regression_metrics.csv",
+    "reproducibility_comparison.csv",
+    "uv2_repaired_adapter_tests.csv",
+    "uv2_root_cause_analysis.md",
+    "predictions/phaseD_fold_predictions_reconciled.csv"
+  ]
+}

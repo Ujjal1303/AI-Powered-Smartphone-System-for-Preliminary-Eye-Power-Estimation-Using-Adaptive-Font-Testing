@@ -1,0 +1,22 @@
+task,model,kind,params,estimator
+reg,Baseline_mean,baseline_reg,"{""kind"": ""baseline_reg""}",
+reg,Linear_Regression,sk_reg,"{""kind"": ""sk_reg""}",LinearRegression()
+reg,Random_Forest,sk_reg,"{""kind"": ""sk_reg""}","RandomForestRegressor(max_features='sqrt', n_estimators=200, n_jobs=1,
+                      random_state=42)"
+reg,XGBoost,sk_reg,"{""kind"": ""sk_reg""}","XGBRegressor(base_score=None, booster=None, callbacks=None,
+             colsample_bylevel=None, colsample_bynode=None,
+             colsample_bytree=None, device='cuda', early_stopping_rounds=None,
+ "
+reg,MLP,keras_reg,"{""kind"": ""keras_reg""}",
+reg,UV1,uv1_reg,"{""kind"": ""uv1_reg""}",
+reg,UV2,uv2_reg,"{""kind"": ""uv2_reg""}",
+cls,Baseline_majority,baseline_cls,"{""kind"": ""baseline_cls""}",
+cls,Logistic_Regression,sk_cls,"{""kind"": ""sk_cls""}","LogisticRegression(class_weight='balanced', max_iter=1000, random_state=42)"
+cls,Random_Forest,sk_cls,"{""kind"": ""sk_cls""}","RandomForestClassifier(class_weight='balanced', n_estimators=200, n_jobs=1,
+                       random_state=42)"
+cls,XGBoost,sk_cls,"{""kind"": ""sk_cls""}","XGBClassifier(base_score=None, booster=None, callbacks=None,
+              colsample_bylevel=None, colsample_bynode=None,
+              colsample_bytree=None, device='cuda', early_stopping_rounds=None"
+cls,MLP,keras_cls,"{""kind"": ""keras_cls""}",
+cls,UV1,uv1_cls,"{""kind"": ""uv1_cls""}",
+cls,UV2,uv2_cls,"{""kind"": ""uv2_cls""}",
