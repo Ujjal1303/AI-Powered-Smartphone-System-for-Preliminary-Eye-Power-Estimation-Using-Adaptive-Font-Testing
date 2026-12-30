@@ -1,0 +1,583 @@
+split,fold,row,source_file,participant_id,model,y_true,y_pred,y_proba
+holdout,0,16,myopia/p(106)_left_myopia.csv,106,Logistic Regression,1,1,0.9999999998330997
+holdout,0,17,myopia/p(106)_right_myopia.csv,106,Logistic Regression,1,1,0.9999999952357701
+holdout,0,36,myopia/p(113)_left_mayo.csv,113,Logistic Regression,1,1,0.9999999084415259
+holdout,0,37,myopia/p(113)_left_myopia.csv,113,Logistic Regression,1,1,0.999992743448592
+holdout,0,38,myopia/p(113)_right_mayo.csv,113,Logistic Regression,1,1,0.9999999972645999
+holdout,0,39,myopia/p(113)_right_myopia.csv,113,Logistic Regression,1,1,0.9999999999789924
+holdout,0,48,myopia/p(117)_left_myopia.csv,117,Logistic Regression,1,1,0.9999999998762201
+holdout,0,49,myopia/p(117)_right_myopia.csv,117,Logistic Regression,1,1,0.9999999964666579
+holdout,0,56,myopia/p(120)_left_mayo.csv,120,Logistic Regression,1,1,0.6958194647062155
+holdout,0,57,myopia/p(120)_left_myopia.csv,120,Logistic Regression,1,1,0.9999970578329227
+holdout,0,58,myopia/p(120)_right_mayo.csv,120,Logistic Regression,1,1,0.9980966635579973
+holdout,0,59,myopia/p(120)_right_myopia.csv,120,Logistic Regression,1,1,0.995762401976165
+holdout,0,84,myopia/p(131)_left_myopia.csv,131,Logistic Regression,1,1,0.9999978179704407
+holdout,0,85,myopia/p(131)_right_myopia.csv,131,Logistic Regression,1,1,0.9968537845223195
+holdout,0,90,myopia/p(133)_left_myopia.csv,133,Logistic Regression,1,1,0.9818134822201673
+holdout,0,91,myopia/p(133)_right_myopia.csv,133,Logistic Regression,1,1,0.9964057199231838
+holdout,0,116,myopia/p(145)_left_mayo.csv,145,Logistic Regression,1,1,0.6632973036600782
+holdout,0,117,myopia/p(145)_left_myopia.csv,145,Logistic Regression,1,1,0.9999488419098815
+holdout,0,118,myopia/p(145)_right_mayo.csv,145,Logistic Regression,1,1,0.9977905414537577
+holdout,0,119,myopia/p(145)_right_myopia.csv,145,Logistic Regression,1,1,0.9999857842018355
+holdout,0,122,myopia/p(147)_left_myopia.csv,147,Logistic Regression,1,1,0.977872593794216
+holdout,0,123,myopia/p(147)_right_myopia.csv,147,Logistic Regression,1,1,0.9644789297621004
+holdout,0,128,myopia/p(15)_left_myopia.csv,15,Logistic Regression,1,1,0.9980853940592377
+holdout,0,129,myopia/p(15)_right_myopia.csv,15,Logistic Regression,1,1,0.9039863363833732
+holdout,0,140,myopia/p(154)_left_myopia.csv,154,Logistic Regression,1,1,0.9999980792041372
+holdout,0,141,myopia/p(154)_right_myopia.csv,154,Logistic Regression,1,1,0.9999980792041372
+holdout,0,142,myopia/p(155)_left_myopia.csv,155,Logistic Regression,1,1,0.9818134822201673
+holdout,0,143,myopia/p(155)_right_myopia.csv,155,Logistic Regression,1,1,0.9964057199231838
+holdout,0,154,myopia/p(160)_left_myopia.csv,160,Logistic Regression,1,1,0.9997827823906675
+holdout,0,155,myopia/p(160)_right_myopia.csv,160,Logistic Regression,1,1,0.9999971577674348
+holdout,0,162,myopia/p(164)_left_myopia.csv,164,Logistic Regression,1,1,0.622619129321513
+holdout,0,163,myopia/p(164)_right_myopia.csv,164,Logistic Regression,1,0,0.47177642080570364
+holdout,0,176,myopia/p(170)_left_myopia.csv,170,Logistic Regression,1,1,0.9765055397742455
+holdout,0,177,myopia/p(170)_right_myopia.csv,170,Logistic Regression,1,1,0.5063440255344193
+holdout,0,186,myopia/p(175)_left_myopia.csv,175,Logistic Regression,1,1,0.9998388937566177
+holdout,0,187,myopia/p(175)_right_myopia.csv,175,Logistic Regression,1,1,0.9999978920859529
+holdout,0,202,myopia/p(183)_left_myopia.csv,183,Logistic Regression,1,1,0.622619129321513
+holdout,0,203,myopia/p(183)_right_myopia.csv,183,Logistic Regression,1,0,0.47177642080570364
+holdout,0,204,myopia/p(184)_left_myopia.csv,184,Logistic Regression,1,1,0.9998388937566177
+holdout,0,205,myopia/p(184)_right_myopia.csv,184,Logistic Regression,1,1,0.9999978920859529
+holdout,0,216,myopia/p(19)_left_myopia.csv,19,Logistic Regression,1,1,0.7551666322894981
+holdout,0,217,myopia/p(19)_right_myopia.csv,19,Logistic Regression,1,1,0.9985877156512906
+holdout,0,218,myopia/p(190)_left_myopia.csv,190,Logistic Regression,1,1,0.8031071259344479
+holdout,0,219,myopia/p(190)_right_myopia.csv,190,Logistic Regression,1,1,0.8855244481663997
+holdout,0,232,myopia/p(196)_left_mayo.csv,196,Logistic Regression,1,1,0.7551666322894981
+holdout,0,233,myopia/p(196)_right_mayo.csv,196,Logistic Regression,1,1,0.9985877156512906
+holdout,0,247,myopia/p(202)_left_myopia.csv,202,Logistic Regression,1,1,0.9999999995101303
+holdout,0,248,myopia/p(202)_right_myopia.csv,202,Logistic Regression,1,1,0.9999999977478642
+holdout,0,251,myopia/p(204)_left_myopia.csv,204,Logistic Regression,1,1,0.9969690992793095
+holdout,0,252,myopia/p(204)_right_myopia.csv,204,Logistic Regression,1,1,0.9969726683701187
+holdout,0,271,myopia/p(213)_left_myopia.csv,213,Logistic Regression,1,1,0.9999911016444286
+holdout,0,272,myopia/p(213)_right_myopia.csv,213,Logistic Regression,1,1,0.9999986530453739
+holdout,0,281,myopia/p(218)_left_myopia.csv,218,Logistic Regression,1,0,0.13391280608242984
+holdout,0,282,myopia/p(218)_right_myopia.csv,218,Logistic Regression,1,0,0.0828991589749944
+holdout,0,290,myopia/p(223)_left_myopia.csv,223,Logistic Regression,1,1,0.9999989370652204
+holdout,0,291,myopia/p(223)_right_myopia.csv,223,Logistic Regression,1,1,0.9999996589127189
+holdout,0,300,myopia/p(229)_left_myopia.csv,229,Logistic Regression,1,1,0.9999998185884345
+holdout,0,301,myopia/p(229)_right_myopia.csv,229,Logistic Regression,1,1,0.9999989420140172
+holdout,0,302,myopia/p(23)_left_myopia.csv,23,Logistic Regression,1,1,0.9999998633182852
+holdout,0,303,myopia/p(23)_right_myopia.csv,23,Logistic Regression,1,1,0.9999995007998878
+holdout,0,308,myopia/p(232)_left_myopia.csv,232,Logistic Regression,1,0,0.12252599039835772
+holdout,0,309,myopia/p(232)_right_myopia.csv,232,Logistic Regression,1,0,0.22196029690542032
+holdout,0,316,myopia/p(242)_left_myopia.csv,242,Logistic Regression,1,1,0.622619129321513
+holdout,0,317,myopia/p(242)_right_myopia.csv,242,Logistic Regression,1,0,0.47177642080570364
+holdout,0,320,myopia/p(246)_left_myopia.csv,246,Logistic Regression,1,1,0.9999999998099143
+holdout,0,321,myopia/p(246)_right_myopia.csv,246,Logistic Regression,1,1,0.9999999998632163
+holdout,0,338,myopia/p(257)_left_myopia.csv,257,Logistic Regression,1,1,0.8362316344894176
+holdout,0,339,myopia/p(257)_right_myopia.csv,257,Logistic Regression,1,0,0.4051872213734226
+holdout,0,350,myopia/p(264)_left_myopia.csv,264,Logistic Regression,1,1,0.9993322314559864
+holdout,0,351,myopia/p(264)_right_myopia.csv,264,Logistic Regression,1,1,0.995582955160314
+holdout,0,384,myopia/p(297)_left_myopia.csv,297,Logistic Regression,1,1,0.9999951964017291
+holdout,0,385,myopia/p(297)_right_myopia.csv,297,Logistic Regression,1,1,0.9999997928013976
+holdout,0,388,myopia/p(30)_left_myopia.csv,30,Logistic Regression,1,1,0.9999970578329227
+holdout,0,389,myopia/p(30)_right_myopia.csv,30,Logistic Regression,1,1,0.995762401976165
+holdout,0,396,myopia/p(303)_left_myopia.csv,303,Logistic Regression,1,1,0.9765055397742455
+holdout,0,397,myopia/p(303)_right_myopia.csv,303,Logistic Regression,1,1,0.5063440255344193
+holdout,0,398,myopia/p(304)_left_myopia.csv,304,Logistic Regression,1,1,0.9998388937566177
+holdout,0,399,myopia/p(304)_right_myopia.csv,304,Logistic Regression,1,1,0.9999978920859529
+holdout,0,410,myopia/p(311)_left_myopia.csv,311,Logistic Regression,1,0,0.47222408496737917
+holdout,0,411,myopia/p(311)_right_myopia.csv,311,Logistic Regression,1,1,0.7778314641385272
+holdout,0,418,myopia/p(315)_left_myopia.csv,315,Logistic Regression,1,0,0.1885791736214279
+holdout,0,419,myopia/p(315)_right_myopia.csv,315,Logistic Regression,1,0,0.3223597689534184
+holdout,0,426,myopia/p(34)_left_myopia.csv,34,Logistic Regression,1,1,0.9999925601185088
+holdout,0,427,myopia/p(34)_right_myopia.csv,34,Logistic Regression,1,1,0.9999998213023631
+holdout,0,444,myopia/p(372)_left_myopia.csv,372,Logistic Regression,1,0,0.053939914487873754
+holdout,0,445,myopia/p(372)_right_myopia.csv,372,Logistic Regression,1,0,0.03784019390591033
+holdout,0,450,myopia/p(375)_left_myopia.csv,375,Logistic Regression,1,1,0.9999993004872433
+holdout,0,451,myopia/p(375)_right_myopia.csv,375,Logistic Regression,1,1,0.9999999367792982
+holdout,0,460,myopia/p(38)_left_myopia.csv,38,Logistic Regression,1,1,0.9302140244561783
+holdout,0,461,myopia/p(38)_right_myopia.csv,38,Logistic Regression,1,1,0.8893999985033291
+holdout,0,466,myopia/p(382)_left_myopia.csv,382,Logistic Regression,1,1,0.99768198385778
+holdout,0,467,myopia/p(382)_right_myopia.csv,382,Logistic Regression,1,1,0.9996253663563777
+holdout,0,480,myopia/p(389)_left_myopia.csv,389,Logistic Regression,1,1,0.9999999999934219
+holdout,0,481,myopia/p(389)_right_myopia.csv,389,Logistic Regression,1,1,0.9999999999809122
+holdout,0,492,myopia/p(394)_left_myopia.csv,394,Logistic Regression,1,1,0.999999621824732
+holdout,0,493,myopia/p(394)_right_myopia.csv,394,Logistic Regression,1,1,0.9999999283339771
+holdout,0,500,myopia/p(398)_left_myopia.csv,398,Logistic Regression,1,1,0.999992953141137
+holdout,0,501,myopia/p(398)_right_myopia.csv,398,Logistic Regression,1,1,0.999992953141137
+holdout,0,514,myopia/p(43)_left_myopia.csv,43,Logistic Regression,1,1,0.999999999490478
+holdout,0,515,myopia/p(43)_right_myopia.csv,43,Logistic Regression,1,1,0.9999999803581586
+holdout,0,526,myopia/p(49)_left_myopia.csv,49,Logistic Regression,1,0,0.2317238444153562
+holdout,0,527,myopia/p(49)_right_myopia.csv,49,Logistic Regression,1,1,0.6315112598007154
+holdout,0,534,myopia/p(7)_left_myopia.csv,7,Logistic Regression,1,1,0.9999818914688887
+holdout,0,535,myopia/p(7)_right_myopia.csv,7,Logistic Regression,1,1,0.999258543467536
+holdout,0,542,myopia/p(89)_left_myopia.csv,89,Logistic Regression,1,1,0.5234144891266753
+holdout,0,543,myopia/p(89)_right_myopia.csv,89,Logistic Regression,1,1,0.9304501452335762
+holdout,0,550,myopia/p(92)_left_myopia.csv,92,Logistic Regression,1,1,0.974397181987479
+holdout,0,551,myopia/p(92)_right_myopia.csv,92,Logistic Regression,1,1,0.9589880871037433
+holdout,0,560,myopia/p(97)_left_myopia.csv,97,Logistic Regression,1,1,0.9999258563158607
+holdout,0,561,myopia/p(97)_right_myopia.csv,97,Logistic Regression,1,1,0.9999874345015192
+holdout,0,564,myopia/p(99)_left_myopia.csv,99,Logistic Regression,1,1,0.9999985754608307
+holdout,0,565,myopia/p(99)_right_myopia.csv,99,Logistic Regression,1,1,0.9999985754608307
+holdout,0,578,Normal/p(106)_left_normal.csv,106,Logistic Regression,0,0,0.014856566656112307
+holdout,0,579,Normal/p(106)_right_normal.csv,106,Logistic Regression,0,0,0.014856566656112307
+holdout,0,596,Normal/p(160)_left_normal.csv,160,Logistic Regression,0,0,0.1403409049606974
+holdout,0,597,Normal/p(160)_right_normal.csv,160,Logistic Regression,0,0,0.24840401380486618
+holdout,0,602,Normal/p(218)_left_normal.csv,218,Logistic Regression,0,0,0.029949498355273888
+holdout,0,603,Normal/p(218)_right_normal.csv,218,Logistic Regression,0,0,0.029949498355273888
+holdout,0,608,Normal/p(233)_left_normal.csv,233,Logistic Regression,0,0,0.07210361922081844
+holdout,0,609,Normal/p(233)_right_normal.csv,233,Logistic Regression,0,0,0.07210361922081844
+holdout,0,620,Normal/p(242)_left_normal.csv,242,Logistic Regression,0,0,0.04461771937308717
+holdout,0,621,Normal/p(242)_right_normal.csv,242,Logistic Regression,0,0,0.04461771937308717
+holdout,0,626,Normal/p(251)_left_normal.csv,251,Logistic Regression,0,0,0.04455639919604201
+holdout,0,627,Normal/p(251)_right_normal.csv,251,Logistic Regression,0,0,0.04455639919604201
+holdout,0,634,Normal/p(268)_left_normal.csv,268,Logistic Regression,0,0,0.03746154191561742
+holdout,0,635,Normal/p(268)_right_normal.csv,268,Logistic Regression,0,0,0.03746154191561742
+holdout,0,646,Normal/p(282)_left_normal.csv,282,Logistic Regression,0,0,0.01412081460360939
+holdout,0,647,Normal/p(282)_right_normal.csv,282,Logistic Regression,0,0,0.01412081460360939
+holdout,0,650,Normal/p(284)_left_normal.csv,284,Logistic Regression,0,0,0.056418265009529914
+holdout,0,651,Normal/p(284)_right_normal.csv,284,Logistic Regression,0,0,0.056418265009529914
+holdout,0,668,Normal/p(315)_left_normal.csv,315,Logistic Regression,0,0,0.027546826768818436
+holdout,0,669,Normal/p(315)_right_normal.csv,315,Logistic Regression,0,0,0.027546826768818436
+holdout,0,678,Normal/p(321)_left_normal.csv,321,Logistic Regression,0,0,0.06981595748538008
+holdout,0,679,Normal/p(321)_right_normal.csv,321,Logistic Regression,0,0,0.06981595748538008
+holdout,0,686,Normal/p(350)_left_normal.csv,350,Logistic Regression,0,0,0.024394773251902917
+holdout,0,687,Normal/p(350)_right_normal.csv,350,Logistic Regression,0,0,0.024394773251902917
+holdout,0,688,Normal/p(351)_left_normal.csv,351,Logistic Regression,0,0,0.024394773251902917
+holdout,0,689,Normal/p(351)_right_normal.csv,351,Logistic Regression,0,0,0.024394773251902917
+holdout,0,696,Normal/p(355)_left_normal.csv,355,Logistic Regression,0,0,0.013140763872886768
+holdout,0,697,Normal/p(355)_right_normal.csv,355,Logistic Regression,0,0,0.013140763872886768
+holdout,0,716,Normal/p(364)_left_normal.csv,364,Logistic Regression,0,0,0.010334796039826495
+holdout,0,717,Normal/p(364)_right_normal.csv,364,Logistic Regression,0,0,0.010334796039826495
+holdout,0,718,Normal/p(365)_left_normal.csv,365,Logistic Regression,0,0,0.010334796039826495
+holdout,0,719,Normal/p(365)_right_normal.csv,365,Logistic Regression,0,0,0.010334796039826495
+holdout,0,738,Normal/p(406)_left_normal.csv,406,Logistic Regression,0,0,0.02805616109696537
+holdout,0,739,Normal/p(406)_right_normal.csv,406,Logistic Regression,0,0,0.02805616109696537
+holdout,0,744,Normal/p(409)_left_normal.csv,409,Logistic Regression,0,0,0.032604922991837704
+holdout,0,745,Normal/p(409)_right_normal.csv,409,Logistic Regression,0,0,0.032604922991837704
+holdout,0,752,Normal/p(413)_left_normal.csv,413,Logistic Regression,0,0,0.032604922991837704
+holdout,0,753,Normal/p(413)_right_normal.csv,413,Logistic Regression,0,0,0.032604922991837704
+holdout,0,764,Normal/p(419)_left_normal.csv,419,Logistic Regression,0,0,0.04105310162607416
+holdout,0,765,Normal/p(419)_right_normal.csv,419,Logistic Regression,0,0,0.04105310162607416
+holdout,0,776,Normal/p(425)_left_normal.csv,425,Logistic Regression,0,0,0.04105310162607416
+holdout,0,777,Normal/p(425)_right_normal.csv,425,Logistic Regression,0,0,0.04105310162607416
+holdout,0,788,Normal/p(431)_left_normal.csv,431,Logistic Regression,0,0,0.04105310162607416
+holdout,0,789,Normal/p(431)_right_normal.csv,431,Logistic Regression,0,0,0.04105310162607416
+holdout,0,802,Normal/p(438)_left_normal.csv,438,Logistic Regression,0,0,0.04105310162607416
+holdout,0,803,Normal/p(438)_right_normal.csv,438,Logistic Regression,0,0,0.04105310162607416
+holdout,0,806,Normal/p(440)_left_normal.csv,440,Logistic Regression,0,0,0.04105310162607416
+holdout,0,807,Normal/p(440)_right_normal.csv,440,Logistic Regression,0,0,0.04105310162607416
+holdout,0,818,Normal/p(446)_left_normal.csv,446,Logistic Regression,0,0,0.09108191346201386
+holdout,0,819,Normal/p(446)_right_normal.csv,446,Logistic Regression,0,0,0.09108191346201386
+holdout,0,830,Normal/p(452)_left_normal.csv,452,Logistic Regression,0,0,0.09108191346201386
+holdout,0,831,Normal/p(452)_right_normal.csv,452,Logistic Regression,0,0,0.09108191346201386
+holdout,0,844,Normal/p(459)_left_normal.csv,459,Logistic Regression,0,0,0.04224601126304907
+holdout,0,845,Normal/p(459)_right_normal.csv,459,Logistic Regression,0,0,0.04224601126304907
+holdout,0,846,Normal/p(460)_left_normal.csv,460,Logistic Regression,0,0,0.04224601126304907
+holdout,0,847,Normal/p(460)_right_normal.csv,460,Logistic Regression,0,0,0.04224601126304907
+holdout,0,858,Normal/p(466)_left_normal.csv,466,Logistic Regression,0,0,0.04224601126304907
+holdout,0,859,Normal/p(466)_right_normal.csv,466,Logistic Regression,0,0,0.04224601126304907
+holdout,0,864,Normal/p(469)_left_normal.csv,469,Logistic Regression,0,0,0.04224601126304907
+holdout,0,865,Normal/p(469)_right_normal.csv,469,Logistic Regression,0,0,0.04224601126304907
+holdout,0,870,Normal/p(53)_left_normal.csv,53,Logistic Regression,0,0,0.13947495411974148
+holdout,0,871,Normal/p(53)_right_normal.csv,53,Logistic Regression,0,0,0.1403409049606974
+holdout,0,874,Normal/p(55)_left_normal.csv,55,Logistic Regression,0,0,0.1530237494241725
+holdout,0,875,Normal/p(55)_right_normal.csv,55,Logistic Regression,0,0,0.22156175865628105
+holdout,0,884,Normal/p(60)_left_normal.csv,60,Logistic Regression,0,0,0.3082633900408292
+holdout,0,885,Normal/p(60)_right_normal.csv,60,Logistic Regression,0,0,0.3082633900408292
+holdout,0,886,Normal/p(61)_left_normal.csv,61,Logistic Regression,0,0,0.17934875857723534
+holdout,0,887,Normal/p(61)_right_normal.csv,61,Logistic Regression,0,0,0.18041036998941054
+holdout,0,908,Normal/p(72)_left_normal.csv,72,Logistic Regression,0,0,0.37534381585036686
+holdout,0,909,Normal/p(72)_right_normal.csv,72,Logistic Regression,0,0,0.27610798765838324
+holdout,0,914,Normal/p(75)_left_normal.csv,75,Logistic Regression,0,1,0.6997953886859156
+holdout,0,915,Normal/p(75)_right_normal.csv,75,Logistic Regression,0,0,0.27733962085399466
+holdout,0,916,Normal/p(76)_left_normal.csv,76,Logistic Regression,0,0,0.24670764651768343
+holdout,0,917,Normal/p(76)_right_normal.csv,76,Logistic Regression,0,0,0.2453727101413144
+holdout,0,926,Normal/p(81)_left_normal.csv,81,Logistic Regression,0,0,0.11815997270811343
+holdout,0,927,Normal/p(81)_right_normal.csv,81,Logistic Regression,0,0,0.1742961911936683
+holdout,0,942,Normal/p(92)_left_normal.csv,92,Logistic Regression,0,0,0.014856566656112307
+holdout,0,943,Normal/p(92)_right_normal.csv,92,Logistic Regression,0,0,0.014856566656112307
+holdout,0,952,Normal/p(97)_left_normal.csv,97,Logistic Regression,0,0,0.012820693447744272
+holdout,0,953,Normal/p(97)_right_normal.csv,97,Logistic Regression,0,0,0.012820693447744272
+holdout,0,956,Normal/p(99)_left_normal.csv,99,Logistic Regression,0,0,0.01721009204868394
+holdout,0,957,Normal/p(99)_right_normal.csv,99,Logistic Regression,0,0,0.01721009204868394
+holdout,0,16,myopia/p(106)_left_myopia.csv,106,Random Forest,1,1,1.0
+holdout,0,17,myopia/p(106)_right_myopia.csv,106,Random Forest,1,1,1.0
+holdout,0,36,myopia/p(113)_left_mayo.csv,113,Random Forest,1,1,1.0
+holdout,0,37,myopia/p(113)_left_myopia.csv,113,Random Forest,1,1,1.0
+holdout,0,38,myopia/p(113)_right_mayo.csv,113,Random Forest,1,1,1.0
+holdout,0,39,myopia/p(113)_right_myopia.csv,113,Random Forest,1,1,1.0
+holdout,0,48,myopia/p(117)_left_myopia.csv,117,Random Forest,1,1,1.0
+holdout,0,49,myopia/p(117)_right_myopia.csv,117,Random Forest,1,1,0.99
+holdout,0,56,myopia/p(120)_left_mayo.csv,120,Random Forest,1,1,0.8733333333333333
+holdout,0,57,myopia/p(120)_left_myopia.csv,120,Random Forest,1,1,1.0
+holdout,0,58,myopia/p(120)_right_mayo.csv,120,Random Forest,1,1,0.9933333333333333
+holdout,0,59,myopia/p(120)_right_myopia.csv,120,Random Forest,1,1,1.0
+holdout,0,84,myopia/p(131)_left_myopia.csv,131,Random Forest,1,1,1.0
+holdout,0,85,myopia/p(131)_right_myopia.csv,131,Random Forest,1,1,1.0
+holdout,0,90,myopia/p(133)_left_myopia.csv,133,Random Forest,1,1,0.9866666666666667
+holdout,0,91,myopia/p(133)_right_myopia.csv,133,Random Forest,1,1,0.9633333333333334
+holdout,0,116,myopia/p(145)_left_mayo.csv,145,Random Forest,1,1,0.8366666666666667
+holdout,0,117,myopia/p(145)_left_myopia.csv,145,Random Forest,1,1,1.0
+holdout,0,118,myopia/p(145)_right_mayo.csv,145,Random Forest,1,1,0.9766666666666667
+holdout,0,119,myopia/p(145)_right_myopia.csv,145,Random Forest,1,1,0.9966666666666667
+holdout,0,122,myopia/p(147)_left_myopia.csv,147,Random Forest,1,1,1.0
+holdout,0,123,myopia/p(147)_right_myopia.csv,147,Random Forest,1,1,1.0
+holdout,0,128,myopia/p(15)_left_myopia.csv,15,Random Forest,1,1,0.9366666666666666
+holdout,0,129,myopia/p(15)_right_myopia.csv,15,Random Forest,1,1,0.8166666666666667
+holdout,0,140,myopia/p(154)_left_myopia.csv,154,Random Forest,1,1,1.0
+holdout,0,141,myopia/p(154)_right_myopia.csv,154,Random Forest,1,1,1.0
+holdout,0,142,myopia/p(155)_left_myopia.csv,155,Random Forest,1,1,0.9866666666666667
+holdout,0,143,myopia/p(155)_right_myopia.csv,155,Random Forest,1,1,0.9633333333333334
+holdout,0,154,myopia/p(160)_left_myopia.csv,160,Random Forest,1,1,1.0
+holdout,0,155,myopia/p(160)_right_myopia.csv,160,Random Forest,1,1,1.0
+holdout,0,162,myopia/p(164)_left_myopia.csv,164,Random Forest,1,1,0.9666666666666667
+holdout,0,163,myopia/p(164)_right_myopia.csv,164,Random Forest,1,1,0.9833333333333333
+holdout,0,176,myopia/p(170)_left_myopia.csv,170,Random Forest,1,1,1.0
+holdout,0,177,myopia/p(170)_right_myopia.csv,170,Random Forest,1,1,0.9766666666666667
+holdout,0,186,myopia/p(175)_left_myopia.csv,175,Random Forest,1,1,1.0
+holdout,0,187,myopia/p(175)_right_myopia.csv,175,Random Forest,1,1,1.0
+holdout,0,202,myopia/p(183)_left_myopia.csv,183,Random Forest,1,1,0.9666666666666667
+holdout,0,203,myopia/p(183)_right_myopia.csv,183,Random Forest,1,1,0.9833333333333333
+holdout,0,204,myopia/p(184)_left_myopia.csv,184,Random Forest,1,1,1.0
+holdout,0,205,myopia/p(184)_right_myopia.csv,184,Random Forest,1,1,1.0
+holdout,0,216,myopia/p(19)_left_myopia.csv,19,Random Forest,1,1,1.0
+holdout,0,217,myopia/p(19)_right_myopia.csv,19,Random Forest,1,1,1.0
+holdout,0,218,myopia/p(190)_left_myopia.csv,190,Random Forest,1,1,1.0
+holdout,0,219,myopia/p(190)_right_myopia.csv,190,Random Forest,1,1,1.0
+holdout,0,232,myopia/p(196)_left_mayo.csv,196,Random Forest,1,1,1.0
+holdout,0,233,myopia/p(196)_right_mayo.csv,196,Random Forest,1,1,1.0
+holdout,0,247,myopia/p(202)_left_myopia.csv,202,Random Forest,1,1,1.0
+holdout,0,248,myopia/p(202)_right_myopia.csv,202,Random Forest,1,1,1.0
+holdout,0,251,myopia/p(204)_left_myopia.csv,204,Random Forest,1,1,0.9933333333333333
+holdout,0,252,myopia/p(204)_right_myopia.csv,204,Random Forest,1,1,1.0
+holdout,0,271,myopia/p(213)_left_myopia.csv,213,Random Forest,1,1,1.0
+holdout,0,272,myopia/p(213)_right_myopia.csv,213,Random Forest,1,1,1.0
+holdout,0,281,myopia/p(218)_left_myopia.csv,218,Random Forest,1,1,0.61960888178315
+holdout,0,282,myopia/p(218)_right_myopia.csv,218,Random Forest,1,1,0.5716333145929232
+holdout,0,290,myopia/p(223)_left_myopia.csv,223,Random Forest,1,1,1.0
+holdout,0,291,myopia/p(223)_right_myopia.csv,223,Random Forest,1,1,1.0
+holdout,0,300,myopia/p(229)_left_myopia.csv,229,Random Forest,1,1,1.0
+holdout,0,301,myopia/p(229)_right_myopia.csv,229,Random Forest,1,1,1.0
+holdout,0,302,myopia/p(23)_left_myopia.csv,23,Random Forest,1,1,1.0
+holdout,0,303,myopia/p(23)_right_myopia.csv,23,Random Forest,1,1,1.0
+holdout,0,308,myopia/p(232)_left_myopia.csv,232,Random Forest,1,0,0.4722900977861325
+holdout,0,309,myopia/p(232)_right_myopia.csv,232,Random Forest,1,0,0.43127835951134375
+holdout,0,316,myopia/p(242)_left_myopia.csv,242,Random Forest,1,1,0.9666666666666667
+holdout,0,317,myopia/p(242)_right_myopia.csv,242,Random Forest,1,1,0.9833333333333333
+holdout,0,320,myopia/p(246)_left_myopia.csv,246,Random Forest,1,1,1.0
+holdout,0,321,myopia/p(246)_right_myopia.csv,246,Random Forest,1,1,1.0
+holdout,0,338,myopia/p(257)_left_myopia.csv,257,Random Forest,1,1,0.9933333333333333
+holdout,0,339,myopia/p(257)_right_myopia.csv,257,Random Forest,1,1,0.9166666666666666
+holdout,0,350,myopia/p(264)_left_myopia.csv,264,Random Forest,1,1,1.0
+holdout,0,351,myopia/p(264)_right_myopia.csv,264,Random Forest,1,1,0.9933333333333333
+holdout,0,384,myopia/p(297)_left_myopia.csv,297,Random Forest,1,1,1.0
+holdout,0,385,myopia/p(297)_right_myopia.csv,297,Random Forest,1,1,1.0
+holdout,0,388,myopia/p(30)_left_myopia.csv,30,Random Forest,1,1,1.0
+holdout,0,389,myopia/p(30)_right_myopia.csv,30,Random Forest,1,1,1.0
+holdout,0,396,myopia/p(303)_left_myopia.csv,303,Random Forest,1,1,1.0
+holdout,0,397,myopia/p(303)_right_myopia.csv,303,Random Forest,1,1,0.9766666666666667
+holdout,0,398,myopia/p(304)_left_myopia.csv,304,Random Forest,1,1,1.0
+holdout,0,399,myopia/p(304)_right_myopia.csv,304,Random Forest,1,1,1.0
+holdout,0,410,myopia/p(311)_left_myopia.csv,311,Random Forest,1,1,0.8033333333333333
+holdout,0,411,myopia/p(311)_right_myopia.csv,311,Random Forest,1,1,0.96
+holdout,0,418,myopia/p(315)_left_myopia.csv,315,Random Forest,1,1,0.9966666666666667
+holdout,0,419,myopia/p(315)_right_myopia.csv,315,Random Forest,1,1,0.9933333333333333
+holdout,0,426,myopia/p(34)_left_myopia.csv,34,Random Forest,1,1,1.0
+holdout,0,427,myopia/p(34)_right_myopia.csv,34,Random Forest,1,1,1.0
+holdout,0,444,myopia/p(372)_left_myopia.csv,372,Random Forest,1,0,0.0
+holdout,0,445,myopia/p(372)_right_myopia.csv,372,Random Forest,1,0,0.023333333333333334
+holdout,0,450,myopia/p(375)_left_myopia.csv,375,Random Forest,1,1,1.0
+holdout,0,451,myopia/p(375)_right_myopia.csv,375,Random Forest,1,1,1.0
+holdout,0,460,myopia/p(38)_left_myopia.csv,38,Random Forest,1,1,0.7566666666666667
+holdout,0,461,myopia/p(38)_right_myopia.csv,38,Random Forest,1,1,0.86
+holdout,0,466,myopia/p(382)_left_myopia.csv,382,Random Forest,1,1,1.0
+holdout,0,467,myopia/p(382)_right_myopia.csv,382,Random Forest,1,1,1.0
+holdout,0,480,myopia/p(389)_left_myopia.csv,389,Random Forest,1,1,1.0
+holdout,0,481,myopia/p(389)_right_myopia.csv,389,Random Forest,1,1,1.0
+holdout,0,492,myopia/p(394)_left_myopia.csv,394,Random Forest,1,1,0.97
+holdout,0,493,myopia/p(394)_right_myopia.csv,394,Random Forest,1,1,1.0
+holdout,0,500,myopia/p(398)_left_myopia.csv,398,Random Forest,1,1,1.0
+holdout,0,501,myopia/p(398)_right_myopia.csv,398,Random Forest,1,1,1.0
+holdout,0,514,myopia/p(43)_left_myopia.csv,43,Random Forest,1,1,1.0
+holdout,0,515,myopia/p(43)_right_myopia.csv,43,Random Forest,1,1,1.0
+holdout,0,526,myopia/p(49)_left_myopia.csv,49,Random Forest,1,0,0.3718855023684867
+holdout,0,527,myopia/p(49)_right_myopia.csv,49,Random Forest,1,1,0.78
+holdout,0,534,myopia/p(7)_left_myopia.csv,7,Random Forest,1,1,1.0
+holdout,0,535,myopia/p(7)_right_myopia.csv,7,Random Forest,1,1,1.0
+holdout,0,542,myopia/p(89)_left_myopia.csv,89,Random Forest,1,1,0.6666666666666666
+holdout,0,543,myopia/p(89)_right_myopia.csv,89,Random Forest,1,1,0.82
+holdout,0,550,myopia/p(92)_left_myopia.csv,92,Random Forest,1,1,0.99
+holdout,0,551,myopia/p(92)_right_myopia.csv,92,Random Forest,1,1,0.9666666666666667
+holdout,0,560,myopia/p(97)_left_myopia.csv,97,Random Forest,1,1,1.0
+holdout,0,561,myopia/p(97)_right_myopia.csv,97,Random Forest,1,1,1.0
+holdout,0,564,myopia/p(99)_left_myopia.csv,99,Random Forest,1,1,1.0
+holdout,0,565,myopia/p(99)_right_myopia.csv,99,Random Forest,1,1,1.0
+holdout,0,578,Normal/p(106)_left_normal.csv,106,Random Forest,0,0,0.0
+holdout,0,579,Normal/p(106)_right_normal.csv,106,Random Forest,0,0,0.0
+holdout,0,596,Normal/p(160)_left_normal.csv,160,Random Forest,0,0,0.0
+holdout,0,597,Normal/p(160)_right_normal.csv,160,Random Forest,0,0,0.0
+holdout,0,602,Normal/p(218)_left_normal.csv,218,Random Forest,0,0,0.0
+holdout,0,603,Normal/p(218)_right_normal.csv,218,Random Forest,0,0,0.0
+holdout,0,608,Normal/p(233)_left_normal.csv,233,Random Forest,0,0,0.3233333333333333
+holdout,0,609,Normal/p(233)_right_normal.csv,233,Random Forest,0,0,0.3233333333333333
+holdout,0,620,Normal/p(242)_left_normal.csv,242,Random Forest,0,0,0.006666666666666667
+holdout,0,621,Normal/p(242)_right_normal.csv,242,Random Forest,0,0,0.006666666666666667
+holdout,0,626,Normal/p(251)_left_normal.csv,251,Random Forest,0,0,0.006666666666666667
+holdout,0,627,Normal/p(251)_right_normal.csv,251,Random Forest,0,0,0.006666666666666667
+holdout,0,634,Normal/p(268)_left_normal.csv,268,Random Forest,0,0,0.13666666666666666
+holdout,0,635,Normal/p(268)_right_normal.csv,268,Random Forest,0,0,0.13666666666666666
+holdout,0,646,Normal/p(282)_left_normal.csv,282,Random Forest,0,0,0.0033333333333333335
+holdout,0,647,Normal/p(282)_right_normal.csv,282,Random Forest,0,0,0.0033333333333333335
+holdout,0,650,Normal/p(284)_left_normal.csv,284,Random Forest,0,0,0.016666666666666666
+holdout,0,651,Normal/p(284)_right_normal.csv,284,Random Forest,0,0,0.016666666666666666
+holdout,0,668,Normal/p(315)_left_normal.csv,315,Random Forest,0,0,0.0
+holdout,0,669,Normal/p(315)_right_normal.csv,315,Random Forest,0,0,0.0
+holdout,0,678,Normal/p(321)_left_normal.csv,321,Random Forest,0,0,0.08426577331099945
+holdout,0,679,Normal/p(321)_right_normal.csv,321,Random Forest,0,0,0.08426577331099945
+holdout,0,686,Normal/p(350)_left_normal.csv,350,Random Forest,0,0,0.04
+holdout,0,687,Normal/p(350)_right_normal.csv,350,Random Forest,0,0,0.04
+holdout,0,688,Normal/p(351)_left_normal.csv,351,Random Forest,0,0,0.04
+holdout,0,689,Normal/p(351)_right_normal.csv,351,Random Forest,0,0,0.04
+holdout,0,696,Normal/p(355)_left_normal.csv,355,Random Forest,0,0,0.0
+holdout,0,697,Normal/p(355)_right_normal.csv,355,Random Forest,0,0,0.0
+holdout,0,716,Normal/p(364)_left_normal.csv,364,Random Forest,0,0,0.0
+holdout,0,717,Normal/p(364)_right_normal.csv,364,Random Forest,0,0,0.0
+holdout,0,718,Normal/p(365)_left_normal.csv,365,Random Forest,0,0,0.0
+holdout,0,719,Normal/p(365)_right_normal.csv,365,Random Forest,0,0,0.0
+holdout,0,738,Normal/p(406)_left_normal.csv,406,Random Forest,0,0,0.0
+holdout,0,739,Normal/p(406)_right_normal.csv,406,Random Forest,0,0,0.0
+holdout,0,744,Normal/p(409)_left_normal.csv,409,Random Forest,0,0,0.0
+holdout,0,745,Normal/p(409)_right_normal.csv,409,Random Forest,0,0,0.0
+holdout,0,752,Normal/p(413)_left_normal.csv,413,Random Forest,0,0,0.0
+holdout,0,753,Normal/p(413)_right_normal.csv,413,Random Forest,0,0,0.0
+holdout,0,764,Normal/p(419)_left_normal.csv,419,Random Forest,0,0,0.0
+holdout,0,765,Normal/p(419)_right_normal.csv,419,Random Forest,0,0,0.0
+holdout,0,776,Normal/p(425)_left_normal.csv,425,Random Forest,0,0,0.0
+holdout,0,777,Normal/p(425)_right_normal.csv,425,Random Forest,0,0,0.0
+holdout,0,788,Normal/p(431)_left_normal.csv,431,Random Forest,0,0,0.0
+holdout,0,789,Normal/p(431)_right_normal.csv,431,Random Forest,0,0,0.0
+holdout,0,802,Normal/p(438)_left_normal.csv,438,Random Forest,0,0,0.0
+holdout,0,803,Normal/p(438)_right_normal.csv,438,Random Forest,0,0,0.0
+holdout,0,806,Normal/p(440)_left_normal.csv,440,Random Forest,0,0,0.0
+holdout,0,807,Normal/p(440)_right_normal.csv,440,Random Forest,0,0,0.0
+holdout,0,818,Normal/p(446)_left_normal.csv,446,Random Forest,0,0,0.0
+holdout,0,819,Normal/p(446)_right_normal.csv,446,Random Forest,0,0,0.0
+holdout,0,830,Normal/p(452)_left_normal.csv,452,Random Forest,0,0,0.0
+holdout,0,831,Normal/p(452)_right_normal.csv,452,Random Forest,0,0,0.0
+holdout,0,844,Normal/p(459)_left_normal.csv,459,Random Forest,0,0,0.0
+holdout,0,845,Normal/p(459)_right_normal.csv,459,Random Forest,0,0,0.0
+holdout,0,846,Normal/p(460)_left_normal.csv,460,Random Forest,0,0,0.0
+holdout,0,847,Normal/p(460)_right_normal.csv,460,Random Forest,0,0,0.0
+holdout,0,858,Normal/p(466)_left_normal.csv,466,Random Forest,0,0,0.0
+holdout,0,859,Normal/p(466)_right_normal.csv,466,Random Forest,0,0,0.0
+holdout,0,864,Normal/p(469)_left_normal.csv,469,Random Forest,0,0,0.0
+holdout,0,865,Normal/p(469)_right_normal.csv,469,Random Forest,0,0,0.0
+holdout,0,870,Normal/p(53)_left_normal.csv,53,Random Forest,0,0,0.0
+holdout,0,871,Normal/p(53)_right_normal.csv,53,Random Forest,0,0,0.0
+holdout,0,874,Normal/p(55)_left_normal.csv,55,Random Forest,0,0,0.023487741097906207
+holdout,0,875,Normal/p(55)_right_normal.csv,55,Random Forest,0,0,0.0033333333333333335
+holdout,0,884,Normal/p(60)_left_normal.csv,60,Random Forest,0,0,0.02
+holdout,0,885,Normal/p(60)_right_normal.csv,60,Random Forest,0,0,0.02
+holdout,0,886,Normal/p(61)_left_normal.csv,61,Random Forest,0,0,0.0033333333333333335
+holdout,0,887,Normal/p(61)_right_normal.csv,61,Random Forest,0,0,0.0
+holdout,0,908,Normal/p(72)_left_normal.csv,72,Random Forest,0,0,0.023333333333333334
+holdout,0,909,Normal/p(72)_right_normal.csv,72,Random Forest,0,0,0.0033333333333333335
+holdout,0,914,Normal/p(75)_left_normal.csv,75,Random Forest,0,0,0.09666666666666666
+holdout,0,915,Normal/p(75)_right_normal.csv,75,Random Forest,0,0,0.0
+holdout,0,916,Normal/p(76)_left_normal.csv,76,Random Forest,0,0,0.0
+holdout,0,917,Normal/p(76)_right_normal.csv,76,Random Forest,0,0,0.0
+holdout,0,926,Normal/p(81)_left_normal.csv,81,Random Forest,0,0,0.1052010412128928
+holdout,0,927,Normal/p(81)_right_normal.csv,81,Random Forest,0,0,0.10333333333333333
+holdout,0,942,Normal/p(92)_left_normal.csv,92,Random Forest,0,0,0.0
+holdout,0,943,Normal/p(92)_right_normal.csv,92,Random Forest,0,0,0.0
+holdout,0,952,Normal/p(97)_left_normal.csv,97,Random Forest,0,0,0.0
+holdout,0,953,Normal/p(97)_right_normal.csv,97,Random Forest,0,0,0.0
+holdout,0,956,Normal/p(99)_left_normal.csv,99,Random Forest,0,0,0.0
+holdout,0,957,Normal/p(99)_right_normal.csv,99,Random Forest,0,0,0.0
+holdout,0,16,myopia/p(106)_left_myopia.csv,106,XGBoost,1,1,0.9994382262229919
+holdout,0,17,myopia/p(106)_right_myopia.csv,106,XGBoost,1,1,0.999432384967804
+holdout,0,36,myopia/p(113)_left_mayo.csv,113,XGBoost,1,1,0.9995098114013672
+holdout,0,37,myopia/p(113)_left_myopia.csv,113,XGBoost,1,1,0.9995964169502258
+holdout,0,38,myopia/p(113)_right_mayo.csv,113,XGBoost,1,1,0.9995718598365784
+holdout,0,39,myopia/p(113)_right_myopia.csv,113,XGBoost,1,1,0.9994713664054871
+holdout,0,48,myopia/p(117)_left_myopia.csv,117,XGBoost,1,1,0.9994454979896545
+holdout,0,49,myopia/p(117)_right_myopia.csv,117,XGBoost,1,1,0.9994640946388245
+holdout,0,56,myopia/p(120)_left_mayo.csv,120,XGBoost,1,1,0.9899857044219971
+holdout,0,57,myopia/p(120)_left_myopia.csv,120,XGBoost,1,1,0.9994636178016663
+holdout,0,58,myopia/p(120)_right_mayo.csv,120,XGBoost,1,1,0.9977797865867615
+holdout,0,59,myopia/p(120)_right_myopia.csv,120,XGBoost,1,1,0.9994237422943115
+holdout,0,84,myopia/p(131)_left_myopia.csv,131,XGBoost,1,1,0.99959796667099
+holdout,0,85,myopia/p(131)_right_myopia.csv,131,XGBoost,1,1,0.999690055847168
+holdout,0,90,myopia/p(133)_left_myopia.csv,133,XGBoost,1,1,0.9994863271713257
+holdout,0,91,myopia/p(133)_right_myopia.csv,133,XGBoost,1,1,0.9982403516769409
+holdout,0,116,myopia/p(145)_left_mayo.csv,145,XGBoost,1,1,0.990405261516571
+holdout,0,117,myopia/p(145)_left_myopia.csv,145,XGBoost,1,1,0.9996938705444336
+holdout,0,118,myopia/p(145)_right_mayo.csv,145,XGBoost,1,1,0.9978324770927429
+holdout,0,119,myopia/p(145)_right_myopia.csv,145,XGBoost,1,1,0.9990586638450623
+holdout,0,122,myopia/p(147)_left_myopia.csv,147,XGBoost,1,1,0.9975765347480774
+holdout,0,123,myopia/p(147)_right_myopia.csv,147,XGBoost,1,1,0.9994294047355652
+holdout,0,128,myopia/p(15)_left_myopia.csv,15,XGBoost,1,1,0.9839122891426086
+holdout,0,129,myopia/p(15)_right_myopia.csv,15,XGBoost,1,1,0.8346470594406128
+holdout,0,140,myopia/p(154)_left_myopia.csv,154,XGBoost,1,1,0.9995558857917786
+holdout,0,141,myopia/p(154)_right_myopia.csv,154,XGBoost,1,1,0.9995558857917786
+holdout,0,142,myopia/p(155)_left_myopia.csv,155,XGBoost,1,1,0.9994863271713257
+holdout,0,143,myopia/p(155)_right_myopia.csv,155,XGBoost,1,1,0.9982403516769409
+holdout,0,154,myopia/p(160)_left_myopia.csv,160,XGBoost,1,1,0.9994031190872192
+holdout,0,155,myopia/p(160)_right_myopia.csv,160,XGBoost,1,1,0.9994250535964966
+holdout,0,162,myopia/p(164)_left_myopia.csv,164,XGBoost,1,1,0.9913934469223022
+holdout,0,163,myopia/p(164)_right_myopia.csv,164,XGBoost,1,1,0.9931461811065674
+holdout,0,176,myopia/p(170)_left_myopia.csv,170,XGBoost,1,1,0.9994489550590515
+holdout,0,177,myopia/p(170)_right_myopia.csv,170,XGBoost,1,1,0.9590200781822205
+holdout,0,186,myopia/p(175)_left_myopia.csv,175,XGBoost,1,1,0.9996789693832397
+holdout,0,187,myopia/p(175)_right_myopia.csv,175,XGBoost,1,1,0.999677300453186
+holdout,0,202,myopia/p(183)_left_myopia.csv,183,XGBoost,1,1,0.9913934469223022
+holdout,0,203,myopia/p(183)_right_myopia.csv,183,XGBoost,1,1,0.9931461811065674
+holdout,0,204,myopia/p(184)_left_myopia.csv,184,XGBoost,1,1,0.9996789693832397
+holdout,0,205,myopia/p(184)_right_myopia.csv,184,XGBoost,1,1,0.999677300453186
+holdout,0,216,myopia/p(19)_left_myopia.csv,19,XGBoost,1,1,0.9970346689224243
+holdout,0,217,myopia/p(19)_right_myopia.csv,19,XGBoost,1,1,0.9990664124488831
+holdout,0,218,myopia/p(190)_left_myopia.csv,190,XGBoost,1,1,0.9992371797561646
+holdout,0,219,myopia/p(190)_right_myopia.csv,190,XGBoost,1,1,0.999016284942627
+holdout,0,232,myopia/p(196)_left_mayo.csv,196,XGBoost,1,1,0.9970346689224243
+holdout,0,233,myopia/p(196)_right_mayo.csv,196,XGBoost,1,1,0.9990664124488831
+holdout,0,247,myopia/p(202)_left_myopia.csv,202,XGBoost,1,1,0.9995924830436707
+holdout,0,248,myopia/p(202)_right_myopia.csv,202,XGBoost,1,1,0.9995924830436707
+holdout,0,251,myopia/p(204)_left_myopia.csv,204,XGBoost,1,1,0.9973526000976562
+holdout,0,252,myopia/p(204)_right_myopia.csv,204,XGBoost,1,1,0.9994446635246277
+holdout,0,271,myopia/p(213)_left_myopia.csv,213,XGBoost,1,1,0.9996727705001831
+holdout,0,272,myopia/p(213)_right_myopia.csv,213,XGBoost,1,1,0.9993537068367004
+holdout,0,281,myopia/p(218)_left_myopia.csv,218,XGBoost,1,1,0.9315475225448608
+holdout,0,282,myopia/p(218)_right_myopia.csv,218,XGBoost,1,0,0.16211338341236115
+holdout,0,290,myopia/p(223)_left_myopia.csv,223,XGBoost,1,1,0.9996269941329956
+holdout,0,291,myopia/p(223)_right_myopia.csv,223,XGBoost,1,1,0.9996911287307739
+holdout,0,300,myopia/p(229)_left_myopia.csv,229,XGBoost,1,1,0.99681156873703
+holdout,0,301,myopia/p(229)_right_myopia.csv,229,XGBoost,1,1,0.9923104047775269
+holdout,0,302,myopia/p(23)_left_myopia.csv,23,XGBoost,1,1,0.9994231462478638
+holdout,0,303,myopia/p(23)_right_myopia.csv,23,XGBoost,1,1,0.9996989965438843
+holdout,0,308,myopia/p(232)_left_myopia.csv,232,XGBoost,1,1,0.957577645778656
+holdout,0,309,myopia/p(232)_right_myopia.csv,232,XGBoost,1,0,0.413557231426239
+holdout,0,316,myopia/p(242)_left_myopia.csv,242,XGBoost,1,1,0.9913934469223022
+holdout,0,317,myopia/p(242)_right_myopia.csv,242,XGBoost,1,1,0.9931461811065674
+holdout,0,320,myopia/p(246)_left_myopia.csv,246,XGBoost,1,1,0.9995999932289124
+holdout,0,321,myopia/p(246)_right_myopia.csv,246,XGBoost,1,1,0.999677300453186
+holdout,0,338,myopia/p(257)_left_myopia.csv,257,XGBoost,1,1,0.9997686743736267
+holdout,0,339,myopia/p(257)_right_myopia.csv,257,XGBoost,1,1,0.9705159664154053
+holdout,0,350,myopia/p(264)_left_myopia.csv,264,XGBoost,1,1,0.9995997548103333
+holdout,0,351,myopia/p(264)_right_myopia.csv,264,XGBoost,1,1,0.9989349246025085
+holdout,0,384,myopia/p(297)_left_myopia.csv,297,XGBoost,1,1,0.9996911287307739
+holdout,0,385,myopia/p(297)_right_myopia.csv,297,XGBoost,1,1,0.99959796667099
+holdout,0,388,myopia/p(30)_left_myopia.csv,30,XGBoost,1,1,0.9994636178016663
+holdout,0,389,myopia/p(30)_right_myopia.csv,30,XGBoost,1,1,0.9994237422943115
+holdout,0,396,myopia/p(303)_left_myopia.csv,303,XGBoost,1,1,0.9994489550590515
+holdout,0,397,myopia/p(303)_right_myopia.csv,303,XGBoost,1,1,0.9590200781822205
+holdout,0,398,myopia/p(304)_left_myopia.csv,304,XGBoost,1,1,0.9996789693832397
+holdout,0,399,myopia/p(304)_right_myopia.csv,304,XGBoost,1,1,0.999677300453186
+holdout,0,410,myopia/p(311)_left_myopia.csv,311,XGBoost,1,1,0.8595708608627319
+holdout,0,411,myopia/p(311)_right_myopia.csv,311,XGBoost,1,1,0.9765211939811707
+holdout,0,418,myopia/p(315)_left_myopia.csv,315,XGBoost,1,1,0.9799426794052124
+holdout,0,419,myopia/p(315)_right_myopia.csv,315,XGBoost,1,1,0.9847313165664673
+holdout,0,426,myopia/p(34)_left_myopia.csv,34,XGBoost,1,1,0.9992994070053101
+holdout,0,427,myopia/p(34)_right_myopia.csv,34,XGBoost,1,1,0.9994713664054871
+holdout,0,444,myopia/p(372)_left_myopia.csv,372,XGBoost,1,0,0.0018909276695922017
+holdout,0,445,myopia/p(372)_right_myopia.csv,372,XGBoost,1,0,0.0031158821657299995
+holdout,0,450,myopia/p(375)_left_myopia.csv,375,XGBoost,1,1,0.9995519518852234
+holdout,0,451,myopia/p(375)_right_myopia.csv,375,XGBoost,1,1,0.9995294809341431
+holdout,0,460,myopia/p(38)_left_myopia.csv,38,XGBoost,1,1,0.9504098296165466
+holdout,0,461,myopia/p(38)_right_myopia.csv,38,XGBoost,1,1,0.9936907291412354
+holdout,0,466,myopia/p(382)_left_myopia.csv,382,XGBoost,1,1,0.9982486963272095
+holdout,0,467,myopia/p(382)_right_myopia.csv,382,XGBoost,1,1,0.9980996251106262
+holdout,0,480,myopia/p(389)_left_myopia.csv,389,XGBoost,1,1,0.999657154083252
+holdout,0,481,myopia/p(389)_right_myopia.csv,389,XGBoost,1,1,0.999657154083252
+holdout,0,492,myopia/p(394)_left_myopia.csv,394,XGBoost,1,1,0.9965674877166748
+holdout,0,493,myopia/p(394)_right_myopia.csv,394,XGBoost,1,1,0.9976807832717896
+holdout,0,500,myopia/p(398)_left_myopia.csv,398,XGBoost,1,1,0.9988278746604919
+holdout,0,501,myopia/p(398)_right_myopia.csv,398,XGBoost,1,1,0.9988278746604919
+holdout,0,514,myopia/p(43)_left_myopia.csv,43,XGBoost,1,1,0.9995575547218323
+holdout,0,515,myopia/p(43)_right_myopia.csv,43,XGBoost,1,1,0.999432384967804
+holdout,0,526,myopia/p(49)_left_myopia.csv,49,XGBoost,1,0,0.4958326518535614
+holdout,0,527,myopia/p(49)_right_myopia.csv,49,XGBoost,1,1,0.9296369552612305
+holdout,0,534,myopia/p(7)_left_myopia.csv,7,XGBoost,1,1,0.9994187355041504
+holdout,0,535,myopia/p(7)_right_myopia.csv,7,XGBoost,1,1,0.9995434880256653
+holdout,0,542,myopia/p(89)_left_myopia.csv,89,XGBoost,1,0,0.4800367057323456
+holdout,0,543,myopia/p(89)_right_myopia.csv,89,XGBoost,1,1,0.9151538014411926
+holdout,0,550,myopia/p(92)_left_myopia.csv,92,XGBoost,1,1,0.9907904863357544
+holdout,0,551,myopia/p(92)_right_myopia.csv,92,XGBoost,1,1,0.998505711555481
+holdout,0,560,myopia/p(97)_left_myopia.csv,97,XGBoost,1,1,0.9990586638450623
+holdout,0,561,myopia/p(97)_right_myopia.csv,97,XGBoost,1,1,0.9994421601295471
+holdout,0,564,myopia/p(99)_left_myopia.csv,99,XGBoost,1,1,0.9996671676635742
+holdout,0,565,myopia/p(99)_right_myopia.csv,99,XGBoost,1,1,0.9996671676635742
+holdout,0,578,Normal/p(106)_left_normal.csv,106,XGBoost,0,0,0.0005567040643654764
+holdout,0,579,Normal/p(106)_right_normal.csv,106,XGBoost,0,0,0.0005567040643654764
+holdout,0,596,Normal/p(160)_left_normal.csv,160,XGBoost,0,0,0.005865096114575863
+holdout,0,597,Normal/p(160)_right_normal.csv,160,XGBoost,0,0,0.006288486998528242
+holdout,0,602,Normal/p(218)_left_normal.csv,218,XGBoost,0,0,0.001642394345253706
+holdout,0,603,Normal/p(218)_right_normal.csv,218,XGBoost,0,0,0.001642394345253706
+holdout,0,608,Normal/p(233)_left_normal.csv,233,XGBoost,0,0,0.011959261260926723
+holdout,0,609,Normal/p(233)_right_normal.csv,233,XGBoost,0,0,0.011959261260926723
+holdout,0,620,Normal/p(242)_left_normal.csv,242,XGBoost,0,0,0.0022440848406404257
+holdout,0,621,Normal/p(242)_right_normal.csv,242,XGBoost,0,0,0.0022440848406404257
+holdout,0,626,Normal/p(251)_left_normal.csv,251,XGBoost,0,0,0.0016819605370983481
+holdout,0,627,Normal/p(251)_right_normal.csv,251,XGBoost,0,0,0.0016819605370983481
+holdout,0,634,Normal/p(268)_left_normal.csv,268,XGBoost,0,0,0.0010205702856183052
+holdout,0,635,Normal/p(268)_right_normal.csv,268,XGBoost,0,0,0.0010205702856183052
+holdout,0,646,Normal/p(282)_left_normal.csv,282,XGBoost,0,0,0.0010095066390931606
+holdout,0,647,Normal/p(282)_right_normal.csv,282,XGBoost,0,0,0.0010095066390931606
+holdout,0,650,Normal/p(284)_left_normal.csv,284,XGBoost,0,0,0.0038241310976445675
+holdout,0,651,Normal/p(284)_right_normal.csv,284,XGBoost,0,0,0.0038241310976445675
+holdout,0,668,Normal/p(315)_left_normal.csv,315,XGBoost,0,0,0.0017079104436561465
+holdout,0,669,Normal/p(315)_right_normal.csv,315,XGBoost,0,0,0.0017079104436561465
+holdout,0,678,Normal/p(321)_left_normal.csv,321,XGBoost,0,0,0.02017924189567566
+holdout,0,679,Normal/p(321)_right_normal.csv,321,XGBoost,0,0,0.02017924189567566
+holdout,0,686,Normal/p(350)_left_normal.csv,350,XGBoost,0,0,0.0009941339958459139
+holdout,0,687,Normal/p(350)_right_normal.csv,350,XGBoost,0,0,0.0009941339958459139
+holdout,0,688,Normal/p(351)_left_normal.csv,351,XGBoost,0,0,0.0009941339958459139
+holdout,0,689,Normal/p(351)_right_normal.csv,351,XGBoost,0,0,0.0009941339958459139
+holdout,0,696,Normal/p(355)_left_normal.csv,355,XGBoost,0,0,0.0009532038820907474
+holdout,0,697,Normal/p(355)_right_normal.csv,355,XGBoost,0,0,0.0009532038820907474
+holdout,0,716,Normal/p(364)_left_normal.csv,364,XGBoost,0,0,0.0004567569703795016
+holdout,0,717,Normal/p(364)_right_normal.csv,364,XGBoost,0,0,0.0004567569703795016
+holdout,0,718,Normal/p(365)_left_normal.csv,365,XGBoost,0,0,0.0004567569703795016
+holdout,0,719,Normal/p(365)_right_normal.csv,365,XGBoost,0,0,0.0004567569703795016
+holdout,0,738,Normal/p(406)_left_normal.csv,406,XGBoost,0,0,0.0005633737309835851
+holdout,0,739,Normal/p(406)_right_normal.csv,406,XGBoost,0,0,0.0005633737309835851
+holdout,0,744,Normal/p(409)_left_normal.csv,409,XGBoost,0,0,0.001327567733824253
+holdout,0,745,Normal/p(409)_right_normal.csv,409,XGBoost,0,0,0.001327567733824253
+holdout,0,752,Normal/p(413)_left_normal.csv,413,XGBoost,0,0,0.001327567733824253
+holdout,0,753,Normal/p(413)_right_normal.csv,413,XGBoost,0,0,0.001327567733824253
+holdout,0,764,Normal/p(419)_left_normal.csv,419,XGBoost,0,0,0.0006902549066580832
+holdout,0,765,Normal/p(419)_right_normal.csv,419,XGBoost,0,0,0.0006902549066580832
+holdout,0,776,Normal/p(425)_left_normal.csv,425,XGBoost,0,0,0.0006902549066580832
+holdout,0,777,Normal/p(425)_right_normal.csv,425,XGBoost,0,0,0.0006902549066580832
+holdout,0,788,Normal/p(431)_left_normal.csv,431,XGBoost,0,0,0.0006902549066580832
+holdout,0,789,Normal/p(431)_right_normal.csv,431,XGBoost,0,0,0.0006902549066580832
+holdout,0,802,Normal/p(438)_left_normal.csv,438,XGBoost,0,0,0.0006902549066580832
+holdout,0,803,Normal/p(438)_right_normal.csv,438,XGBoost,0,0,0.0006902549066580832
+holdout,0,806,Normal/p(440)_left_normal.csv,440,XGBoost,0,0,0.0006902549066580832
+holdout,0,807,Normal/p(440)_right_normal.csv,440,XGBoost,0,0,0.0006902549066580832
+holdout,0,818,Normal/p(446)_left_normal.csv,446,XGBoost,0,0,0.007938200607895851
+holdout,0,819,Normal/p(446)_right_normal.csv,446,XGBoost,0,0,0.007938200607895851
+holdout,0,830,Normal/p(452)_left_normal.csv,452,XGBoost,0,0,0.007938200607895851
+holdout,0,831,Normal/p(452)_right_normal.csv,452,XGBoost,0,0,0.007938200607895851
+holdout,0,844,Normal/p(459)_left_normal.csv,459,XGBoost,0,0,0.002817596308887005
+holdout,0,845,Normal/p(459)_right_normal.csv,459,XGBoost,0,0,0.002817596308887005
+holdout,0,846,Normal/p(460)_left_normal.csv,460,XGBoost,0,0,0.002817596308887005
+holdout,0,847,Normal/p(460)_right_normal.csv,460,XGBoost,0,0,0.002817596308887005
+holdout,0,858,Normal/p(466)_left_normal.csv,466,XGBoost,0,0,0.002817596308887005
+holdout,0,859,Normal/p(466)_right_normal.csv,466,XGBoost,0,0,0.002817596308887005
+holdout,0,864,Normal/p(469)_left_normal.csv,469,XGBoost,0,0,0.002817596308887005
+holdout,0,865,Normal/p(469)_right_normal.csv,469,XGBoost,0,0,0.002817596308887005
+holdout,0,870,Normal/p(53)_left_normal.csv,53,XGBoost,0,0,0.005921074654906988
+holdout,0,871,Normal/p(53)_right_normal.csv,53,XGBoost,0,0,0.005865096114575863
+holdout,0,874,Normal/p(55)_left_normal.csv,55,XGBoost,0,0,0.01660645753145218
+holdout,0,875,Normal/p(55)_right_normal.csv,55,XGBoost,0,0,0.007684032432734966
+holdout,0,884,Normal/p(60)_left_normal.csv,60,XGBoost,0,0,0.07253897935152054
+holdout,0,885,Normal/p(60)_right_normal.csv,60,XGBoost,0,0,0.07253897935152054
+holdout,0,886,Normal/p(61)_left_normal.csv,61,XGBoost,0,0,0.027101311832666397
+holdout,0,887,Normal/p(61)_right_normal.csv,61,XGBoost,0,0,0.02478010766208172
+holdout,0,908,Normal/p(72)_left_normal.csv,72,XGBoost,0,0,0.009320328012108803
+holdout,0,909,Normal/p(72)_right_normal.csv,72,XGBoost,0,0,0.025022322311997414
+holdout,0,914,Normal/p(75)_left_normal.csv,75,XGBoost,0,0,0.0638805478811264
+holdout,0,915,Normal/p(75)_right_normal.csv,75,XGBoost,0,0,0.006009149830788374
+holdout,0,916,Normal/p(76)_left_normal.csv,76,XGBoost,0,0,0.007962522096931934
+holdout,0,917,Normal/p(76)_right_normal.csv,76,XGBoost,0,0,0.009301875717937946
+holdout,0,926,Normal/p(81)_left_normal.csv,81,XGBoost,0,0,0.01660645753145218
+holdout,0,927,Normal/p(81)_right_normal.csv,81,XGBoost,0,0,0.007684032432734966
+holdout,0,942,Normal/p(92)_left_normal.csv,92,XGBoost,0,0,0.0005567040643654764
+holdout,0,943,Normal/p(92)_right_normal.csv,92,XGBoost,0,0,0.0005567040643654764
+holdout,0,952,Normal/p(97)_left_normal.csv,97,XGBoost,0,0,0.0006240933435037732
+holdout,0,953,Normal/p(97)_right_normal.csv,97,XGBoost,0,0,0.0006240933435037732
+holdout,0,956,Normal/p(99)_left_normal.csv,99,XGBoost,0,0,0.0005662471521645784
+holdout,0,957,Normal/p(99)_right_normal.csv,99,XGBoost,0,0,0.0005662471521645784

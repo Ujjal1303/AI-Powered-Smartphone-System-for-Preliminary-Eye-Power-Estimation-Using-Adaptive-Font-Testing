@@ -1,0 +1,13 @@
+metric,value
+total_eyes,958
+total_participants,430
+train_eyes,764
+test_eyes,194
+train_participants,344
+test_participants,86
+group_overlap,0
+train_myopia,454
+train_normal,310
+test_myopia,112
+test_normal,82
+age_known_n,384

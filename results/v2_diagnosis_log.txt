@@ -1,5 +1,5 @@
 ======================================================================
-HybridUV2 — STEP 1 DIAGNOSIS (read-only analysis of current data)
+HybridUV2 â€” STEP 1 DIAGNOSIS (read-only analysis of current data)
 ======================================================================
 rows=329 participants=156 train=260 test=69 test_participants=30
 sphere: min=-7.00 max=0.00 mean=-1.81 myopia(<=-0.5D)=223 normal=106

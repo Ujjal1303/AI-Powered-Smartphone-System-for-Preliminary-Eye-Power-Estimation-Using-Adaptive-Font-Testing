@@ -577,7 +577,14 @@ def main():
     yte = y_all[te]
 
     t0 = time.time()
-    # (model/out already set above with calibration-aware pseudo handling)
+    # final fit on full train with the CV-selected config
+    model = HybridUV2(**final_kwargs).fit(Xtr, ytr, gtr)
+    if use_pseudo and unlabeled is not None:
+        log("pseudo-labeling selected -> calibration-aware refit")
+        model = _pseudo_refit(model, final_kwargs, Xtr, ytr, gtr, unlabeled)
+    out = model.predict_full(Xte)
+    log(f"final fit + inference in {time.time() - t0:.0f}s "
+        f"(config: {chosen_name})")
     m_v2 = test_metrics(yte, out)
     log(f"HybridUV2  MAE={m_v2['MAE']:.3f} R2={m_v2['R2']:.3f} "
         f"Acc={m_v2['Acc']:.3f} F1={m_v2['F1']:.3f} AUC={m_v2['AUC']:.3f} "
